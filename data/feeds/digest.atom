@@ -5,8 +5,19 @@
 <subtitle>Neutrino preprints ranked by relevance, rebuilt every morning. Selected by keyword score; no model involved.</subtitle>
 <link rel="alternate" type="text/html" href="https://global-nu.org/digest.html"/>
 <link rel="self" type="application/atom+xml" href="https://global-nu.org/data/feeds/digest.atom"/>
-<updated>2026-11-27T00:00:00Z</updated>
+<updated>2026-11-30T00:00:00Z</updated>
 <author><name>global-nu.org, Bari group</name></author>
+<entry>
+<id>https://arxiv.org/abs/2611.40577</id>
+<title>Neutrino Oscillation and Dark Matter Phenomenology in the Scotogenic Model with Non-Holomorphic Modular $A_4$ Symmetry</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.40577"/>
+<updated>2026-11-30T00:00:00Z</updated>
+<author><name>Nilima Chakra</name></author>
+<author><name>Priya</name></author>
+<author><name>B. C. Chauhan et al.</name></author>
+<category term="hep-ph"/>
+<summary type="text">Neutrino oscillation experiments have established that neutrinos are massive, yet the origin of their masses, the flavour structure of lepton mixing, and the nature of dark matter remain unresolved. Non-holomorphic modular symmetry, in which Yukawa couplings are polyharmonic Maaß forms controlled by a single complex modulus, offers a flavon-free way to fix the flavour structure, but its implications for the dark sector of radiative neutrino mass models have not been examined against the latest oscillation data. We study a scotogenic model with non-holomorphic modular $A_4$ symmetry in which an accidental $Z_2$ symmetry forbids tree-level neutrino masses and stabilises the dark-matter candidate, which can be either the lightest singlet Majorana fermion or the neutral inert scalar. A $χ^2$ fit to the NuFIT~6.1 global data in normal ordering shows that the oscillation observables are reproduced only within a restricted region of the modulus, yielding predictions for the CP-violating phases while keeping the sum of neutrino masses and the effective Majorana mass below current cosmological and neutrinoless double-beta decay bounds. Because only a subset of the scalar-sector parameters …</summary>
+</entry>
 <entry>
 <id>https://arxiv.org/abs/2611.32106</id>
 <title>Updated T2K measurement of neutrino oscillation parameters with the first data from the Gadolinium-loaded far detector</title>
@@ -15,6 +26,17 @@
 <author><name>The T2K collaboration</name></author>
 <category term="hep-ex"/>
 <summary type="text">The T2K experiment presents updated measurements of neutrino oscillation parameters using $21.4(16.3)\times10^{20}$ protons on target (POT) in (anti-)neutrino mode at the far detector, Super-Kamiokande. This analysis uses an additional neutrino dataset of $1.7 \times 10^{20}$ POT compared to the previous result, and for the very first time, data collected with Super-Kamiokande doped with Gadolinium (Gd). Significant improvements were introduced in the far detector selection and systematic error treatment. Both semi-frequentist and Bayesian analyses are presented, including results on $\sin^{2} θ_{23}$, $Δm^2_{32} $, $\sin^{2} θ_{13}$ and $δ_{CP}$. Both analyses favor normal mass ordering with a nearly maximal CP-violating phase and are compatible with neutrino maximal mixing, slightly favouring the upper $θ_{23}$ octant.</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2611.40345</id>
+<title>Nonlinear Dirac Neutrino Oscillations in Matter: Conserved Current, Effective Flavor Dynamics, and Trace Sensitivity</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.40345"/>
+<updated>2026-11-30T00:00:00Z</updated>
+<author><name>Jianlong Lu</name></author>
+<author><name>Zhi Hao Quek</name></author>
+<author><name>Wei Khim Ng et al.</name></author>
+<category term="hep-ph"/>
+<summary type="text">Matching relativistic dynamics to a consistently normalized flavor amplitude makes neutrino oscillations a quantitative probe of nonlinear propagation. We perform this matching for a flavor-singlet extension of an information-theoretic Dirac action in static matter. The derivative nonlinearity changes the conserved current; a field normalization incorporates this effect and yields, at first order in the nonlinear coupling, $H_{\rm eff}[ψ]=H_0-η[ψ]C$, where $C=2H_{\rm vac}+H_{\rm mat}$ and $η=2\langle 2\widehat H_{\rm vac}+\widehat V\rangle_ψ/Λ_{\rm NL}$. Hats denote the traceful microscopic operators. Consequently, absolute masses and the flavor-universal neutral-current potential can affect relative flavor phases through the nonlinear coefficient. We derive a commutator criterion for its evolution, a conserved functional for constant matter, and a finite two-flavor resonance response. A second scalar-derivative nonlinearity vanishes exactly for a stationary beam with a timelike background. Reproducible two- and three-flavor calculations verify the linear limit, conservation laws, and quadratic convergence of first-order perturbation theory. The resulting benchmark specifies the …</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2611.36065</id>
@@ -37,6 +59,17 @@
 <summary type="text">We discuss an effective two-frequency description of the three-generation neutrino oscillation with the key quantity $Δm^2_{ \text{effective} }$, which unifies the effects of atmospheric-scale $Δm^2_{31}$-$Δm^2_{32}$ driven oscillations. As a solution to the minimization problem in vacuum, Nunokawa {\it et al.} obtained $Δm^2_{ \text{effective} } = Δm^2_{31} - (2E / L) \arctan \left\{ r_{2} \sin 2Δ_{21} / ( r_{1} + r_{2} \cos 2Δ_{21} ) \right\}$, where $Δ_{21} \equiv Δm^2_{21} L / (4 E)$ and $r_{i}$ are the mixing-angle dependent constants. Despite the skepticism for the $L/E$ dependence in this formula, we show, in fact, that this is an exact expression, which renders the probability formula also exact. We offer an appealing-to-intuition physical explanation for the $L/E$ dependence that it originates from the nature-designed three generation neutrinos. The way it is buried into $Δm^2_{ \text{effective} }$ is through the solar-effect renormalization to this quantity. With the physical interpretation of $Δm^2_{ \text{effective} }$ at hand, we aim at resolving the existing controversies on $Δm^2_{ \text{effective} }$ in this paper.</summary>
 </entry>
 <entry>
+<id>https://arxiv.org/abs/2611.39418</id>
+<title>Probing CPT Violation with High-Energy Neutrinos: Channel-Resolved Oscillations in Earth Matter from TeV to PeV</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.39418"/>
+<updated>2026-11-29T00:00:00Z</updated>
+<author><name>Anurag Sharma</name></author>
+<author><name>Bipin Singh Koranga</name></author>
+<author><name>Vivek Kumar Nautiyal</name></author>
+<category term="hep-ph"/>
+<summary type="text">We present a numerical three-flavour study of neutrino and antineutrino propagation through a four-shell Earth model in the presence of a CPT-odd contribution to the effective Hamiltonian. The framework incorporates standard PMNS mixing, vacuum mass-squared terms, the charged-current matter potential, and a Hermitian CPT-odd matrix. Using ordered evolution through concentric Earth layers, we calculate all nine flavour transition probabilities, the normalized same-index neutrino-antineutrino channel asymmetry, and the zenith-angle dependence of the detector-level flavour composition for pion-decay, muon-damped, and neutron-decay source scenarios. The numerical implementation satisfies the unitarity of the PMNS matrix and evolution operator, together with probability conservation, to machine precision. At 100 TeV and vertical incidence, the calculated probability matrix agrees with the benchmark results within the quoted precision. Furthermore, the absolute normalized (e -&gt; mu) channel asymmetry exhibits an approximately E^(-1) dependence over the investigated energy range, consistent with the expected leading-order behaviour when the vacuum contribution acts as a perturbation to …</summary>
+</entry>
+<entry>
 <id>https://arxiv.org/abs/2611.34475</id>
 <title>Conditional multiparameter thermometry with neutrino oscillations: MSW energy diversity and a plasma-noise benchmark</title>
 <link rel="alternate" href="https://arxiv.org/abs/2611.34475"/>
@@ -49,27 +82,27 @@
 <summary type="text">We address temperature-parameter inference in a restricted two-flavor neutrino dephasing model with fixed mean electron densities. When two zone temperatures enter the propagated state via a single accumulated dephasing exponent, the single-energy quantum Fisher information matrix has rank at most 1. Independent, energy-resolved samples restore regular local identifiability when their thermal-sensitivity vectors are noncollinear. Matter-dependent mixing provides distinct weights in an illustrative two-zone model. A separate two-probe benchmark shows how complementary Bell sectors can distinguish temperature from spatial noise correlations. An electron-only Debye-cell estimate gives a conditional longitudinal quantum signal-to-noise ratio of approximately $3.1\times10^{-13}$ at 10 MeV for a uniform central-density medium over one solar radius. This estimate is not a microscopic upper bound or a detector sensitivity forecast. Complete phase averaging removes temperature information carried solely by longitudinal coherence damping; to retain solar sensitivity, a separate calculation of population, refractive, or production effects is required. The results distinguish conditional …</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2611.30780</id>
-<title>Light on GeV-scale seesaw</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.30780"/>
-<updated>2026-11-23T00:00:00Z</updated>
-<author><name>Enrico Bertuzzo</name></author>
-<author><name>Michele Frigerio</name></author>
-<author><name>Salvador Urrea</name></author>
+<id>https://arxiv.org/abs/2611.41018</id>
+<title>Testing Negative Effective Neutrino Mass Cosmologies with 21 cm Observations</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.41018"/>
+<updated>2026-11-30T00:00:00Z</updated>
+<author><name>YiCheng Dai</name></author>
+<author><name>Wei Liao</name></author>
+<category term="astro-ph.CO"/>
 <category term="hep-ph"/>
-<category term="hep-ex"/>
-<summary type="text">The next generation of beam-dump and accelerator-neutrino experiments will probe GeV-scale sterile neutrinos with unprecedented sensitivity. However, the tiny active-sterile mixing predicted by the minimal seesaw mechanism is expected to remain out of reach. Oscillation data require at least two sterile neutrinos, $N_1$ and $N_2$, which may couple to the photon through a transition dipole. Such a coupling can radically change the picture, both by strongly enhancing sterile-neutrino production and by opening new decay channels. We identify charged-lepton pairs produced by an off-shell photon as the most promising experimental signature. We show that the seesaw band can be probed by the T2K near detector for sterile-neutrino masses $m_N\lesssim 500$ MeV, and by SHiP for $m_N\lesssim 5$ GeV. For a sufficiently large dipole, $d\gtrsim (10~\mathrm{TeV})^{-1}$, SHiP can selectively measure decay channels that require nonzero active-sterile mixing. This would give rise to a distinctive hierarchy of signatures, providing a direct test of the seesaw mechanism.</summary>
+<summary type="text">Recent baryon acoustic oscillation (BAO) measurements, when combined with cosmic microwave background (CMB) observations, have shown a preference for negative values of neutrino masses within the $Λ$CDM framework. In this work, we investigate whether future 21 cm observations can distinguish cosmologies with negative effective neutrino masses favored by CMB and BAO data from a reference cosmology with $\sum m_ν\simeq 0.06~{\rm eV}$. Using two phenomenological extrapolation schemes, we obtain three representative cosmologies with negative effective neutrino mass whose predictions for CMB and BAO observables are consistent. We then calculate the corresponding 21 cm power spectra and perform a Fisher matrix analysis for these cosmologies. We find that 21 cm observations alone have limited ability to distinguish the three representative cosmologies from the reference cosmology, primarily due to degeneracies between neutrino mass and other parameters. Extending 21 cm observations to higher redshifts and imposing external Gaussian priors on cosmological parameters from CMB + BAO observations can reduce parameter degeneracies and improve the ability to distinguish cosmologies with …</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2611.30799</id>
-<title>Fermionic dark linear seesaw with an anomalous Majoron</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.30799"/>
-<updated>2026-11-23T00:00:00Z</updated>
-<author><name>A. Batra</name></author>
-<author><name>H. B. Câmara</name></author>
-<author><name>F. R. Joaquim</name></author>
+<id>https://arxiv.org/abs/2611.40455</id>
+<title>Probing the Origin of Neutrino Mass with Intense Muon Beams</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.40455"/>
+<updated>2026-11-30T00:00:00Z</updated>
+<author><name>Carlos A. Argüelles</name></author>
+<author><name>Gonzalo Herrera</name></author>
+<author><name>Nicholas W. Kamp et al.</name></author>
 <category term="hep-ph"/>
-<summary type="text">We propose a minimal fermionic realisation of the $\textit{dark}$ linear seesaw with spontaneous breaking of lepton number. The small lepton-number-violating parameter responsible for linear-seesaw neutrino masses is generated radiatively by a $\textit{dark}$ sector consisting of a singlet and a doublet fermion, together with scalar singlets. The global U(1)$_L$ symmetry is broken to a residual $\mathcal{Z}_2$ under which the $\textit{dark}$ sector is odd. This breaking yields a Majoron $J$ and makes the lightest $\textit{dark}$ particle stable. The charged $\textit{dark}$ fermion acquires its mass solely from U(1)$_L$ breaking and thus induces an anomalous Majoron coupling to photons. Current bounds on this coupling exclude a massless Majoron for TeV-scale U(1)$_L$ breaking. We add a linear term that breaks lepton number softly and gives the Majoron a GeV-scale mass. Such a Majoron decays into two photons and can be probed at beam-dump experiments. We study the dark matter phenomenology, focusing on the case where the stable particle is a fermionic weakly interacting massive particle. We analyse how the framework can be tested through charged-lepton flavour-violating decays such …</summary>
+<category term="hep-ex"/>
+<summary type="text">Heavy neutral leptons (HNLs) can explain the origin and smallness of neutrino masses through a low-scale seesaw, but the smallest allowed mixings remain beyond existing experiments. To address this, we develop three HNL search strategies using intense proposed multi-TeV muon beams: a heavy neutrino factory, a muon beam dump, and a muon--ion collider. Together, their sensitivities reach at least two orders of magnitude beyond existing limits for HNL masses throughout the majority of the $1~{\rm MeV} \lesssim m_N \lesssim 100~{\rm GeV}$ range. Our muon beam dump strategy in particular reaches up to six orders of magnitude over existing limits at $m_N \sim 10~{\rm GeV}$, extending beyond the projected sensitivity of the $e^+e^-$ mode of the Future Circular Collider by over an order of magnitude. We propose three beam dump configurations that are sensitive to mixings predicted by the type~I seesaw model for $10\lesssim m_N/{\rm GeV} \lesssim 50$, the first existing or proposed experiment to reach this target for HNL masses above the kaon mass. Moreover, they cover a significant fraction of the parameter space for which HNLs can explain the matter-antimatter asymmetry of the Universe.</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2611.36840</id>
@@ -114,16 +147,6 @@
 <summary type="text">Multi-TeV gamma rays propagating over cosmological distances measure the extragalactic background light (EBL) through attenuation by electron--positron pair production. This is particularly valuable in the infrared, where the EBL is difficult to measure directly. Since the growing sample of observed multi-TeV photons provides tight constraints on the EBL photon intensity, this, in turn, constrains new particles that radiatively decay into meV--eV photons. We set the first TeV-transparency bounds on active-neutrino electromagnetic transition moments, obtain new constraints on radiatively decaying sterile neutrinos, and derive competitive limits on the axion--photon coupling.</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2611.31348</id>
-<title>Flavor Alignment and Operator Sensitivity in a Left--Right Universal-Seesaw Model</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.31348"/>
-<updated>2026-11-23T00:00:00Z</updated>
-<author><name>Claudio Coriano</name></author>
-<author><name>Paul H. Frampton</name></author>
-<category term="hep-ph"/>
-<summary type="text">We analyse the flavour structure and low-energy operator sensitivity of a parity-related doublet universal-seesaw model with an imposed lepton triality. Degenerate bare singlet masses permit a basis in which light-light tree neutral flavour transitions vanish; the physical heavy masses remain nondegenerate. We connect this alignment property to the axial and scalar differences measured by $B_{d,s}^0\toμ^+μ^-$ and reproduce the six-state charged-vector mixing amplitudes for five reference masses. The reference analysis identifies kaon CP violation as the more sensitive flavour probe. Historical kaon data disfavour the lower reference masses, while estimates suggest that dimuon and radiative $B$-decay effects are harder to resolve at present precision. These comparisons use the specified reference spectrum and historical inputs. We also compare charged and neutral resonance rates with published search benchmarks. The vacuum hierarchy entails a cancellation of about $5\times10^{-6}$ at $M_{W_R}=80\,\mathrm{TeV}$. The initially thermal Dirac-neutrino branch has a dataset-dependent extra-radiation tension, strengthened in an illustrative mass-dependent decoupling estimate. For dimuon …</summary>
-</entry>
-<entry>
 <id>https://arxiv.org/abs/2611.37933</id>
 <title>A muon matter potential tightens nucleosynthesis bounds on lepton flavor asymmetries</title>
 <link rel="alternate" href="https://arxiv.org/abs/2611.37933"/>
@@ -133,6 +156,18 @@
 <summary type="text">Charge neutrality fixes the sum of the electron and muon asymmetries in the early Universe, but not their difference. When the muon- and electron-neutrino chemical potentials differ, the remaining muons give neutrinos a flavor-dependent matter potential that previous flavor evolution calculations neglected. This potential locks the neutrino flavors until the temperature falls to about 5 MeV, when the thermal potential of electrons and positrons takes over and moves asymmetry into electron neutrinos. For normal mass ordering, helium bounds on equal and opposite muon and tau lepton numbers therefore tighten by about an order of magnitude. X-ray limits then restrict sterile-neutrino dark matter mixing with muon neutrinos to masses below about 18 keV, instead of about 50 keV.</summary>
 </entry>
 <entry>
+<id>https://arxiv.org/abs/2611.38165</id>
+<title>Neutrinos Probe Exotic Energy Losses from the Sun</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.38165"/>
+<updated>2026-11-27T00:00:00Z</updated>
+<author><name>Pablo Martínez Miravé</name></author>
+<author><name>Irene Tamborra</name></author>
+<category term="astro-ph.SR"/>
+<category term="astro-ph.HE"/>
+<category term="hep-ph"/>
+<summary type="text">Solar neutrinos provide a direct window into the Sun core, serving as powerful probes of new physics. We construct evolutionary models of the Sun incorporating general, temperature-dependent exotic energy losses. Profiling over solar uncertainties, we confront these models with the latest pp, $^7$Be, $^8$B, and CNO neutrino flux measurements alongside helioseismic data. At $3σ$, we constrain exotic energy-loss normalization to $\lesssim 0.25$ erg g$^{-1}$ s$^{-1}$ for a $(T/10^7 \rm K)^β$ scaling, with $0\leq β\leq 10$. Combining precision stellar modeling with neutrino observations establishes an effective framework to test beyond-Standard-Model cooling mechanisms, including hidden photons and axions.</summary>
+</entry>
+<entry>
 <id>https://arxiv.org/abs/2611.35173</id>
 <title>Two be or not two be: the question of flux conventions in neutrino astronomy</title>
 <link rel="alternate" href="https://arxiv.org/abs/2611.35173"/>
@@ -140,40 +175,5 @@
 <author><name>Mathieu Lamoureux</name></author>
 <category term="astro-ph.HE"/>
 <summary type="text">When reporting astrophysical neutrino fluxes and detector performance, it is common to consider the contributions from both neutrinos and antineutrinos, and from the three flavours ($e$, $μ$, $τ$). However, this can lead to missing factors of $2-3-6$ in the interpretation, especially because it can be unclear whether the flux is averaged between or summed over these components. In addition, other factors may come into play depending on what is reported, especially when flux, energy flux, and fluence are used simultaneously. This article presents the related issues and how they may be mitigated by being more specific in the notation and presentation of the results.</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.34797</id>
-<title>Measuring the flavor composition of high-energy neutrinos from the Milky Way</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.34797"/>
-<updated>2026-11-25T00:00:00Z</updated>
-<author><name>Mauricio Bustamante</name></author>
-<category term="astro-ph.HE"/>
-<category term="hep-ex"/>
-<category term="hep-ph"/>
-<summary type="text">The origin of the Milky Way's high-energy neutrinos is debated. Their flavor composition reflects how they are made and could help settle it, but remains to be measured. We show that IceCube and KM3NeT, which see the inner Galaxy in complementary ways from opposite hemispheres, could start resolving its flavor composition in about a decade. With upcoming telescopes, they would infer the $ν_e$ fraction at the sources to within 27%. A first comparison of Galactic and extragalactic flavor compositions could reveal strong magnetic fields in extragalactic sources or neutrino decay.</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.34525</id>
-<title>Confronting $b \to (s, d)μ^+ μ^-$ and $\mathcal{L}_{K^{*}\bar{K}^{*}}$ puzzle in a $U(1)_{B-3L_μ}$ framework with neutrino phenomenology</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.34525"/>
-<updated>2026-11-25T00:00:00Z</updated>
-<author><name>Dhiren Panda</name></author>
-<author><name>Priya Mishra</name></author>
-<author><name>Manas Kumar Mohapatra et al.</name></author>
-<category term="hep-ph"/>
-<summary type="text">Current data on several observables in $b \to (s,d)$ $μ^+ μ^-$ transitions reveal certain discrepancies with Standard Model (SM) predictions. Considering the possibility that these deviations stem from new physics, we explore a $Z^{\prime}$ framework based on $U(1)_{B-3L_μ}$ model. The parameter space is examined in light of existing constraints from $b \to (s,d)$ $μ^+ μ^-$ transitions. Within this framework, we show that the quark couplings accommodating $b \to (s,d)$ $μ^+ μ^-$ anomalies, imprint correlated signatures on the non-leptonic puzzles $\mathcal{L}_{K^{*}\bar{K}^{*}}$ in $B_{s(d)} \to K^{*}\bar{K}^{*}$ decays. We find that the scenario with both vector and axial-vector contributions of opposite sign is favored by the data compared to pure vector contribution, offering a correlated probe of the underlying new-physics scenario. We further explore the neutrino phenomenology within the same framework in light of current data.</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.34213</id>
-<title>Lower Bound on the Lightest Neutrino Mass with Resonant Neutrino Self-Interactions</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.34213"/>
-<updated>2026-11-25T00:00:00Z</updated>
-<author><name>Shao-Feng Ge</name></author>
-<author><name>Joao Paulo Pinheiro</name></author>
-<author><name>Shaoyang Qin et al.</name></author>
-<category term="hep-ph"/>
-<category term="astro-ph.HE"/>
-<category term="hep-ex"/>
-<summary type="text">We show the possibility of using the resonant $s$-channel scattering of ultra high energy astrophysical neutrinos with the low energy cosmic neutrino background to put a lower bound on the lightest neutrino mass. This can be realized and illustrated by neutrino self-interactions with a light scalar mediator of $\mathcal O(1)$ MeV mass. After analyzing the kinematics and cross section features of the $s$-channel resonance, we derive from first principles the double transport equations with double regeneration terms for the coupled evolution of neutrinos and anti-neutrinos. The simulated event spectrum is then compared with the HESE 7.5 year data observed at IceCube to give a clear lower bound on the lightest neutrino mass.</summary>
 </entry>
 </feed>
