@@ -5,111 +5,83 @@
 <subtitle>Summaries written automatically with AI from fetched sources; each links to its source.</subtitle>
 <link rel="alternate" type="text/html" href="https://global-nu.org/news.html"/>
 <link rel="self" type="application/atom+xml" href="https://global-nu.org/data/feeds/news.atom"/>
-<updated>2026-11-30T11:31:50+00:00</updated>
+<updated>2026-12-01T06:46:12+00:00</updated>
 <author><name>global-nu.org, Bari group</name></author>
 <entry>
-<id>https://global-nu.org/news/48b5e51407453fbc</id>
-<title>DUNE cryostat construction</title>
-<link rel="alternate" href="https://www.bhpioneer.com/local_news/dune-construction-begins/article_601a4c0b-b7c9-4d01-af3f-473a9dfa65dd.html"/>
-<updated>2026-11-30T11:31:50+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Fermilab, CERN and SURF crews have started building the first of two cryostats, the insulated containers that will hold liquid argon for the far detector. Fermilab also reports that construction of the underground detector in South Dakota has begun, with the University of Texas at Arlington involved in the field cage and other components.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/0f741d17f405b7eb</id>
-<title>DUNE at SURF</title>
-<link rel="alternate" href="https://www.bhpioneer.com/local_news/dune-activity-significantly-increasing-at-surf/article_70e2a468-9dff-4f7d-a83d-0578a9eedef9.html"/>
-<updated>2026-11-30T11:31:50+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Government leaders and local residents attended a progress report on DUNE at the Sanford Lab visitor centre. Fermilab representatives discussed the project, future hiring and the work to equip the caverns with infrastructure. Colorado State University, a founding member of DUNE, also marked a construction milestone.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/78227f8a1229f316</id>
-<title>T2K with gadolinium</title>
+<id>https://global-nu.org/news/a6047aecc1ade53a</id>
+<title>T2K with Gd-loaded SK</title>
 <link rel="alternate" href="https://arxiv.org/abs/2611.32106"/>
-<updated>2026-11-30T11:31:50+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. T2K presented updated oscillation parameters from 21.4 (16.3) x 10^20 protons on target in neutrino (antineutrino) mode. The sample adds 1.7 x 10^20 protons on target to the previous result and includes, for the first time, data taken with gadolinium-doped Super-Kamiokande. The far-detector selection and the systematic treatment were improved. Both the semi-frequentist and the Bayesian analyses favour normal mass ordering.</summary>
+<updated>2026-12-01T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. T2K presents updated oscillation parameter measurements using 21.4 (16.3) x 10^20 protons on target in neutrino (antineutrino) mode at Super-Kamiokande. The dataset adds 1.7 x 10^20 POT of neutrino data to the previous result and, for the first time, includes data taken with gadolinium-doped Super-Kamiokande. The far-detector selection and systematic treatment were improved, and both semi-frequentist and Bayesian analyses are presented.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/cebd385251bad670</id>
-<title>KM3NeT and Lorentz invariance</title>
+<id>https://global-nu.org/news/2b20a50f9ce68eef</id>
+<title>DUNE construction</title>
+<link rel="alternate" href="https://www.bhpioneer.com/local_news/dune-construction-begins/article_601a4c0b-b7c9-4d01-af3f-473a9dfa65dd.html"/>
+<updated>2026-12-01T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Fermilab, CERN and SURF crews have started building the first of two cryostats, the insulated containers that will hold liquid argon for DUNE. Fermilab News also reports a progress briefing at the Sanford Lab Homestake Visitor Center, where Fermilab leaders discussed the project, future hiring and the outfitting of the caverns with infrastructure.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/3b14e22ab3adb1d2</id>
+<title>KM3NeT Lorentz invariance</title>
 <link rel="alternate" href="https://physicsworld.com/a/underwater-neutrino-detector-sets-new-limits-on-einsteins-special-relativity/"/>
-<updated>2026-11-30T11:31:50+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Physics World reports that KM3NeT has set new limits on violations of special relativity and found no violation of Lorentz invariance. The record is a news summary; it gives no numerical limits.</summary>
+<updated>2026-12-01T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Physics World reports that the KM3NeT collaboration set new limits on violation of Lorentz invariance and found no violation. The record gives no numerical limit.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/d7221f03b1cf9fc3</id>
-<title>KM3NeT/ARCA diffuse flux</title>
+<id>https://global-nu.org/news/b19ca64753141a85</id>
+<title>KM3NeT/ARCA diffuse search</title>
 <link rel="alternate" href="https://www.km3net.org/all-sky-and-galactic-ridge-neutrino-emission/"/>
-<updated>2026-11-30T11:31:50+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. KM3NeT searched for an all-sky and a Galactic Ridge diffuse neutrino flux using the first ARCA configurations, with 6, 8, 19 and 21 detection units and 640 days of livetime. Under a single power-law assumption the all-sky fit gives a spectral index of 3.00 (+0.30, -0.35) at 68% credible level. The collaboration announced the paper on 20 November.</summary>
+<updated>2026-12-01T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. KM3NeT searched the first two years of ARCA data for all-sky and Galactic Ridge diffuse neutrino emission, comparing theoretical predictions with data. The published JCAP paper uses configurations with 6, 8, 19 and 21 detection units, for a livetime of 640 days. The all-sky fit gives a single-power-law spectral index of 3.00 (+0.30, -0.35) at 68% credible level, and the Galactic Ridge fit does not yield a significant result in the portion of the abstract provided.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/febcdc00e1f79757</id>
+<id>https://global-nu.org/news/0c74c88e9567d82f</id>
 <title>KM3NeT/ARCA stacking</title>
 <link rel="alternate" href="https://www.km3net.org/stacking-search-for-extreme-objects-in-the-universe/"/>
-<updated>2026-11-30T11:31:50+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. KM3NeT posted a stacking search with ARCA for high-energy neutrino emission from ultra-luminous infrared galaxies and blazars. A stacking search combines the signals of many astronomical objects. The announcement describes the method and the source classes and gives no result.</summary>
+<updated>2026-12-01T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. KM3NeT released a paper on a stacking search for high-energy neutrino emission from ultra-luminous infrared galaxies and blazars with ARCA. In a stacking search, signals from several astronomical objects are combined. The record does not state the result.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/b257e00df4baa65e</id>
-<title>MicroBooNE prize</title>
-<link rel="alternate" href="https://news.fnal.gov/2026/11/fermilabs-sam-zeller-awarded-w-k-h-panofsky-prize/"/>
-<updated>2026-11-30T11:31:50+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Sam Zeller of Fermilab received the W.K.H. Panofsky Prize. The citation is for co-leading MicroBooNE, which advanced liquid-argon time projection chamber technology for neutrino detection.</summary>
+<id>https://global-nu.org/news/5baa85bbb98a1aa6</id>
+<title>The paper computes the neutrino emissivity of direct-Urca processes involving Delta isobars in neutron star co</title>
+<link rel="alternate" href="https://inspirehep.net/literature/3211621"/>
+<updated>2026-12-01T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The paper computes the neutrino emissivity of direct-Urca processes involving Delta isobars in neutron star cores. Neutron star cooling is driven by such neutrino-emitting Urca processes, and the Delta contribution had not been explicitly evaluated before.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/6e001ed62d8b26a2</id>
-<title>PIKACHU</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.31837"/>
-<updated>2026-11-30T11:31:50+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The PIKACHU collaboration characterised the backgrounds of Phase 1 of its search for two-neutrino double-beta decay of 160Gd, using Ce:GAGG scintillators at Kamioka. Surface contamination of the crystal was identified from the distortion of the 214Po alpha spectrum, which led to an improved background model. No significant excess from 160Gd decay was observed.</summary>
+<id>https://global-nu.org/news/d881948e5433c7b7</id>
+<title>The authors calculate charged-current (anti)neutrino cross sections on Xe-129 and Xe-131 with the microscopic </title>
+<link rel="alternate" href="https://inspirehep.net/literature/3234898"/>
+<updated>2026-12-01T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The authors calculate charged-current (anti)neutrino cross sections on Xe-129 and Xe-131 with the microscopic quasiparticle-phonon model, including meson-exchange contributions. No measured cross sections exist for these nuclei, so liquid-xenon dark matter and neutrino detectors have to rely on calculations such as this one.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/39959a2b96baf7cb</id>
-<title>RELICS xenon purity</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.37424"/>
-<updated>2026-11-30T11:31:50+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. RELICS searches for reactor coherent elastic neutrino-nucleus scattering with a dual-phase liquid xenon time projection chamber. An ionisation-only analysis needs a long electron lifetime. The team built a rate-of-rise system with residual gas analysis to measure oxygen outgassing of detector materials and its temperature dependence.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/2c3ba0d334cd53b0</id>
-<title>The paper revisits the 7Li recoil peak measured after K-electron capture of 7Be (Smolsky et al.), whose width </title>
-<link rel="alternate" href="https://inspirehep.net/literature/3232939"/>
-<updated>2026-11-30T11:31:50+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The paper revisits the 7Li recoil peak measured after K-electron capture of 7Be (Smolsky et al.), whose width is FWHM = 6.7 eV (sigma_E = 2.9 eV). It uses that width to infer the spatial extent of the neutrino wave packet from its production mechanism and decoherence. This ties a wave-packet property that is usually assumed to a measured quantity.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/686deec7e5f9fa78</id>
-<title>The paper proves a no-go theorem: any completely positive trace-preserving evolution covariant under rotations</title>
+<id>https://global-nu.org/news/c20108fff24726c7</id>
+<title>The paper proves that any completely positive trace-preserving evolution covariant under rotations of the mass</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3217753"/>
-<updated>2026-11-30T11:31:50+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The paper proves a no-go theorem: any completely positive trace-preserving evolution covariant under rotations of the mass-coherence plane is blind to a Majorana phase in two-flavour oscillations. A rate anisotropy in the transverse plane can supply a phase reference. It sets the condition under which decoherence could reveal a Majorana phase.</summary>
+<updated>2026-12-01T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The paper proves that any completely positive trace-preserving evolution covariant under rotations of the mass-coherence plane is blind to a Majorana phase in two-flavour oscillations. It also shows that a rate anisotropy in the decoherence can supply a phase reference. This defines when open-system effects could make the Majorana phase observable.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/6f5e85d9aeafc783</id>
-<title>The authors study whether kiloton-scale detectors such as Hyper-Kamiokande can constrain the primary cosmic-ra</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3220874"/>
-<updated>2026-11-30T11:31:50+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The authors study whether kiloton-scale detectors such as Hyper-Kamiokande can constrain the primary cosmic-ray spectrum through the atmospheric neutrino flux. They find that future detectors can distinguish cosmic-ray models with high statistical significance, including uncertainties on cross sections and hadronic interactions. This matters for atmospheric-neutrino flux inputs.</summary>
+<id>https://global-nu.org/news/fdef20d11dd11c8a</id>
+<title>The study uses IceCube data on NGC 1068 down to about 0.2 TeV and a Latin hypercube sampling of the parameter </title>
+<link rel="alternate" href="https://inspirehep.net/literature/3215537"/>
+<updated>2026-12-01T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The study uses IceCube data on NGC 1068 down to about 0.2 TeV and a Latin hypercube sampling of the parameter space to infer the conditions for neutrino production near the supermassive black hole. It calculates hadronic neutrino production and the accompanying cascade gamma rays, constrained by multimessenger observations.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/72794c349a95c52a</id>
-<title>The paper proposes one nuisance parameter, f_mig, that moves events between proton-tagged and proton-less topo</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3203956"/>
-<updated>2026-11-30T11:31:50+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The paper proposes one nuisance parameter, f_mig, that moves events between proton-tagged and proton-less topologies as a per-event reweight on GENIE output. The standard GENIE reweight library has no such dial. Liquid-argon oscillation analyses that split samples at the tracking threshold could use it to absorb near-threshold proton mismodelling.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/4610a4b00aa69f0e</id>
-<title>The authors give semianalytic approximations for the quasisteady outcome of slow and fast flavour conversion i</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3188570"/>
-<updated>2026-11-30T11:31:50+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The authors give semianalytic approximations for the quasisteady outcome of slow and fast flavour conversion in quasihomogeneous neutrino ensembles. They report good agreement with multiangle and multienergy solutions of the kinetic equations, independent of mass ordering. Such approximations could serve as subgrid schemes in supernova simulations that cannot evolve neutrino quantum kinetics.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/c13f522f0802d841</id>
-<title>The paper uses low-energy solar neutrino-electron scattering data from PandaX-4T and XENONnT to constrain anom</title>
+<id>https://global-nu.org/news/a3591827105707c0</id>
+<title>The paper constrains anomaly-free dark photon models with low-energy solar neutrino-electron scattering data f</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3211628"/>
-<updated>2026-11-30T11:31:50+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The paper uses low-energy solar neutrino-electron scattering data from PandaX-4T and XENONnT to constrain anomaly-free U(1)_X dark photon models with kinetic and mass mixing. It derives exclusion limits for six benchmark models and model-independent limits for the pure kinetic and pure mass mixing cases. Ton-scale dark matter detectors thus also constrain new physics in the neutrino sector.</summary>
+<updated>2026-12-01T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The paper constrains anomaly-free dark photon models with low-energy solar neutrino-electron scattering data from PandaX-4T and XENONnT. It derives exclusion limits for six benchmark models and finds that their stringency correlates with the leptonic charge assignments. It also gives model-independent limits for pure kinetic and pure mass mixing.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/623443f90249b76a</id>
+<title>The paper studies how far kiloton-scale detectors such as Hyper-Kamiokande can measure the primary cosmic-ray </title>
+<link rel="alternate" href="https://inspirehep.net/literature/3220874"/>
+<updated>2026-12-01T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The paper studies how far kiloton-scale detectors such as Hyper-Kamiokande can measure the primary cosmic-ray spectrum through the atmospheric neutrino flux. It argues that future detectors can distinguish cosmic-ray models with high statistical significance, even with uncertainties in cross sections and hadronic interactions.</summary>
 </entry>
 </feed>
