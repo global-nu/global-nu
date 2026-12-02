@@ -23,8 +23,10 @@ from __future__ import annotations
 
 import argparse
 import datetime as _dt
+import os
 import subprocess
 import sys
+import time
 
 from . import affinity
 from . import cache, conferences as conf_mod, fetch_arxiv, fetch_feeds
@@ -60,6 +62,10 @@ def _safe(step: str, fn, log, default):
 # is recomputed on every run, so a month-old record is still correct; 28 days
 # stays inside cache.prune(keep_days=30).
 CONF_FALLBACK_DAYS = 28
+
+# How long a scheduled run waits for another run's lock before giving up.
+LOCK_WAIT_SECONDS = 15 * 60
+LOCK_POLL_SECONDS = 20
 
 
 def _recover_conferences(source: str, records: list[dict], cfg: dict,
@@ -653,15 +659,39 @@ def main(argv: list[str] | None = None) -> int:
     if args.if_landmark:
         return landmark_check(args)
 
-    try:
-        with run_lock():
-            return run(dry_run=args.dry_run,
-                       use_ai=not args.no_ai and not args.from_cache,
-                       do_build=not args.no_build, verbose=not args.quiet,
-                       from_cache=args.from_cache)
-    except LockBusy as exc:
-        print(f"another run is in progress ({exc}) — nothing done", file=sys.stderr)
-        return 0
+    # The agents send stdout/stderr nowhere (a log redirect is what killed the
+    # daily agent in August, see the launchd templates), so anything that is
+    # only printed is lost. On 30 November and 2 December 2026 the 07:45 run
+    # left no line at all and the watchdog had to publish at 12:30; this line
+    # tells a run that never started from one that started and gave up.
+    log = get_logger("news", verbose=not args.quiet)
+    log.info("pipeline invoked (pid %d, args %s)", os.getpid(),
+             " ".join(argv if argv is not None else sys.argv[1:]) or "-")
+    deadline = time.monotonic() + LOCK_WAIT_SECONDS
+    waited = False
+    while True:
+        try:
+            with run_lock():
+                if waited:
+                    log.info("lock free, starting")
+                return run(dry_run=args.dry_run,
+                           use_ai=not args.no_ai and not args.from_cache,
+                           do_build=not args.no_build, verbose=not args.quiet,
+                           from_cache=args.from_cache)
+        except LockBusy as exc:
+            # The hourly landmark check takes the same lock for a few seconds
+            # and longer if a feed hangs; giving up at once cost the site a
+            # morning. Wait for it, but not past the point where the other
+            # run is plausibly a whole pipeline that will publish anyway.
+            if time.monotonic() >= deadline:
+                log.error("another run still holds the lock after %d min "
+                          "(%s) — nothing done", LOCK_WAIT_SECONDS // 60, exc)
+                return 1
+            if not waited:
+                log.warning("another run holds the lock (%s) — waiting up to "
+                            "%d min", exc, LOCK_WAIT_SECONDS // 60)
+                waited = True
+            time.sleep(LOCK_POLL_SECONDS)
 
 
 if __name__ == "__main__":
