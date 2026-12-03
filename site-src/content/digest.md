@@ -22,26 +22,19 @@ katex: false
 
 <div class="autogen">
 <span aria-hidden="true">⚠</span>
-<div><b>This page is generated automatically by a script from the arXiv RSS feeds,
+<div><b>This page is generated automatically by a script from the arXiv API,
 and may contain errors.</b>
-<span class="stamp">Last successful update: 02 December 2026, 12:33 CET</span></div>
+<span class="stamp">Last successful update: 03 December 2026, 08:06 CET</span></div>
 </div>
-<p class="digest-dates small"><b>This edition:</b> arXiv announcement of 2 Dec 2026. Each entry gives its own dates: first submission, latest update when there is one, and announcement when the source states it. Submission dates are not in the announcement feed.</p>
+<p class="digest-dates small"><b>This edition:</b> preprints first submitted 29 Nov 2026 – 2 Dec 2026. Each entry gives its own dates: first submission, latest update when there is one, and announcement when the source states it. arXiv announces submissions on its own schedule, so the newest of these may not have been announced yet.</p>
 <!-- QUIET:BEGIN -->
 <!-- QUIET:END -->
 
-<p class="small muted">arXiv's API was refusing requests when this page was
-built, so today's list comes from its per-category RSS feeds instead: these
-are the preprints <b>announced today</b> — new submissions and papers
-cross-listed into these categories — rather than the rolling seven days the
-API answers. Same categories, same keyword ranking, same everything else.</p>
-
 <div class="section-head"><h2>Experimental</h2>
-<p>2 preprints</p></div>
+<p>1 preprint</p></div>
 
 <ul class="list list--news">
-<li><b><a href="https://arxiv.org/abs/2611.18824">Sensitivity of the SHiP experiment at CERN to sterile-neutrino-induced oscillations</a></b><span>SHiP Collaboration · announced 2 Dec 2026</span><span class="tags"><span class="tag">hep-ex</span><span class="tag">hep-ph</span></span></li>
-<li><b><a href="https://arxiv.org/abs/2612.01425">Projected Sensitivity to Lepton Flavor Violating Axions at MACE</a></b><span>Guihao Lu, Siyuan Chen, Shihan Zhao et al. · announced 2 Dec 2026</span><span class="tags"><span class="tag">hep-ex</span><span class="tag">hep-ph</span></span></li>
+<li><b><a href="https://arxiv.org/abs/2612.04133">Event reconstruction of low-energy neutrino interactions in DUNE's Far Detectors</a></b><span>DUNE Collaboration, S. Abbaslu, F. Abd Alrahman et al. · first submitted 2 Dec 2026</span><span class="tags"><span class="tag">hep-ex</span><span class="tag">physics.ins-det</span></span></li>
 </ul>
 
 
@@ -50,26 +43,30 @@ API answers. Same categories, same keyword ranking, same everything else.</p>
 ::: section alt
 
 <div class="section-head"><h2>Theory</h2>
-<p>11 preprints</p></div>
+<p>15 preprints</p></div>
 
 <ul class="list list--news">
-<li><b><a href="https://arxiv.org/abs/2612.01847">Effects of variation of SUSY-breaking scale on radiative breaking of μ-τ reflection symmetry in the minimal seesaw</a></b><span>Prokash Pegu, Chandan Duarah · announced 2 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span></span></li>
-<li><b><a href="https://arxiv.org/abs/2612.01888">Quantum Complementarity as a Probe of Neutrino-Environment Entanglement and Decay-Induced CP Violation</a></b><span>Rajrupa Banerjee, Chinmay Dwibedi, Prasanta K. Panigrahi et al. · announced 2 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span></span></li>
-<li><b><a href="https://arxiv.org/abs/2612.02366">Charged-lepton asymmetries reshape neutrino flavor evolution in the early Universe</a></b><span>Julien Froustey, Cyril Pitrou · announced 2 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span><span class="tag">astro-ph.CO</span></span></li>
-<li><b><a href="https://arxiv.org/abs/2612.00166">Cosmic Distances from Neutrino Spectra</a></b><span>Gonzalo Herrera · announced 2 Dec 2026</span><span class="tags"><span class="tag">astro-ph.CO</span><span class="tag">astro-ph.GA</span><span class="tag">astro-ph.HE</span></span></li>
-<li><b><a href="https://arxiv.org/abs/2612.00669">A Fixed-Target Neutrino Experiment with Muon Accelerators: Probing GeV-Scale Heavy Neutral Leptons</a></b><span>Kensuke Akita, Tatsuya Yokoyama · announced 2 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span><span class="tag">hep-ex</span></span></li>
-<li><b><a href="https://arxiv.org/abs/2612.02406">Measuring the flavor composition of high-energy astrophysical neutrino sources</a></b><span>Mauricio Bustamante · announced 2 Dec 2026</span><span class="tags"><span class="tag">astro-ph.HE</span><span class="tag">hep-ex</span><span class="tag">hep-ph</span></span></li>
-<li><b><a href="https://arxiv.org/abs/2612.00164">Spectral splits in electron-capture supernovae are unstable</a></b><span>Dwaipayan Mukherjee, Damiano F. G. Fiorillo, Georg G. Raffelt et al. · announced 2 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span><span class="tag">astro-ph.HE</span></span></li>
-<li><b><a href="https://arxiv.org/abs/2612.00994">Fermionic Dark Matter Absorption: Supernova Bounds and the Geochemical Ceiling</a></b><span>Nicole F. Bell, Jayden L. Newstead, Michael B. G. Verde · announced 2 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span></span></li>
-<li><b><a href="https://arxiv.org/abs/2612.00367">Searching for Dark Matter Lines in the Public XRISM Archive and Prospects</a></b><span>Wen Yin, Yutaka Fujita, Yuichiro Ezoe et al. · announced 2 Dec 2026</span><span class="tags"><span class="tag">astro-ph.HE</span><span class="tag">astro-ph.CO</span><span class="tag">hep-ph</span></span></li>
-<li><b><a href="https://arxiv.org/abs/2612.02397">O(α²⁾ ultrasoft-photon corrections to neutron and nuclear beta decays</a></b><span>Òscar L. Crosas, Emanuele Mereghetti · announced 2 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span><span class="tag">hep-lat</span><span class="tag">nucl-ex</span></span></li>
-<li><b><a href="https://arxiv.org/abs/2612.02352">Measuring the Lateral Distribution of Muons in Air Showers with IceTop</a></b><span>Lincoln Draper (for the IceCube Collaboration), Dennis Soldin (for the IceCube Collaboration) · announced 2 Dec 2026</span><span class="tags"><span class="tag">astro-ph.HE</span><span class="tag">astro-ph.IM</span></span></li>
+<li><b><a href="https://arxiv.org/abs/2611.40577">Neutrino Oscillation and Dark Matter Phenomenology in the Scotogenic Model with Non-Holomorphic Modular A₄ Symmetry</a></b><span>Nilima Chakra, Priya, B. C. Chauhan et al. · first submitted 30 Nov 2026</span><span class="tags"><span class="tag">hep-ph</span></span></li>
+<li><b><a href="https://arxiv.org/abs/2612.02500">Ring neutrino mass model of a non-holomorphic modular A₄ symmetry</a></b><span>Hatsume Chujo, Shilpa Jangid, Keiko I. Nagao et al. · first submitted 30 Nov 2026</span><span class="tags"><span class="tag">hep-ph</span></span></li>
+<li><b><a href="https://arxiv.org/abs/2612.04067">Quantum spacetime signatures in neutrino oscillation phases</a></b><span>Michele Arzano, Miriam Cozzolino, Antonio Del Prete et al. · first submitted 2 Dec 2026</span><span class="tags"><span class="tag">hep-th</span><span class="tag">gr-qc</span><span class="tag">hep-ph</span></span></li>
+<li><b><a href="https://arxiv.org/abs/2611.41339">Leptonic CP phase correlations from modified TBM mixing and its modular A₄ realization in light of the latest JUNO results</a></b><span>Sin Kyu Kang, Ranjeet Kumar · first submitted 30 Nov 2026</span><span class="tags"><span class="tag">hep-ph</span></span></li>
+<li><b><a href="https://arxiv.org/abs/2612.02636">Sterile neutrino dark matter and gravitational waves in a supercooled Universe</a></b><span>Jondalar Kuß, Laura Sagunski, Daniel Schmitt · first submitted 1 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span><span class="tag">astro-ph.CO</span></span></li>
+<li><b><a href="https://arxiv.org/abs/2611.40345">Nonlinear Dirac Neutrino Oscillations in Matter: Conserved Current, Effective Flavor Dynamics, and Trace Sensitivity</a></b><span>Jianlong Lu, Zhi Hao Quek, Wei Khim Ng et al. · first submitted 30 Nov 2026</span><span class="tags"><span class="tag">hep-ph</span></span></li>
+<li><b><a href="https://arxiv.org/abs/2611.39418">Probing CPT Violation with High-Energy Neutrinos: Channel-Resolved Oscillations in Earth Matter from TeV to PeV</a></b><span>Anurag Sharma, Bipin Singh Koranga, Vivek Kumar Nautiyal · first submitted 29 Nov 2026</span><span class="tags"><span class="tag">hep-ph</span></span></li>
+<li><b><a href="https://arxiv.org/abs/2611.41400">Mass-Weighted Coherence Zeros and Ordering-Dependent Survival Bounds in Three-Flavor Neutrinos</a></b><span>Zhongze Guo 1, Bei Xu · first submitted 30 Nov 2026</span><span class="tags"><span class="tag">hep-ph</span><span class="tag">quant-ph</span></span></li>
+<li><b><a href="https://arxiv.org/abs/2612.01847">Effects of variation of SUSY-breaking scale on radiative breaking of μ-τ reflection symmetry in the minimal seesaw</a></b><span>Prokash Pegu, Chandan Duarah · first submitted 1 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span></span></li>
+<li><b><a href="https://arxiv.org/abs/2611.41882">Neutrino Masses, Dark Matter, and Collider Constraints in a [SU(2)×U(1)]² Model</a></b><span>Amine Ahriche, Nabil Baouche, Aldo Deandrea et al. · first submitted 30 Nov 2026</span><span class="tags"><span class="tag">hep-ph</span></span></li>
+<li><b><a href="https://arxiv.org/abs/2612.02366">Charged-lepton asymmetries reshape neutrino flavor evolution in the early Universe</a></b><span>Julien Froustey, Cyril Pitrou · first submitted 1 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span><span class="tag">astro-ph.CO</span></span></li>
+<li><b><a href="https://arxiv.org/abs/2612.01888">Quantum Complementarity as a Probe of Neutrino-Environment Entanglement and Decay-Induced CP Violation</a></b><span>Rajrupa Banerjee, Chinmay Dwibedi, Prasanta K. Panigrahi et al. · first submitted 1 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span></span></li>
+<li><b><a href="https://arxiv.org/abs/2611.41018">Testing Negative Effective Neutrino Mass Cosmologies with 21 cm Observations</a></b><span>YiCheng Dai, Wei Liao · first submitted 30 Nov 2026</span><span class="tags"><span class="tag">astro-ph.CO</span><span class="tag">hep-ph</span></span></li>
+<li><b><a href="https://arxiv.org/abs/2611.40455">Probing the Origin of Neutrino Mass with Intense Muon Beams</a></b><span>Carlos A. Argüelles, Gonzalo Herrera, Nicholas W. Kamp et al. · first submitted 30 Nov 2026</span><span class="tags"><span class="tag">hep-ph</span><span class="tag">hep-ex</span></span></li>
+<li><b><a href="https://arxiv.org/abs/2612.00166">Cosmic Distances from Neutrino Spectra</a></b><span>Gonzalo Herrera · first submitted 30 Nov 2026</span><span class="tags"><span class="tag">astro-ph.CO</span><span class="tag">astro-ph.GA</span><span class="tag">astro-ph.HE</span></span></li>
 </ul>
 
 
 <p class="small muted">Selection and ranking are deterministic:
-arXiv's RSS feeds
-are queried for the configured categories, every
+arXiv's API
+is queried for the configured categories, every
 record that names the field is admitted, and those are scored against the
 fixed keyword list below. No model is involved in choosing what appears here. The split
 between the two streams is by the preprint's primary arXiv category:
@@ -85,8 +82,9 @@ still appears under theory.</p>
 
 <!-- ARCHIVE:BEGIN -->
 <ul class="archive">
-  <li><time datetime="2026-12-02">2 December 2026</time><a href="digest/2026-12-02.html">Digest of 2026-12-02</a><span class="count">13 papers</span></li>
-  <li><time datetime="2026-11-30">30 November 2026</time><a href="digest/2026-11-30.html">Digest of 2026-11-30</a><span class="count">4 papers</span></li>
+  <li><time datetime="2026-12-02">2 December 2026</time><a href="digest/2026-12-02.html">Digest of 2026-12-02</a><span class="count">15 papers</span></li>
+  <li><time datetime="2026-12-01">1 December 2026</time><a href="digest/2026-12-01.html">Digest of 2026-12-01</a><span class="count">4 papers</span></li>
+  <li><time datetime="2026-11-30">30 November 2026</time><a href="digest/2026-11-30.html">Digest of 2026-11-30</a><span class="count">9 papers</span></li>
   <li><time datetime="2026-11-29">29 November 2026</time><a href="digest/2026-11-29.html">Digest of 2026-11-29</a><span class="count">1 paper</span></li>
   <li><time datetime="2026-11-27">27 November 2026</time><a href="digest/2026-11-27.html">Digest of 2026-11-27</a><span class="count">3 papers</span></li>
   <li><time datetime="2026-11-26">26 November 2026</time><a href="digest/2026-11-26.html">Digest of 2026-11-26</a><span class="count">1 paper</span></li>
@@ -94,9 +92,8 @@ still appears under theory.</p>
   <li><time datetime="2026-11-24">24 November 2026</time><a href="digest/2026-11-24.html">Digest of 2026-11-24</a><span class="count">5 papers</span></li>
   <li><time datetime="2026-11-23">23 November 2026</time><a href="digest/2026-11-23.html">Digest of 2026-11-23</a><span class="count">3 papers</span></li>
   <li><time datetime="2026-11-22">22 November 2026</time><a href="digest/2026-11-22.html">Digest of 2026-11-22</a><span class="count">2 papers</span></li>
-  <li><time datetime="2026-11-20">20 November 2026</time><a href="digest/2026-11-20.html">Digest of 2026-11-20</a><span class="count">4 papers</span></li>
-  <li><time datetime="2026-12">December 2026</time><a href="digest/2026-12.html">All of December 2026</a><span class="count">13 papers</span></li>
-  <li><time datetime="2026-11">November 2026</time><a href="digest/2026-11.html">All of November 2026</a><span class="count">118 papers</span></li>
+  <li><time datetime="2026-12">December 2026</time><a href="digest/2026-12.html">All of December 2026</a><span class="count">19 papers</span></li>
+  <li><time datetime="2026-11">November 2026</time><a href="digest/2026-11.html">All of November 2026</a><span class="count">123 papers</span></li>
   <li><time datetime="2026-10">October 2026</time><a href="digest/2026-10.html">All of October 2026</a><span class="count">121 papers</span></li>
   <li><time datetime="2026-09">September 2026</time><a href="digest/2026-09.html">All of September 2026</a><span class="count">137 papers</span></li>
   <li><time datetime="2026-08">August 2026</time><a href="digest/2026-08.html">All of August 2026</a><span class="count">76 papers</span></li>
