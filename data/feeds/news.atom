@@ -5,104 +5,104 @@
 <subtitle>Summaries written automatically with AI from fetched sources; each links to its source.</subtitle>
 <link rel="alternate" type="text/html" href="https://global-nu.org/news.html"/>
 <link rel="self" type="application/atom+xml" href="https://global-nu.org/data/feeds/news.atom"/>
-<updated>2026-12-03T07:06:24+00:00</updated>
+<updated>2026-12-04T06:47:04+00:00</updated>
 <author><name>global-nu.org, Bari group</name></author>
 <entry>
-<id>https://global-nu.org/news/2b7b7d1e978c4682</id>
-<title>DUNE construction</title>
-<link rel="alternate" href="https://www.bhpioneer.com/local_news/dune-construction-begins/article_601a4c0b-b7c9-4d01-af3f-473a9dfa65dd.html"/>
-<updated>2026-12-03T07:06:24+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Fermilab, CERN and SURF crews have started building the first of two cryostats, the insulated containers that will hold liquid argon for DUNE. A separate Fermilab news item reports a progress briefing for government leaders and residents at the Sanford Lab visitor centre, where Fermilab representatives discussed the project and infrastructure for the caverns.</summary>
+<id>https://global-nu.org/news/88b9339ec619cf51</id>
+<title>IceCube Nobel Prize</title>
+<link rel="alternate" href="https://cerncourier.com/a/francis-halzen-wins-the-nobel-prize/"/>
+<updated>2026-12-04T06:47:04+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. CERN Courier reports that Francis Halzen was awarded the 2026 Nobel Prize in Physics for his decisive contributions to the IceCube Neutrino Observatory. The record gives no further detail on the citation.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/f9e98b30296342dc</id>
-<title>DUNE low-energy reconstruction</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.04133"/>
-<updated>2026-12-03T07:06:24+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The DUNE Collaboration presents what it calls the first end-to-end reconstruction pipeline for 4-70 MeV neutrino interactions in the Phase I far detector modules, Horizontal-Drift and Vertical-Drift. It describes two approaches, one of which is a near-threshold 3D-clustering method optimised for the 4-19 MeV solar neutrino range.</summary>
+<id>https://global-nu.org/news/cf5d51f7cdbcd3b2</id>
+<title>IceCube fractional charges</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.02514"/>
+<updated>2026-12-04T06:47:04+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Using 12 years of data from the full detector, IceCube searched for naturally occurring particles with charge between e/3 and 2e/3. For an isotropic flux near the detector the analysis sets limits of the order of 10^-15 cm^-2 s^-1 sr^-1, which the authors describe as world-leading. Such particles appear in numerous theories beyond the Standard Model, in particular supersymmetric ones.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/4191b5e192509bef</id>
-<title>KM3NeT/ARCA diffuse emission</title>
-<link rel="alternate" href="https://www.km3net.org/all-sky-and-galactic-ridge-neutrino-emission/"/>
-<updated>2026-12-03T07:06:24+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. KM3NeT published a search for all-sky and Galactic Ridge diffuse neutrino emission using the first configurations of ARCA with 6, 8, 19 and 21 detection units, a total livetime of 640 days. The all-sky fit gives a spectral index of 3.00 with asymmetric uncertainties of +0.30 and -0.35 at 68% credible level. The Galactic Ridge fit does not yield a result in the portion of the abstract provided.</summary>
+<id>https://global-nu.org/news/7b3646cb8186e7d4</id>
+<title>IceCube and gravitational waves</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.41349"/>
+<updated>2026-12-04T06:47:04+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. IceCube searched its archival all-flavour sub-TeV sample for neutrinos of O(10-100) GeV from sub-threshold gravitational-wave candidates of the LIGO-Virgo-KAGRA third observing run. Earlier follow-up analyses of the same sub-threshold alerts with TeV-PeV neutrinos found no correlations. The record excerpt does not give the outcome of the new search.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/2a3074fe8392c6fa</id>
-<title>KM3NeT/ARCA stacking</title>
-<link rel="alternate" href="https://www.km3net.org/stacking-search-for-extreme-objects-in-the-universe/"/>
-<updated>2026-12-03T07:06:24+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. A new KM3NeT/ARCA paper searches for high-energy neutrino emission by stacking signals from ultra-luminous infrared galaxies and blazars. The news item describes the method, in which signals from astronomical objects are combined, but the excerpt does not give the result.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/1f5aa6f37524bc2b</id>
+<id>https://global-nu.org/news/2f05786a049bf36e</id>
 <title>KM3NeT Lorentz invariance</title>
 <link rel="alternate" href="https://physicsworld.com/a/underwater-neutrino-detector-sets-new-limits-on-einsteins-special-relativity/"/>
-<updated>2026-12-03T07:06:24+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Physics World reports that the KM3NeT collaboration finds no violation of Lorentz invariance and sets new limits on special relativity using an underwater neutrino detector. The record gives no numerical limit.</summary>
+<updated>2026-12-04T06:47:04+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Physics World reports that the KM3NeT collaboration finds no violation of Lorentz invariance and sets new limits on departures from special relativity. The headline qualifies the result with 'yet', and the record gives no numerical limit.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/092444532adceeb2</id>
-<title>IceCube exotic searches</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.02514"/>
-<updated>2026-12-03T07:06:24+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. IceCube searched 12 years of full-detector data for naturally occurring fractionally charged particles with charge between e/3 and 2e/3. For an isotropic flux the collaboration sets limits of the order of 10^-15 cm^-2 s^-1 sr^-1, described as world-leading. A second analysis searches for 10-100 GeV neutrino emission coincident with sub-threshold gravitational-wave events from the third LIGO-Virgo-KAGRA observing run.</summary>
+<id>https://global-nu.org/news/98e06c237a5c4944</id>
+<title>KM3NeT/ARCA source searches</title>
+<link rel="alternate" href="https://www.km3net.org/stacking-search-for-extreme-objects-in-the-universe/"/>
+<updated>2026-12-04T06:47:04+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. KM3NeT released two papers based on ARCA data. One is a stacking search for high-energy neutrino emission from ultra-luminous infrared galaxies and blazars, where signals from many objects are combined. The other compares theoretical predictions with the first 2 years of ARCA data for an all-sky and a Galactic Ridge diffuse neutrino emission; the records give best-fit comparisons but no numbers.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/2eb6598d56fa8d80</id>
+<id>https://global-nu.org/news/0199f404fd30dfc0</id>
 <title>KM3NeT atmospheric muons</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.03649"/>
-<updated>2026-12-03T07:06:24+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The KM3NeT Collaboration introduces a new parameterisation in the MUPAGE atmospheric muon bundle generator, based on the Daemonflux model, to describe single muons and muon bundles in its deep-sea detectors. The work is linked to the Muon Puzzle, in which simulations underestimate atmospheric muon data reported by several cosmic-ray experiments.</summary>
+<updated>2026-12-04T06:47:04+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The KM3NeT collaboration introduced a new parameterisation in the MUPAGE muon bundle generator, based on the Daemonflux model, for the flux and energy distribution of single muons and muon bundles in the deep-sea detectors. The work is tied to the Muon Puzzle, in which simulations underestimate atmospheric muon data in several cosmic-ray experiments.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/ccec265f642e958e</id>
-<title>Panofsky Prize</title>
-<link rel="alternate" href="https://news.fnal.gov/2026/11/fermilabs-sam-zeller-awarded-w-k-h-panofsky-prize/"/>
-<updated>2026-12-03T07:06:24+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Fermilab's Sam Zeller received the W.K.H. Panofsky Prize. The citation is for co-leadership of MicroBooNE, which advanced liquid-argon time projection chamber technology for neutrino detection.</summary>
+<id>https://global-nu.org/news/7075e4706f22e596</id>
+<title>DUNE low-energy reconstruction</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.04133"/>
+<updated>2026-12-04T06:47:04+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The DUNE Collaboration presented what it calls the first end-to-end reconstruction pipeline for 4-70 MeV neutrino interactions in the Phase I far detector modules, Horizontal-Drift and Vertical-Drift. A near-threshold 3D-clustering method is evaluated for 4-30 MeV and optimised for 4-19 MeV solar neutrinos. The target physics is supernova and solar neutrinos in the presence of radioactive backgrounds.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/0f86ddeb3523f74b</id>
-<title>The paper derives the neutrino emissivity of direct-Urca processes involving Δ isobars in neutron star matter</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3211621"/>
-<updated>2026-12-03T07:06:24+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The paper derives the neutrino emissivity of direct-Urca processes involving Δ isobars in neutron star matter. Δ isobars are proposed to exist in the dense cores of massive neutron stars, and the abstract states that their contribution to neutrino emission had not been explicitly computed before.</summary>
+<id>https://global-nu.org/news/467d83a2f5764a5c</id>
+<title>LZ nuclear recoils</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.41671"/>
+<updated>2026-12-04T06:47:04+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. LZ reported light and charge yields of nuclear recoils in liquid xenon from deuterium-deuterium neutron calibration. These data informed the model used in its recent search for nuclear recoils from 8B solar neutrinos and low-mass dark matter. The mean yields agree with global averages, but the data suggest that fluctuations in light and charge production are not fully described by current models.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/d86e4386901873cc</id>
-<title>The authors compute charged-current (anti)neutrino cross sections on 129Xe and 131Xe, including meson-exchange</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3234898"/>
-<updated>2026-12-03T07:06:24+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The authors compute charged-current (anti)neutrino cross sections on 129Xe and 131Xe, including meson-exchange contributions, using the microscopic quasiparticle-phonon model. No measured cross sections exist for these nuclei, so liquid-xenon detectors for dark matter and neutrino physics depend on such calculations.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/ce08cfd59f8de3f3</id>
-<title>The paper uses the 7Li recoil peak measured after 7Be electron capture by Smolsky et al</title>
+<id>https://global-nu.org/news/aeac9a90a7e5e96d</id>
+<title>The paper revisits the Smolsky et al</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3232939"/>
-<updated>2026-12-03T07:06:24+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The paper uses the 7Li recoil peak measured after 7Be electron capture by Smolsky et al. to estimate the spatial extent of the neutrino wave packet. It starts from the measured width (FWHM 6.7 eV) and the decoherence timescale that sets the energy uncertainty of the emitted particles.</summary>
+<updated>2026-12-04T06:47:04+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The paper revisits the Smolsky et al. measurement of the 7Li recoil peak after K-capture decay of 7Be and uses its measured width (FWHM 6.7 eV, sigma_E 2.9 eV) to determine the spatial extent of the neutrino wave packet. It matters because the wave-packet size is set by the production mechanism and decoherence, which bears on when oscillation coherence is lost.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/83036e68a34cd625</id>
-<title>The authors study how well kiloton-scale detectors such as Hyper-Kamiokande could determine the primary cosmic</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3220874"/>
-<updated>2026-12-03T07:06:24+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The authors study how well kiloton-scale detectors such as Hyper-Kamiokande could determine the primary cosmic-ray spectrum from the atmospheric neutrino flux. They report that future detectors can distinguish between cosmic-ray models with high statistical significance, including uncertainties in cross sections and hadronic interactions.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/f447833d4d7eae97</id>
-<title>The paper proves that any completely positive trace-preserving evolution covariant under rotations of the mass</title>
+<id>https://global-nu.org/news/a89eee585c6bc65c</id>
+<title>The paper proves a no-go theorem: any completely positive trace-preserving evolution of two-flavour oscillatio</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3217753"/>
-<updated>2026-12-03T07:06:24+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The paper proves that any completely positive trace-preserving evolution covariant under rotations of the mass-coherence plane is blind to a Majorana phase in two-flavour oscillations. It also shows that a rate anisotropy in the environment can supply a phase reference, which gives the exact time dependence of the signal.</summary>
+<updated>2026-12-04T06:47:04+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The paper proves a no-go theorem: any completely positive trace-preserving evolution of two-flavour oscillations that is covariant under rotations of the mass-coherence plane is exactly blind to a Majorana phase. An anisotropy in the transverse decoherence rates can supply a phase reference, and the paper gives the resulting time dependence. It tells one which open-system models can, in principle, make the Majorana phase observable in oscillations.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/73dcd53add7319ab</id>
-<title>The authors give semianalytic approximations for the quasisteady outcome of slow and fast flavour conversion i</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3188570"/>
-<updated>2026-12-03T07:06:24+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The authors give semianalytic approximations for the quasisteady outcome of slow and fast flavour conversion in neutrino-dense systems. They report agreement with multiangle and multienergy solutions of the kinetic equations independent of mass ordering, which is intended for use as a subgrid scheme in supernova simulations.</summary>
+<id>https://global-nu.org/news/0bb655da7d34df44</id>
+<title>The authors compute charged-current (anti)neutrino scattering cross sections off 129Xe and 131Xe, including me</title>
+<link rel="alternate" href="https://inspirehep.net/literature/3234898"/>
+<updated>2026-12-04T06:47:04+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The authors compute charged-current (anti)neutrino scattering cross sections off 129Xe and 131Xe, including meson-exchange contributions, with G-matrix-based two-nucleon interactions in the microscopic quasiparticle-phonon model. No direct measurements of these cross sections exist, so liquid-xenon dark matter and neutrino detectors have to rely on calculations like this one.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/99e37c7c0bfbdef0</id>
+<title>The paper studies how kiloton-scale detectors such as Hyper-Kamiokande could constrain the primary cosmic-ray </title>
+<link rel="alternate" href="https://inspirehep.net/literature/3220874"/>
+<updated>2026-12-04T06:47:04+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The paper studies how kiloton-scale detectors such as Hyper-Kamiokande could constrain the primary cosmic-ray spectrum from the atmospheric neutrino flux, and introduces a technique to reconstruct it. The authors report that future detectors can distinguish cosmic-ray models with high statistical significance even with cross-section and hadronic-interaction uncertainties.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/cefae79e66d7f041</id>
+<title>The paper uses solar neutrino measurements from Borexino, SNO and Super-Kamiokande to constrain an ultralight </title>
+<link rel="alternate" href="https://inspirehep.net/literature/3208620"/>
+<updated>2026-12-04T06:47:04+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The paper uses solar neutrino measurements from Borexino, SNO and Super-Kamiokande to constrain an ultralight vector boson of a gauged U(1) L_mu - L_tau symmetry. Through kinetic mixing with the photon the boson adds a matter potential in the Sun and changes the MSW oscillations. It also discusses prospects for JUNO and XLZD.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/eafb00b6040b7996</id>
+<title>The authors set limits on anomaly-free U(1)_X dark photon models, with kinetic and mass mixing, from low-energ</title>
+<link rel="alternate" href="https://inspirehep.net/literature/3211628"/>
+<updated>2026-12-04T06:47:04+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The authors set limits on anomaly-free U(1)_X dark photon models, with kinetic and mass mixing, from low-energy solar neutrino-electron elastic scattering in PandaX-4T and XENONnT. They treat six benchmark models and also give model-independent limits for pure kinetic and pure mass mixing. The strength of the limits follows the leptonic charge assignments of each model.</summary>
 </entry>
 </feed>
