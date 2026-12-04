@@ -5,7 +5,7 @@
 <subtitle>Neutrino preprints ranked by relevance, rebuilt every morning. Selected by keyword score; no model involved.</subtitle>
 <link rel="alternate" type="text/html" href="https://global-nu.org/digest.html"/>
 <link rel="self" type="application/atom+xml" href="https://global-nu.org/data/feeds/digest.atom"/>
-<updated>2026-12-02T00:00:00Z</updated>
+<updated>2026-12-03T00:00:00Z</updated>
 <author><name>global-nu.org, Bari group</name></author>
 <entry>
 <id>https://arxiv.org/abs/2611.40577</id>
@@ -17,6 +17,30 @@
 <author><name>B. C. Chauhan et al.</name></author>
 <category term="hep-ph"/>
 <summary type="text">Neutrino oscillation experiments have established that neutrinos are massive, yet the origin of their masses, the flavour structure of lepton mixing, and the nature of dark matter remain unresolved. Non-holomorphic modular symmetry, in which Yukawa couplings are polyharmonic Maaß forms controlled by a single complex modulus, offers a flavon-free way to fix the flavour structure, but its implications for the dark sector of radiative neutrino mass models have not been examined against the latest oscillation data. We study a scotogenic model with non-holomorphic modular $A_4$ symmetry in which an accidental $Z_2$ symmetry forbids tree-level neutrino masses and stabilises the dark-matter candidate, which can be either the lightest singlet Majorana fermion or the neutral inert scalar. A $χ^2$ fit to the NuFIT~6.1 global data in normal ordering shows that the oscillation observables are reproduced only within a restricted region of the modulus, yielding predictions for the CP-violating phases while keeping the sum of neutrino masses and the effective Majorana mass below current cosmological and neutrinoless double-beta decay bounds. Because only a subset of the scalar-sector parameters …</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.06129</id>
+<title>Investigating Leptogenesis in a Modular $A_4$ Type-III Seesaw framework with Fast Cosmic Expansion</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.06129"/>
+<updated>2026-12-03T00:00:00Z</updated>
+<author><name>Debjyoti Dutta</name></author>
+<author><name>Priya</name></author>
+<author><name>B. C. Chauhan</name></author>
+<category term="hep-ph"/>
+<summary type="text">In this work, we investigate a non-holomorphic modular $A_4$ extension of the Standard Model(SM) based on the Type-III seesaw mechanism, and study its implications for neutrino masses and leptogenesis. The non-holomorphic modular symmetry constrains the flavor structure of the Yukawa sector, while the additional scalar field modifies the expansion history of the early Universe, leading to a fast-expanding cosmological background during the leptogenesis epoch. The resulting neutrino mass matrices are tested with current neutrino oscillation data through a $χ^2$ analysis employing the experimentally allowed ranges of the neutrino mixing parameters and mass-squared differences. We further examine the generation of the baryon asymmetry via thermal leptogenesis arising from the CP-violating, out-of-equilibrium decays of the lightest fermion triplet. The mass spectrum of the fermion triplets is found to be consistent with the Davidson-Ibarra bound, allowing for a CP asymmetry sufficient to reproduce the observed baryon-to-photon ratio. We show that the enhanced Hubble expansion rate induced by the scalar field can significantly modify the washout dynamics and the resulting lepton …</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.04528</id>
+<title>Neutrinoless double beta decay: an Effective Field Theory perspective</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.04528"/>
+<updated>2026-12-02T00:00:00Z</updated>
+<author><name>Luigi Coraggio</name></author>
+<author><name>Jordy de Vries</name></author>
+<author><name>Heiko Hergert et al.</name></author>
+<category term="hep-ph"/>
+<category term="hep-lat"/>
+<category term="nucl-ex"/>
+<summary type="text">Neutrinoless double beta ($0νββ$) decay is one of the most sensitive probes of lepton number violation (LNV), and the only probe that could test the Majorana nature of the light neutrinos in the foreseeable future. Its observation would shed light on the origin of neutrino masses, on the baryon asymmetry of the Universe, and on physics beyond the Standard Model (BSM). With next-generation experiments aiming at half-life sensitivities of $10^{28}$ yr, the interpretation of $0νββ$ searches requires a framework that accommodates generic LNV mechanisms and yields decay rates with controlled hadronic and nuclear uncertainties. In this chapter we show how a tower of effective field theories (EFTs) provides such a framework. We organize BSM sources of LNV in the Standard Model EFT and match them onto chiral EFT to construct the hadronic LNV interactions and the $0νββ$ transition operators. We discuss how non-perturbative descriptions of QCD, such as lattice QCD, are needed to determine the short-distance coupling constants in the transition operators, and review the status of such determinations. We then discuss the progress of ab initio nuclear many-body methods towards nuclear matrix …</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2612.02500</id>
@@ -87,6 +111,17 @@
 <summary type="text">We present a numerical three-flavour study of neutrino and antineutrino propagation through a four-shell Earth model in the presence of a CPT-odd contribution to the effective Hamiltonian. The framework incorporates standard PMNS mixing, vacuum mass-squared terms, the charged-current matter potential, and a Hermitian CPT-odd matrix. Using ordered evolution through concentric Earth layers, we calculate all nine flavour transition probabilities, the normalized same-index neutrino-antineutrino channel asymmetry, and the zenith-angle dependence of the detector-level flavour composition for pion-decay, muon-damped, and neutron-decay source scenarios. The numerical implementation satisfies the unitarity of the PMNS matrix and evolution operator, together with probability conservation, to machine precision. At 100 TeV and vertical incidence, the calculated probability matrix agrees with the benchmark results within the quoted precision. Furthermore, the absolute normalized (e -&gt; mu) channel asymmetry exhibits an approximately E^(-1) dependence over the investigated energy range, consistent with the expected leading-order behaviour when the vacuum contribution acts as a perturbation to …</summary>
 </entry>
 <entry>
+<id>https://arxiv.org/abs/2612.04490</id>
+<title>Nonlocal Matter Refraction Drives Slow Neutrino Flavor Instabilities in Supernovae</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.04490"/>
+<updated>2026-12-02T00:00:00Z</updated>
+<author><name>Damiano F. G. Fiorillo</name></author>
+<author><name>Georg G. Raffelt</name></author>
+<category term="hep-ph"/>
+<category term="astro-ph.HE"/>
+<summary type="text">Despite the large matter potential $λ=\sqrt{2}G_F n_e$ in a supernova core, the much smaller mass-induced splitting $ω_E=Δm^2/2E$ can trigger "slow" instabilities of neutrino flavor coherence because, unlike the matter potential, $ω_E$ depends on neutrino energy $E$ and retains its sign for antineutrinos. These properties are shared by the small refractive shift $δ_E\llλ$ caused by the finite $W$-boson mass. We show that near and below the neutrinosphere, this nonlocal contribution can significantly exceed $ω_E$ and become the main driver of slow instabilities, which can thus occur without neutrino masses. Nonlocal refraction can also exceed collisional broadening, suggesting an important role in collisional flavor instabilities.</summary>
+</entry>
+<entry>
 <id>https://arxiv.org/abs/2611.41400</id>
 <title>Mass-Weighted Coherence Zeros and Ordering-Dependent Survival Bounds in Three-Flavor Neutrinos</title>
 <link rel="alternate" href="https://arxiv.org/abs/2611.41400"/>
@@ -150,40 +185,5 @@
 <category term="astro-ph.CO"/>
 <category term="hep-ph"/>
 <summary type="text">Recent baryon acoustic oscillation (BAO) measurements, when combined with cosmic microwave background (CMB) observations, have shown a preference for negative values of neutrino masses within the $Λ$CDM framework. In this work, we investigate whether future 21 cm observations can distinguish cosmologies with negative effective neutrino masses favored by CMB and BAO data from a reference cosmology with $\sum m_ν\simeq 0.06~{\rm eV}$. Using two phenomenological extrapolation schemes, we obtain three representative cosmologies with negative effective neutrino mass whose predictions for CMB and BAO observables are consistent. We then calculate the corresponding 21 cm power spectra and perform a Fisher matrix analysis for these cosmologies. We find that 21 cm observations alone have limited ability to distinguish the three representative cosmologies from the reference cosmology, primarily due to degeneracies between neutrino mass and other parameters. Extending 21 cm observations to higher redshifts and imposing external Gaussian priors on cosmological parameters from CMB + BAO observations can reduce parameter degeneracies and improve the ability to distinguish cosmologies with …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.40455</id>
-<title>Probing the Origin of Neutrino Mass with Intense Muon Beams</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.40455"/>
-<updated>2026-11-30T00:00:00Z</updated>
-<author><name>Carlos A. Argüelles</name></author>
-<author><name>Gonzalo Herrera</name></author>
-<author><name>Nicholas W. Kamp et al.</name></author>
-<category term="hep-ph"/>
-<category term="hep-ex"/>
-<summary type="text">Heavy neutral leptons (HNLs) can explain the origin and smallness of neutrino masses through a low-scale seesaw, but the smallest allowed mixings remain beyond existing experiments. To address this, we develop three HNL search strategies using intense proposed multi-TeV muon beams: a heavy neutrino factory, a muon beam dump, and a muon--ion collider. Together, their sensitivities reach at least two orders of magnitude beyond existing limits for HNL masses throughout the majority of the $1~{\rm MeV} \lesssim m_N \lesssim 100~{\rm GeV}$ range. Our muon beam dump strategy in particular reaches up to six orders of magnitude over existing limits at $m_N \sim 10~{\rm GeV}$, extending beyond the projected sensitivity of the $e^+e^-$ mode of the Future Circular Collider by over an order of magnitude. We propose three beam dump configurations that are sensitive to mixings predicted by the type~I seesaw model for $10\lesssim m_N/{\rm GeV} \lesssim 50$, the first existing or proposed experiment to reach this target for HNL masses above the kaon mass. Moreover, they cover a significant fraction of the parameter space for which HNLs can explain the matter-antimatter asymmetry of the Universe.</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.04133</id>
-<title>Event reconstruction of low-energy neutrino interactions in DUNE's Far Detectors</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.04133"/>
-<updated>2026-12-02T00:00:00Z</updated>
-<author><name>DUNE Collaboration</name></author>
-<author><name>S. Abbaslu</name></author>
-<author><name>F. Abd Alrahman et al.</name></author>
-<category term="hep-ex"/>
-<category term="physics.ins-det"/>
-<summary type="text">The Deep Underground Neutrino Experiment (DUNE) will have unique capabilities to detect 4-70 MeV neutrinos from astrophysical sources such as core-collapse supernovae and the Sun, requiring dedicated reconstruction tools that accurately estimate the energy of short particle tracks in the presence of radioactive backgrounds. This paper presents the first end-to-end reconstruction pipeline for low-energy neutrino interactions in the DUNE Phase I far detector modules: Horizontal-Drift (HD) and Vertical-Drift (VD). We describe two complementary approaches: a near-threshold 3D-clustering method evaluated for 4-30 MeV and optimized for the 4-19 MeV solar neutrino range, and an adapted version of the Pandora multi-algorithm Time Projection Chamber (TPC) pattern recognition framework tailored for supernova neutrino energies up to 70 MeV. These methods address key challenges, including abundant radioactive backgrounds and the topological transition of electron interactions from point-like to track- and finally shower-like signatures, with shower dominance above the critical energy of 30.5 MeV. We demonstrate high electron detection efficiency and incorporate Convolutional Neural Networks …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.00166</id>
-<title>Cosmic Distances from Neutrino Spectra</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.00166"/>
-<updated>2026-11-30T00:00:00Z</updated>
-<author><name>Gonzalo Herrera</name></author>
-<category term="astro-ph.CO"/>
-<category term="astro-ph.GA"/>
-<category term="astro-ph.HE"/>
-<summary type="text">The cosmic distance ladder has so far been built almost entirely with photons. Here we show that high-energy neutrinos can measure cosmic distances with their own spectra. In the coronae of accreting supermassive black holes, the maximum proton energy sets both the neutrino luminosity and the spectral index seen by neutrino telescopes, so that brighter sources appear harder, much as brighter type Ia supernovae fade more slowly. The spectrum fixes where the proton cutoff lies but not how much power is injected below it, but in coronal models that normalization is expected to follow the black hole mass. Calibrated on nearby sources with redshift-independent distances, the relation would turn neutrino telescopes into a distance ladder able to measure the Hubble constant below 10% precision and to test the opacity of the Universe to high-energy neutrinos. The two currently brightest Seyfert galaxies in IceCube data, NGC 1068 and NGC 4151, are consistent with the predicted relation. Once established with a larger population of sources, this luminosity-hardness calibration would enable an independent, direct neutrino cosmology.</summary>
 </entry>
 </feed>
