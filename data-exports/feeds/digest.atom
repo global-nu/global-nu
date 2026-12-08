@@ -5,7 +5,7 @@
 <subtitle>Neutrino preprints ranked by relevance, rebuilt every morning. Selected by keyword score; no model involved.</subtitle>
 <link rel="alternate" type="text/html" href="https://global-nu.org/digest.html"/>
 <link rel="self" type="application/atom+xml" href="https://global-nu.org/data/feeds/digest.atom"/>
-<updated>2026-12-04T00:00:00Z</updated>
+<updated>2026-12-07T00:00:00Z</updated>
 <author><name>global-nu.org, Bari group</name></author>
 <entry>
 <id>https://arxiv.org/abs/2612.06894</id>
@@ -55,16 +55,6 @@
 <summary type="text">We derive a coherent shift of the neutrino oscillation phase arising from noncommutative deformations of spacetime symmetries. We focus on the $κ$-Poincaré algebra, and show how the effect arises from a modified action of time and space translations on the neutrino density matrix in which the evolution remains unitary. The phase shift induces distinctive phenomenological signatures, including a breaking of the standard $L/E$ scaling, an apparent energy dependence of the inferred neutrino mass-squared difference and a calculable displacement of the oscillation nodes. We use the KamLAND reactor data to estimate the sensitivity to the deformation scale $E_{\rm QG}$ and discuss the prospects for a complementary test with solar-neutrino data from Super-Kamiokande IV.</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2611.41339</id>
-<title>Leptonic CP phase correlations from modified TBM mixing and its modular $A_4$ realization in light of the latest JUNO results</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.41339"/>
-<updated>2026-11-30T00:00:00Z</updated>
-<author><name>Sin Kyu Kang</name></author>
-<author><name>Ranjeet Kumar</name></author>
-<category term="hep-ph"/>
-<summary type="text">The improved determination of the solar mixing angle by the Jiangmen Underground Neutrino Observatory (JUNO), based on 207.2 live days of data, provides a more stringent test of lepton mixing sum rules and their Dirac CP phase predictions. We reassess four minimally modified tribimaximal mixing patterns (A--D) using JUNO and NuFIT 6.1. The correlated NuFIT profiles strongly disfavor the solar-reactor relation of case B but accommodate that of case A and the atmospheric-reactor relations of cases C and D in both mass orderings. A separate Gaussian comparison indicates increased tension for cases A and B with the updated JUNO result. For normal ordering, the updated JUNO measurement increases the tension with case A without significantly improving its CP phase prediction. In contrast, for cases C and D, the minimum discrepancies with the oscillation data remain unchanged, while the predicted CP phases shift by about $2.3^\circ$ and their conditional intervals narrow by approximately 25%. We demonstrate that these three mixing patterns can be realized at their conditional minima within a previously proposed modular $A_4$ seesaw model without modifying its mass matrices. The model …</summary>
-</entry>
-<entry>
 <id>https://arxiv.org/abs/2612.07242</id>
 <title>Bounds on the mixing of additional neutrino and quark states from matrix theory</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.07242"/>
@@ -87,6 +77,25 @@
 <category term="hep-ph"/>
 <category term="astro-ph.CO"/>
 <summary type="text">We show that the classically conformal $U(1)_\mathrm{B-L}$ extension of the Standard Model yields sterile neutrino dark matter together with a gravitational wave (GW) background. In the absence of tree-level mass terms, the electroweak scale is generated dynamically through radiative $U(1)_\mathrm{B-L}$ symmetry breaking. This leads to a period of supercooling in the early Universe, which ends in a first-order phase transition. We study the phase transition dynamics employing next-to-leading order high-temperature dimensional reduction. For negligible active-sterile neutrino mixing, we compute the post-reheating freeze-in production of sterile neutrinos via $Z'$-mediated interactions with the primordial plasma. We determine the parameter space consistent with the observed dark matter relic abundance for different sterile neutrino masses. Only a small part of this region is within reach of future GW observatories.</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.10765</id>
+<title>Angle-locked Rényi entropy plateau in wave-packet decoherence of neutrino oscillations: a population-preserving diagnostic</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.10765"/>
+<updated>2026-12-04T00:00:00Z</updated>
+<author><name>Neda Razzaghi</name></author>
+<category term="hep-ph"/>
+<summary type="text">We compute the Rényi entropy $H_α$ of the flavor state of a propagating neutrino after tracing out the unobserved spatial wave packet. For Gaussian packets the two-flavor reduced density matrix depends on the baseline only through $\Xip(L)=[\cos^{2}2θ+\sin^{2}2θ\,\Dmp^{2}(L)]^{1/2}$ with $\Dmp(L)=\exp[-(L/\Lcoh)^{2}]$, so that the whole family $H_α(L)$ is available in closed form. In the asymptotic regime $\Xip\to|\cos2θ|$ and the entropy saturates at a value locked to the mixing angle, reaching $\ln2$ only at maximal mixing. Because $H_α$ is a function of the spectrum alone, the plateau height does not identify the basis in which coherences are lost; it records whether the mass-basis populations $|U_{αi}|^{2}$ are preserved. Pure dephasing in any basis leaves those populations intact and gives the same angle-locked value, whereas only a channel that also equalizes populations reaches $\ln2$. In three flavors the curve acquires a two-riser structure, with an inflection at $u\simeq1.7$ and a second riser at $u\simeqΔm^{2}_{31}/Δm^{2}_{21}$, where $u$ is the baseline in units of the shortest coherence length; the upper asymptote stays below $\ln3$. We give the short-baseline …</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.10002</id>
+<title>Probing reheating temperature in non-thermal leptogenesis from inflaton decay</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.10002"/>
+<updated>2026-12-06T00:00:00Z</updated>
+<author><name>Xinyi Zhang</name></author>
+<category term="hep-ph"/>
+<category term="astro-ph.CO"/>
+<summary type="text">Non-thermal leptogenesis via direct inflaton couplings to right-handed neutrinos (RHNs) naturally connects inflation, baryogenesis, and neutrino physics, offering a minimal framework for describing the early history of the universe. In this work, we extend our previous studies to include contributions from all three generations of RHNs, as is generally necessary in the absence of significant washout. We systematically classify the possible decay scenarios, analyze the corresponding cosmological evolution, and derive analytical expressions for the resulting baryon yields. We demonstrate that compatibility with neutrino oscillation data excludes both the fully delayed-decay scenario and the mixed-decay scenario involving two delayed RHNs and one promptly decaying RHN, even before requiring agreement with the observed baryon yield. For the remaining viable scenarios, we determine the allowed ranges of the reheating temperature through numerical optimization and identify the physical constraints governing their boundaries. We find substantial differences in the viable parameter space compared with the single-generation treatment, highlighting the importance of accounting for …</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2612.07679</id>
@@ -112,36 +121,17 @@
 <summary type="text">Despite the large matter potential $λ=\sqrt{2}G_F n_e$ in a supernova core, the much smaller mass-induced splitting $ω_E=Δm^2/2E$ can trigger "slow" instabilities of neutrino flavor coherence because, unlike the matter potential, $ω_E$ depends on neutrino energy $E$ and retains its sign for antineutrinos. These properties are shared by the small refractive shift $δ_E\llλ$ caused by the finite $W$-boson mass. We show that near and below the neutrinosphere, this nonlocal contribution can significantly exceed $ω_E$ and become the main driver of slow instabilities, which can thus occur without neutrino masses. Nonlocal refraction can also exceed collisional broadening, suggesting an important role in collisional flavor instabilities.</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2611.41400</id>
-<title>Mass-Weighted Coherence Zeros and Ordering-Dependent Survival Bounds in Three-Flavor Neutrinos</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.41400"/>
-<updated>2026-11-30T00:00:00Z</updated>
-<author><name>Zhongze Guo 1</name></author>
-<author><name>Bei Xu</name></author>
+<id>https://arxiv.org/abs/2612.09538</id>
+<title>Cosmological Neutrino-Mass Constraints across Dark-Energy Parameterizations</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.09538"/>
+<updated>2026-12-06T00:00:00Z</updated>
+<author><name>Ping Wang</name></author>
+<author><name>Pin Wang</name></author>
+<author><name>Jielei Zhang</name></author>
+<category term="astro-ph.CO"/>
+<category term="gr-qc"/>
 <category term="hep-ph"/>
-<category term="quant-ph"/>
-<summary type="text">In standard ultrarelativistic neutrino propagation, the squared-mass term in the Hamiltonian gives rise to a mass-weighted flavor amplitude. We investigate whether this amplitude can vanish through coherent interference while the electron-neutrino survival probability remains large. We characterize this cancellation through a complex mass-weighted response, whose real part also appears in the strongly suppressed Higgs--weak interference kernel at leading nonzero mass order in a minimal Dirac mass extension of the Standard Model. We derive a triangle criterion for cancellation at fixed source populations and a sharp, propagation-independent probability bound valid for arbitrary incident density matrices. At the adopted central oscillation parameters, inverted mass ordering limits the electron-flavor probability to about 2.3\% whenever the real part of the response vanishes, irrespective of the lightest neutrino mass. In contrast, standard propagation through a model of layered continental crust realizes a complex response zero at a survival probability near 89\% for a normal-ordering benchmark, nearly saturating its theoretical bound. This pronounced ordering dependence originates …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.01847</id>
-<title>Effects of variation of SUSY-breaking scale on radiative breaking of $μ$-$τ$ reflection symmetry in the minimal seesaw</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.01847"/>
-<updated>2026-12-01T00:00:00Z</updated>
-<author><name>Prokash Pegu</name></author>
-<author><name>Chandan Duarah</name></author>
-<category term="hep-ph"/>
-<summary type="text">We investigate the effects of variation in the SUSY-breaking scale on radiative deviations from $μ$--$τ$ reflection symmetry in the minimal seesaw framework. This study is primarily based on our previous work \cite{PD}. We impose exact $μ$--$τ$ reflection symmetry at the high-energy scale $Λ_{μτ}=10^{14}~\mathrm{GeV}$ and study the radiatively corrected neutrino parameters at the electroweak scale, $Λ_{\rm EW}=172.76~\mathrm{GeV}$. The high-energy and low-energy parameters are connected through analytical expressions derived from the one-loop RGE of the effective Majorana neutrino mass matrix using the integral solution method. The RG evolution proceeds in two stages: it is governed by the MSSM above the SUSY-breaking scale $Λ_s$ and by the SM below it. We numerically investigate the amount of radiative deviations by considering three representative values of the SUSY-breaking scale, namely, $Λ_s=1\ TeV$, $7\ TeV$, and $14~\mathrm{TeV}$. The effects of varying $Λ_s$ are examined separately for three representative values of $\tanβ=10$, $30$, and $50$. We find that increasing $Λ_s$ enhances radiative corrections and produces systematic shifts in the low-energy neutrino masses …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.41882</id>
-<title>Neutrino Masses, Dark Matter, and Collider Constraints in a $\mathbf{[SU(2)\times U(1)]^{2}}$ Model</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.41882"/>
-<updated>2026-11-30T00:00:00Z</updated>
-<author><name>Amine Ahriche</name></author>
-<author><name>Nabil Baouche</name></author>
-<author><name>Aldo Deandrea et al.</name></author>
-<category term="hep-ph"/>
-<summary type="text">We study an extension of the Standard Model based on the gauge group $SU(2)_{L}\times SU(2)_{H}\times U(1)_{1}\times U(1)_{2}$ that links the origin of tiny neutrino masses to dark matter. The particle content is enlarged by a hidden $SU(2)_{H}$ scalar doublet, a complex scalar singlet, an inert $SU(2)_{L}$ scalar doublet, and three Majorana singlet fermions. An exact $Z_{2}$ symmetry forbids the tree-level neutrino Dirac mass, so that active neutrino masses are generated at one loop through the scotogenic mechanism, and it stabilizes the lightest $Z_{2}$-odd particle. Depending on the mass hierarchy, the dark matter candidate is a Majorana fermion ($N_{1}$), an inert scalar ($H^{0}$), or, owing to a residual symmetry of the hidden sector, a hidden vector boson ($Q^{0}$). Through a random parameter scan, we impose perturbative unitarity, vacuum stability, electroweak precision tests, LHC Higgs signal strengths and total width, LHC dilepton resonance searches for the heavy neutral gauge bosons $Z^{\prime}$ and $Z^{\prime\prime}$, lepton flavor violation limits, and the LZ direct detection bounds. We identify parameter regions compatible with these constraints and discuss how the …</summary>
+<summary type="text">Cosmological constraints on the total neutrino mass depend on the dark-energy model and observational data. This study combines DESI DR2 baryon acoustic oscillation (BAO) and cosmic microwave background (CMB) data with three supernova samples (Pantheon+, Union3, and DES-Dovekie) to constrain seven cosmological models: $Λ$CDM, $w$CDM, and five dynamical dark energy models, namely the Chevallier-Polarski-Linder (CPL), Barboza-Alcaniz (BA), exponential (EXP), Jassal-Bagla-Padmanabhan (JBP), and logarithmic (LOG) models. The 95% upper limits on the total neutrino mass are $0.0683\sim0.0706\,\mathrm{eV}$ for $Λ$CDM and $0.0631\sim0.0661\,\mathrm{eV}$ for $w$CDM. Among the five dynamical dark-energy models, JBP gives the tightest limits, while LOG gives the weakest. Parameter degeneracies are further examined, and the analysis is extended by allowing $N_{\rm eff}$ to vary and including cosmic-chronometer (CC) data. Adding CC data generally tightens the neutrino mass limits, while allowing $N_{\rm eff}$ to vary generally weakens them. In an idealized Y5 BAO precision scenario, the upper limit in $Λ$CDM decreases from $0.0683$ to $0.0618\,\mathrm{eV}$. The results indicate that …</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2612.02366</id>
@@ -187,5 +177,15 @@
 <category term="hep-ex"/>
 <category term="physics.ins-det"/>
 <summary type="text">The Deep Underground Neutrino Experiment (DUNE) will have unique capabilities to detect 4-70 MeV neutrinos from astrophysical sources such as core-collapse supernovae and the Sun, requiring dedicated reconstruction tools that accurately estimate the energy of short particle tracks in the presence of radioactive backgrounds. This paper presents the first end-to-end reconstruction pipeline for low-energy neutrino interactions in the DUNE Phase I far detector modules: Horizontal-Drift (HD) and Vertical-Drift (VD). We describe two complementary approaches: a near-threshold 3D-clustering method evaluated for 4-30 MeV and optimized for the 4-19 MeV solar neutrino range, and an adapted version of the Pandora multi-algorithm Time Projection Chamber (TPC) pattern recognition framework tailored for supernova neutrino energies up to 70 MeV. These methods address key challenges, including abundant radioactive backgrounds and the topological transition of electron interactions from point-like to track- and finally shower-like signatures, with shower dominance above the critical energy of 30.5 MeV. We demonstrate high electron detection efficiency and incorporate Convolutional Neural Networks …</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.10290</id>
+<title>Exclusive charged-pion production in neutrino scattering as a probe of gluon GTMDs</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.10290"/>
+<updated>2026-12-07T00:00:00Z</updated>
+<author><name>Shuo Lin</name></author>
+<author><name>Duxin Zheng</name></author>
+<category term="hep-ph"/>
+<summary type="text">We investigate gluon generalized transverse-momentum-dependent distributions (GTMDs) in the hard exclusive charged-current process $νp\to \ell^-π^+p'$. Focusing on the gluon channel, we derive the weak-boson helicity amplitudes for both longitudinal and transverse polarizations within the framework of collinear twist-three factorization. The resulting amplitudes are expressed in terms of gluon GTMDs and their transverse-momentum moments. Of particular interest are $F^g_{1,4}$ and $G^g_{1,1}$, whose appropriate moments are related to gluon canonical orbital angular momentum and gluon spin-orbit correlations, respectively. We further obtain the azimuthal decomposition of the differential cross section for fixed proton helicities, including interference between different weak-boson helicity states. The GTMD combinations containing $F^g_{1,4}$ and $G^g_{1,1}$ enter both quadratically in the purely transverse contributions and linearly through longitudinal--transverse interference. Our results highlight the potential of exclusive neutrino pion production for probing gluon GTMDs through polarization and azimuthal observables.</summary>
 </entry>
 </feed>
