@@ -23,7 +23,7 @@ katex: false
 <span aria-hidden="true">⚠</span>
 <div><b>The summaries on this page are written automatically with AI from
 fetched records, and may contain errors.</b>
-<span class="stamp">Last successful update: 09 December 2026, 10:25 CET</span></div>
+<span class="stamp">Last successful update: 09 December 2026, 10:30 CET</span></div>
 </div>
 <p class="small muted"><b>In summary.</b> KM3NeT reported a Lorentz-invariance test, a stacking search and a diffuse-emission search this month, and CERN Courier reports that Francis Halzen was awarded the 2026 Nobel Prize in Physics for his contributions to IceCube. The new preprints include a reanalysis of CONUS+ run 2 data, event-generator work for liquid-argon experiments, and a projection for 14C beta decays in Borexino and JUNO. This paragraph summarises the items below; the sources are on the items themselves.</p>
 

@@ -31,7 +31,7 @@
 <link rel="alternate" type="application/atom+xml" title="global-nu news (AI-generated summaries)" href="data/feeds/news.atom">
 <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/archivo-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=030cf88d">
+<link rel="stylesheet" href="assets/css/site.css?v=2daa345a">
 <script>
 /* Apply the saved theme before the first paint. Inline and blocking on
    purpose: a deferred script runs after the page is drawn, and a reader who
@@ -77,7 +77,16 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
     </button>
     <nav class="nav" id="nav" aria-label="Main">
       <a href="index.html">Home</a>
-      <a href="results.html" aria-current="page">Results</a>
+      <div class="nav-item nav-item--sub">
+        <a href="results.html" aria-current="page">Releases</a>
+        <button class="nav-sub-toggle" type="button" aria-expanded="false" aria-controls="nav-sub-1" aria-label="Releases: show submenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <ul class="nav-sub" id="nav-sub-1">
+          <li><a href="results.html" aria-current="page">2026.a — current (preliminary)</a></li>
+          <li><a href="earlier-releases.html#nu2026">2026 (1, 2)-sector update</a></li>
+          <li><a href="earlier-releases.html#nu2025">March 2025 full release</a></li>
+          <li><a href="history.html#bari-series">Every Bari release, parameter by parameter</a></li>
+        </ul>
+      </div>
       <a href="history.html">Parameter history</a>
       <a href="data.html">Data</a>
       <a href="resources.html">Resources</a>
@@ -104,6 +113,7 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
   background:linear-gradient(160deg,var(--surface) 0%,var(--bg) 70%)}
 .relpage .rp-hero>.wrap{padding:40px 20px 32px}
 @media (prefers-color-scheme: light){}
+
 .relpage{margin:0;background:var(--bg);color:var(--ink);
      font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
      -webkit-font-smoothing:antialiased}
@@ -337,6 +347,14 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
 .relpage .gd-f b{color:var(--accent)}
 .relpage .gd-f:hover{border-color:var(--accent);text-decoration:none}
 .relpage .gd-no{color:var(--dim)}
+.relpage .gd-conv{margin:16px 0 0;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:var(--panel);
+  display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;font-size:14px}
+.relpage .gd-conv .gd-ct{margin:0 6px 0 0}
+.relpage .gd-conv label{cursor:pointer;color:var(--ink);white-space:nowrap}
+.relpage .gd-conv label span{color:var(--dim);font-size:12px;margin-left:3px}
+.relpage .gd-conv p{flex-basis:100%;margin:2px 0 0;color:var(--dim);font-size:13px;line-height:1.5}
+.relpage .gd-cv[hidden]{display:none}
+.relpage .gd-np{display:block;margin-top:2px}
 .relpage .gd-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;margin:16px 0}
 .relpage .gd-c,.relpage .gd-read>div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;
   font-size:13.5px;color:var(--dim);line-height:1.55}
@@ -356,14 +374,21 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
 @media (max-width:560px){.relpage .gloss{grid-template-columns:auto 1fr}
 .relpage .gloss .gl-h:last-child,.relpage .gloss .gl-b{display:none}}
 .relpage .cards3{display:grid;gap:18px;margin:26px 0;grid-template-columns:repeat(3,1fr)}
+.relpage .cards5{display:grid;gap:14px;margin:26px 0;grid-template-columns:repeat(5,1fr)}
+.relpage .cards5 .big{font-size:22px}
+.relpage .card--fin{border-color:var(--accent)}
+@media (max-width:1100px){.relpage .cards5{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:620px){.relpage .cards5{grid-template-columns:1fr}}
+.relpage .cards5 .cont{color:var(--ink);font-size:15px;line-height:1.45;margin:0 0 6px;min-height:2.9em;font-weight:600}
+.relpage .cards5 .lab--sotto{color:var(--dim);margin-bottom:4px}
 .relpage .cards3 + .cards3{margin-top:26px}
 .relpage .cards3 .sym{text-transform:none}
 .relpage .cards3 .cont{color:var(--ink);font-size:15px;line-height:1.45;margin:0 0 6px;min-height:2.9em;font-weight:600}
 .relpage .cards3 .lab--sotto{color:var(--dim);margin-bottom:4px}
 @media (max-width:820px){.relpage .cards3{grid-template-columns:1fr}}
-.relpage .gn-tabelle{--gn-bg:#ffffff;--gn-bg-deep:#f2f4f8;--gn-surface:#f7f9fc;--gn-line:rgba(10,15,25,.13);--gn-line-strong:rgba(10,15,25,.26);--gn-text:#0b0e14;--gn-text-soft:#39414f;--gn-text-mute:#5c6472;--gn-no:#0b62a4;--gn-io:#96590a}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .relpage .gn-tabelle{--gn-bg:#0d0f14;--gn-bg-deep:#08090d;--gn-surface:#151922;--gn-line:rgba(255,255,255,.10);--gn-line-strong:rgba(255,255,255,.20);--gn-text:#f0f2f7;--gn-text-soft:#b9c0cd;--gn-text-mute:#8d95a4;--gn-no:#1f9fd4;--gn-io:#c67f28}}
-:root[data-theme="dark"] .relpage .gn-tabelle{--gn-bg:#0d0f14;--gn-bg-deep:#08090d;--gn-surface:#151922;--gn-line:rgba(255,255,255,.10);--gn-line-strong:rgba(255,255,255,.20);--gn-text:#f0f2f7;--gn-text-soft:#b9c0cd;--gn-text-mute:#8d95a4;--gn-no:#1f9fd4;--gn-io:#c67f28}
+.relpage .gn-tabelle{--gn-bg:#ffffff;--gn-bg-deep:#f2f4f8;--gn-surface:#f7f9fc;--gn-line:rgba(10,15,25,.13);--gn-line-strong:rgba(10,15,25,.26);--gn-text:#0b0e14;--gn-text-soft:#39414f;--gn-text-mute:#4f5664;--gn-no:#0b62a4;--gn-io:#96590a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .relpage .gn-tabelle{--gn-bg:#0d0f14;--gn-bg-deep:#08090d;--gn-surface:#151922;--gn-line:rgba(255,255,255,.10);--gn-line-strong:rgba(255,255,255,.20);--gn-text:#f0f2f7;--gn-text-soft:#b9c0cd;--gn-text-mute:#9ba3b2;--gn-no:#1f9fd4;--gn-io:#c67f28}}
+:root[data-theme="dark"] .relpage .gn-tabelle{--gn-bg:#0d0f14;--gn-bg-deep:#08090d;--gn-surface:#151922;--gn-line:rgba(255,255,255,.10);--gn-line-strong:rgba(255,255,255,.20);--gn-text:#f0f2f7;--gn-text-soft:#b9c0cd;--gn-text-mute:#9ba3b2;--gn-no:#1f9fd4;--gn-io:#c67f28}
 .relpage .gn-tabelle{color:var(--gn-text);font-family:var(--body,"Inter",ui-sans-serif,system-ui,"Segoe UI",Roboto,sans-serif)}
 .relpage .gn-tabelle .table-scroll{overflow-x:auto;border:1px solid var(--gn-line);
   border-radius:var(--r,16px);background:var(--gn-bg);margin:22px 0}
@@ -385,11 +410,14 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
   font-weight:600}
 .relpage .gn-tabelle table.data .ord--no{color:var(--gn-no)}
 .relpage .gn-tabelle table.data .ord--io{color:var(--gn-io)}
+.relpage .gn-tabelle table.data tr.rs-der th,.relpage .gn-tabelle table.data tr.rs-der td{border-top:2px solid var(--gn-line-strong)}
 .relpage .gn-tabelle table.data tr.row-alt th,.relpage .gn-tabelle table.data tr.row-alt td{background:var(--gn-surface)}
 .relpage .gn-tabelle .rs-bf{color:var(--gn-text);font-weight:600}
 .relpage .gn-tabelle .rs-err{display:inline-flex;flex-direction:column;font-size:.62rem;
   line-height:1.05;vertical-align:middle;margin-left:.3em;color:var(--gn-text-mute)}
 .relpage .gn-tabelle .rs-mark{color:var(--gn-text-mute)}
+.relpage .gn-tabelle table.data td.rs-nc{font-family:var(--body,"Inter",ui-sans-serif,system-ui,"Segoe UI",Roboto,sans-serif);font-style:italic;
+  color:var(--gn-text-mute)}
 .relpage .gn-tabelle .sym{text-transform:none}
 .relpage .gn-tabelle .rq-griglia{display:grid;gap:12px;margin:18px 0 6px;
   grid-template-columns:repeat(3,1fr)}
@@ -426,6 +454,21 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
 .relpage .gn-tabelle .gn-nota b{color:var(--gn-text-soft)}
 .relpage .kn-tab td{font-size:14px;line-height:1.45}
 .relpage .kn-d{display:block;color:var(--dim);font:11.5px var(--mono);margin-top:3px}
+.relpage .pc-tab td{font-size:14px;line-height:1.4;vertical-align:top}
+.relpage .pc-s{display:block;font:600 13px var(--mono);color:var(--ink)}
+.relpage .pc-n{display:block;color:var(--dim);font:11.5px var(--mono)}
+.relpage .cv{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.relpage .cv-r{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:0 0 12px}
+.relpage .cv-r label{font:13px var(--mono);color:var(--dim)}
+.relpage .cv select,.relpage .cv input{font:14px var(--mono);color:var(--ink);background:var(--panel2);border:1px solid var(--line);
+  border-radius:8px;padding:6px 8px;margin-left:6px}
+.relpage .cv input{width:8.5em}
+.relpage .cv-o{font:14px/1.75 var(--mono);color:var(--ink);background:var(--panel2);border-radius:8px;padding:10px 14px;
+  margin:0 0 12px;white-space:pre-wrap;overflow-x:auto}
+.relpage .cv-o b{color:var(--accent)}
+.relpage .cv-n{font-size:13px;color:var(--dim);line-height:1.55;margin:8px 0 0}
+.relpage .cv button{font:12px var(--mono);color:var(--ink);background:var(--panel2);border:1px solid var(--line);
+  border-radius:8px;padding:6px 10px;cursor:pointer}
 .relpage .cf{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0 6px}
 .relpage .cf-c{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
 .relpage .cf-t{font:600 12px var(--mono);letter-spacing:.06em;color:var(--ink);margin-bottom:6px}
@@ -532,6 +575,106 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
 .relpage section,.relpage [id]{scroll-margin-top:calc(var(--gn-header,61px) + 64px)}
 
 </style>
+
+<style>
+/* layout variant A: calm rhythm, left rail, tabs, folds. Colours: site tokens only. */
+.relpage{--rp-gap:72px}
+@media (max-width:700px){.relpage{--rp-gap:44px}}
+.relpage .rp-hero .wrap{padding:44px 20px 52px}
+.relpage .rp-hero h1{font-size:clamp(30px,3.3vw,42px);margin:12px 0 14px}
+.relpage .rp-hero .sub{line-height:1.6}
+.relpage .rp-hero .cta{margin-top:22px}
+@media (min-width:901px) and (max-height:860px){.relpage .rp-hero .wrap{padding:32px 20px 40px}}
+/* the old card grid stays in the DOM for relpage.js, but takes no room */
+.relpage .toc{height:0;padding:0;margin:0;overflow:hidden;visibility:hidden}
+.relpage .toc::before{display:none}
+
+.relpage .rp-body{max-width:1240px;margin:0 auto;padding:0 20px}
+.relpage .rp-rail{display:none}
+.relpage .rp-main{min-width:0;max-width:940px;margin:0 auto}
+.relpage .rp-main .wrap{width:auto;max-width:none;padding:0;margin:0}
+@media (min-width:1024px){
+  .relpage .rp-body.rp-railed{display:grid;grid-template-columns:fit-content(168px) minmax(0,940px);
+    justify-content:center;gap:40px}
+  .relpage .rp-body.rp-railed .rp-main{margin:0}
+  .relpage .rp-body.rp-railed .rp-rail{display:block;position:sticky;top:calc(var(--gn-header,61px) + 28px);
+    align-self:start;max-height:calc(100vh - var(--gn-header,61px) - 48px);
+    overflow-y:auto;padding:var(--rp-gap) 0 24px;margin-top:0}
+  .relpage .tb{display:none!important}
+}
+.relpage .rp-rail-t{font:600 11px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;
+  color:var(--dim);margin:0 0 14px}
+.relpage .rp-rail-g{font:600 10.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;
+  color:var(--dim);margin:20px 0 6px;opacity:.8}
+.relpage .rp-rail ul{list-style:none;margin:0;padding:0}
+.relpage .rp-rail a{display:block;padding:4px 0 4px 10px;border-left:2px solid var(--line);
+  color:var(--dim);font-size:13px;line-height:1.3}
+.relpage .rp-rail a:hover{color:var(--ink);text-decoration:none;border-left-color:var(--dim)}
+.relpage .rp-rail a.on{color:var(--ink);font-weight:600;border-left-color:var(--accent)}
+
+/* rhythm and hierarchy */
+.relpage .rp-main > section{padding:var(--rp-gap) 0 0;border-top:0}
+.relpage .rp-main > section::before{display:none}
+.relpage .rp-main > section h2{font-size:clamp(27px,2.4vw,33px);line-height:1.2;margin:0 0 12px}
+.relpage .rp-main > section h2::before{display:none}
+.relpage .rp-main > section h3{margin:36px 0 10px}
+.relpage .rp-main .lede,.relpage .rp-main .rs-lede,.relpage .rp-main .gn-nota,
+.relpage .rp-main .rq-nota{max-width:68ch}
+.relpage .rp-main > section > .wrap > .lede,
+.relpage .rp-main > section .gn-tabelle > .rs-lede:first-of-type{font-size:17px;margin:0 0 28px}
+.relpage .rp-main .cards5,.relpage .rp-main .cards3{margin:24px 0}
+.relpage .rp-main .gloss{margin:20px 0 8px}
+.relpage .rp-main .cards5 .big{font-size:20px}
+.relpage .rp-main .rq-nota{font-size:.8rem}
+.relpage .rp-main .rs-fig{border:0;background:none;padding:0;box-shadow:none}
+.relpage .gn-tabelle .rq-griglia{margin:22px 0 10px}
+.relpage .gn-tabelle .gn-rrbox{border:0;background:none;padding:0;margin:6px 0 22px}
+.relpage .rp-main .cf-c{border:0;border-top:2px solid var(--line);border-radius:0;
+  background:none;padding:12px 0 0}
+.relpage .rp-main .tw,.relpage .rp-main .gn-tabelle .table-scroll{border-radius:10px}
+.relpage .rp-main #risultati-sezione h3:not(.gn-caso-t){margin-top:48px}
+.relpage .gn-tabelle .gn-caso{margin-top:36px;padding-top:30px}
+.relpage .gn-tabelle .rp-tabbed .gn-caso,.relpage .rp-tabbed > .rp-panel{margin-top:0;padding-top:20px;border-top:0}
+.relpage .rp-main .gal{gap:22px}
+
+/* tabs */
+.relpage .rp-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:26px 0 6px;
+  border-bottom:1px solid var(--line)}
+.relpage .rp-tabs[hidden]{display:none}
+.relpage .rp-tabs [role=tab]{appearance:none;background:none;border:0;border-bottom:3px solid transparent;
+  margin-bottom:-1px;padding:10px 14px;font:600 14px/1.2 var(--mono);color:var(--dim);cursor:pointer;
+  border-radius:8px 8px 0 0}
+.relpage .rp-tabs [role=tab]:hover{color:var(--ink);background:var(--surface)}
+.relpage .rp-tabs [role=tab][aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
+.relpage .rp-tabs [role=tab]:focus-visible,.relpage .rp-panel:focus-visible,
+.relpage .rp-d > summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.relpage .rp-panel[hidden]{display:none}
+.relpage .rp-main .rs-griglia{max-width:none;margin-top:8px}
+.relpage .rp-main .rs-fig + .rs-fig{margin-top:26px}
+.relpage .rp-main .rp-tabbed .rs-fig + .rs-fig{margin-top:0}
+
+/* collapsible reference rows */
+.relpage .rp-group{font:600 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;
+  color:var(--dim);margin:var(--rp-gap) 0 14px}
+.relpage .rp-main > section:has(> .wrap > .rp-d){padding:0}
+.relpage .rp-d{border-top:1px solid var(--line)}
+.relpage .rp-main > section:last-of-type .rp-d{border-bottom:1px solid var(--line)}
+.relpage .rp-d > summary{list-style:none;display:grid;grid-template-columns:minmax(0,1fr) auto;
+  column-gap:20px;row-gap:3px;align-items:center;padding:20px 6px;cursor:pointer}
+.relpage .rp-d > summary::-webkit-details-marker{display:none}
+.relpage .rp-d > summary h2{grid-column:1;margin:0;font-size:21px}
+.relpage .rp-d > summary .rp-d-s{grid-column:1;color:var(--dim);font-size:14.5px;line-height:1.45}
+.relpage .rp-d > summary::after{content:"";grid-column:2;grid-row:1 / span 2;width:9px;height:9px;
+  border-right:2px solid var(--dim);border-bottom:2px solid var(--dim);transform:rotate(45deg);
+  margin-right:6px;transition:transform .18s}
+.relpage .rp-d[open] > summary::after{transform:rotate(-135deg)}
+.relpage .rp-d > summary:hover h2{color:var(--accent)}
+.relpage .rp-d-b{padding:6px 6px 44px}
+.relpage .rp-d-b > h3:first-child{margin-top:8px}
+@media (prefers-reduced-motion:reduce){.relpage .rp-d > summary::after{transition:none}}
+.relpage .rp-end{height:var(--rp-gap)}
+@media (max-width:700px){.relpage .rp-body{padding:0 16px}}
+</style>
 <section class="rp-hero">
   
   
@@ -540,15 +683,16 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
     <h1>Neutrino oscillation parameters<br>Bari Group 2026.a <span class="prelim prelim--badge">Preliminary</span></h1>
     <p class="sub">Bari Release <strong>2026.a</strong>, after the second JUNO data release. Tabulated
       &Delta;&chi;&sup2; for the six oscillation parameters, both mass orderings,
-      in three progressive data sets. These results are <strong>preliminary</strong>: the paper is in preparation, and the
+      in five progressive data sets, from the ordering-blind SolRea to all data.
+      These results are <strong>preliminary</strong>: the paper is in preparation, and the
       tables, the notebook and the data files will be published with it.</p>
     <p class="rp-earlier"><a href="earlier-releases.html">Earlier releases: the 2026 (1,&nbsp;2)-sector update and the March 2025 full release &rarr;</a></p>
-    <p class="sub" style="font-size:0.9em;opacity:0.8">Preliminary version of 2026-10-15</p>
+    <p class="sub" style="font-size:0.9em;opacity:0.8">Version of 2026-11-15</p>
   </div>
   
   <aside class="glance" aria-label="Results at a glance">
     <div class="gk">At a glance &middot; final combination</div>
-    <div class="gc">LBL Acc + Solar + Reac + Atmos</div>
+    <div class="gc">All data: SolRea + JUNO + ACdis + ACapp + Atmos</div>
     <div class="gmo no">Normal ordering favoured at <b>3.9&sigma;</b><span>&Delta;&chi;&sup2;(IO&minus;NO) = +15.34</span></div>
     <div class="gg">
       <div class="gt">
@@ -566,7 +710,7 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
       <div class="gt">
         <div class="gs">sin&sup2;&theta;<sub>13</sub></div>
         <div class="gv">0.02218<span class="ge">&plusmn;0.00055</span></div>
-        <svg viewBox="0 0 200 64" preserveAspectRatio="none" aria-hidden="true"><rect x="84.3" y="0" width="34.9" height="64" class="gb"/><line x1="0" x2="200" y1="51.2" y2="51.2" class="g1"/><line x1="0" x2="200" y1="25.6" y2="25.6" class="g1"/><polyline points="51.6,0.0 53.6,0.9 56.9,2.3 60.2,3.7 63.5,5.0 66.8,6.3 70.2,7.4 73.5,8.5 76.8,9.5 80.1,10.4 83.4,11.2 86.7,11.9 90.1,12.5 93.4,13.0 96.7,13.4 100.0,13.7 103.3,13.8 106.6,13.9 109.9,13.8 113.3,13.6 116.6,13.3 119.9,12.8 123.2,12.3 126.5,11.6 129.8,10.9 133.2,10.1 136.5,9.1 139.8,8.1 143.1,7.0 146.4,5.8 149.7,4.5 153.0,3.2 156.4,1.7 159.7,0.3 160.3,0.0" class="gio"/><polyline points="13.1,0.0 13.8,0.5 17.1,2.9 20.4,5.2 23.7,7.6 27.1,9.9 30.4,12.3 33.7,14.7 37.0,17.0 40.3,19.4 43.6,21.7 46.9,24.1 50.3,26.4 53.6,28.8 56.9,31.1 60.2,33.5 63.5,35.8 66.8,38.1 70.2,40.5 73.5,42.9 76.8,45.3 80.1,47.7 83.4,50.1 86.7,52.5 90.1,54.9 93.4,57.3 96.7,59.7 100.0,62.1 103.3,63.5 106.6,61.1 109.9,58.7 113.3,56.3 116.6,53.9 119.9,51.4 123.2,49.0 126.5,46.6 129.8,44.2 133.2,41.8 136.5,39.4 139.8,37.0 143.1,34.6 146.4,32.2 149.7,29.8 153.0,27.3 156.4,24.8 159.7,22.3 163.0,19.9 166.3,17.6 169.6,15.4 172.9,13.3 176.3,11.0 179.6,8.6 182.9,5.9 186.2,2.8 189.1,0.0" class="gno"/></svg>
+        <svg viewBox="0 0 200 64" preserveAspectRatio="none" aria-hidden="true"><rect x="85.0" y="0" width="35.2" height="64" class="gb"/><line x1="0" x2="200" y1="51.2" y2="51.2" class="g1"/><line x1="0" x2="200" y1="25.6" y2="25.6" class="g1"/><polyline points="51.6,0.0 53.6,0.9 56.9,2.3 60.2,3.7 63.5,5.0 66.8,6.3 70.2,7.4 73.5,8.5 76.8,9.5 80.1,10.4 83.4,11.2 86.7,11.9 90.1,12.5 93.4,13.0 96.7,13.4 100.0,13.7 103.3,13.8 106.6,13.9 109.9,13.8 113.3,13.6 116.6,13.3 119.9,12.8 123.2,12.3 126.5,11.6 129.8,10.9 133.2,10.1 136.5,9.1 139.8,8.1 143.1,7.0 146.4,5.8 149.7,4.5 153.0,3.2 156.4,1.7 159.7,0.3 160.3,0.0" class="gio"/><polyline points="13.1,0.0 13.8,0.5 17.1,2.9 20.4,5.2 23.7,7.6 27.1,9.9 30.4,12.3 33.7,14.7 37.0,17.0 40.3,19.4 43.6,21.7 46.9,24.1 50.3,26.4 53.6,28.8 56.9,31.1 60.2,33.5 63.5,35.8 66.8,38.1 70.2,40.5 73.5,42.9 76.8,45.3 80.1,47.7 83.4,50.1 86.7,52.5 90.1,54.9 93.4,57.3 96.7,59.7 100.0,62.1 103.3,63.5 106.6,61.1 109.9,58.7 113.3,56.3 116.6,53.9 119.9,51.4 123.2,49.0 126.5,46.6 129.8,44.2 133.2,41.8 136.5,39.4 139.8,37.0 143.1,34.6 146.4,32.2 149.7,29.8 153.0,27.3 156.4,24.8 159.7,22.3 163.0,19.9 166.3,17.6 169.6,15.4 172.9,13.3 176.3,11.0 179.6,8.6 182.9,5.9 186.2,2.8 189.1,0.0" class="gno"/></svg>
         <div class="gp">1&sigma; accuracy 2.5%</div>
       </div>
       <div class="gt">
@@ -593,8 +737,6 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
   
   </div>
 </section>
-
-
 <div class="toc" id="contents"><div class="wrap">
   <div class="toc-h"><h2>Contents</h2><span>Everything on this page, at a glance</span></div>
   <div class="toc-g" id="toc-g"></div>
@@ -608,17 +750,94 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
 <div class="tb-d" id="tb-d"><div class="wrap"><div class="toc-g" id="tb-g"></div></div></div></div>
 
 
-
-
+<div class="rp-body">
+<nav class="rp-rail" aria-label="On this page"></nav>
+<div class="rp-main">
+<section id="s-the-five-data-sets"><div class="wrap">
+  <h2>The five data sets</h2>
+  <p class="lede">The analysis starts from SolRea &mdash; solar and reactor data,
+    which cannot tell the two orderings apart &mdash; and adds, one at a time, JUNO,
+    the accelerator disappearance data, the accelerator appearance data and the
+    atmospheric data. Each data set contains the previous one; the last is the final
+    combination, all data. The tags below are the ones the figures carry; every
+    experiment is listed once, here.</p>
+  
+  <div class="gloss">
+      <div class="gl-h">tag</div><div class="gl-h">experiments</div><div class="gl-h">baseline</div>
+      <div class="gl-k">Solar</div><div class="gl-v">Cl, Ga, Super-Kamiokande, SNO, Borexino</div><div class="gl-b">&mdash;</div>
+      <div class="gl-k">LBrea</div><div class="gl-v">KamLAND, SNO+, SK-Gd</div><div class="gl-b">~10<sup>2</sup>&ndash;10<sup>3</sup> km</div>
+      <div class="gl-k">SBrea</div><div class="gl-v">Daya Bay, RENO, Double Chooz</div><div class="gl-b">~0.3&ndash;2 km</div>
+      <div class="gl-k">SolRea</div><div class="gl-v">Solar + LBrea + SBrea: the ordering-blind starting point</div><div class="gl-b">&mdash;</div>
+      <div class="gl-k">JUNO</div><div class="gl-v"><b>JUNO</b>, second data release</div><div class="gl-b">~53 km</div>
+      <div class="gl-k">ACdis</div><div class="gl-v">T2K, NO&nu;A, MINOS: &nu;<sub>&mu;</sub> disappearance</div><div class="gl-b">accelerators</div>
+      <div class="gl-k">ACapp</div><div class="gl-v">T2K, NO&nu;A, MINOS: &nu;<sub>e</sub> appearance</div><div class="gl-b">accelerators</div>
+      <div class="gl-k">AC</div><div class="gl-v">ACdis + ACapp</div><div class="gl-b">accelerators</div>
+      <div class="gl-k">Atmos</div><div class="gl-v">Super-Kamiokande, IceCube-DeepCore, KM3NeT/ORCA6</div><div class="gl-b">&mdash;</div>
+  </div>
+  
+  <div class="cards5">
+    <div class="card">
+      <div class="lab lab--sotto">starting point</div>
+      <div class="cont">SolRea</div>
+      <div class="big ">no preference</div>
+      <div class="note">mass ordering; &Delta;&chi;&sup2;(IO&minus;NO) = +0.001</div>
+    </div>
+    <div class="card">
+      <div class="lab lab--sotto">+ JUNO</div>
+      <div class="cont">SolRea + JUNO</div>
+      <div class="big io">IO at 0.69&sigma;</div>
+      <div class="note">mass ordering; &Delta;&chi;&sup2;(IO&minus;NO) = &minus;0.48</div>
+    </div>
+    <div class="card">
+      <div class="lab lab--sotto">+ ACdis</div>
+      <div class="cont">SolRea + JUNO + ACdis</div>
+      <div class="big no">NO at 1.99&sigma;</div>
+      <div class="note">mass ordering; &Delta;&chi;&sup2;(IO&minus;NO) = +3.97</div>
+    </div>
+    <div class="card">
+      <div class="lab lab--sotto">+ ACapp</div>
+      <div class="cont">SolRea + JUNO + AC</div>
+      <div class="big no">NO at 2.00&sigma;</div>
+      <div class="note">mass ordering; &Delta;&chi;&sup2;(IO&minus;NO) = +3.99</div>
+    </div>
+    <div class="card card--fin">
+      <div class="lab lab--sotto">+ Atmos</div>
+      <div class="cont">All data</div>
+      <div class="big no">NO at 3.92&sigma;</div>
+      <div class="note">mass ordering; &Delta;&chi;&sup2;(IO&minus;NO) = +15.34</div>
+    </div>
+  </div>
+  <div class="cards3">
+    <div class="card">
+      <div class="lab">Atmospheric splitting &mdash; best known</div>
+      <div class="big">2.4720</div>
+      <div class="note">|&Delta;m&sup2;| [10<sup>&minus;3</sup> eV&sup2;], normal ordering; 1&sigma; accuracy <strong>0.6%</strong>, the best of the six</div>
+    </div>
+    <div class="card">
+      <div class="lab">Solar splitting &mdash; final combination</div>
+      <div class="big">7.465</div>
+      <div class="note">&delta;m&sup2; [10<sup>&minus;5</sup> eV&sup2;]; 1&sigma; accuracy: 2.0% with all data but JUNO, <strong>1.0%</strong> with JUNO</div>
+    </div>
+    <div class="card">
+      <div class="lab"><span class="sym">&theta;<sub>23</sub></span> octant</div>
+      <div class="big">undetermined</div>
+      <div class="note">all data, NO: both octants allowed at 1&sigma;, 2&sigma; and 3&sigma;; IO: both octants allowed at 2&sigma; and 3&sigma;; two disjoint branches in SolRea + JUNO + ACdis, IO, at 1&sigma;</div>
+    </div>
+  </div>
+  
+  
+</div></section>
 <section id="key-numbers"><div class="wrap">
   <h2>Key numbers</h2>
-  <p class="lede">The questions the data are asked most often, answered for each data set. Every number is read from the 1D profiles, on the common scale of the two orderings (&Delta;&chi;&sup2; from the overall best fit), with one degree of freedom: N&sigma; = &radic;&Delta;&chi;&sup2;.</p>
+  <p class="lede">The questions the data are asked most often, answered for each data set, from the final combination down to the ordering-blind starting point SolRea. Every number is read from the 1D profiles, on the common scale of the two orderings (&Delta;&chi;&sup2; from the overall best fit), with one degree of freedom: N&sigma; = &radic;&Delta;&chi;&sup2;.</p>
   <div class="tw"><table class="gd-tab kn-tab">
     <thead><tr><th>Data set</th><th>Mass ordering<span>favoured, and by how much</span></th><th>&theta;<sub>23</sub> octant<span>favoured; the other one at</span></th><th>Maximal mixing<span>sin&sup2;&theta;<sub>23</sub> = 1/2 disfavoured at</span></th><th>CP conservation<span>disfavoured at</span></th></tr></thead>
     <tbody>
-      <tr><th scope="row"><span class="gd-ds">LBL Acc + Solar + Reac + Atmos</span><br><span class="gd-j">with JUNO</span></th><td><b class="no">NO</b> at 3.9&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 15.34</span></td><td>first (&theta;<sub>23</sub> &lt; 45&deg;)<span class="kn-d">other octant: 0.3&sigma; (&Delta;&chi;&sup2; = 0.08)</span></td><td>0.3&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 0.08</span></td><td>&delta; = 0: 3.2&sigma;<br>&delta; = &pi;: 1.4&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 10.48 and 1.90</span></td></tr>
-      <tr><th scope="row"><span class="gd-ds">LBL Acc + Solar + Reac</span><br><span class="gd-j">with JUNO</span></th><td><b class="no">NO</b> at 2.0&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 3.99</span></td><td>first (&theta;<sub>23</sub> &lt; 45&deg;)<span class="kn-d">other octant: 0.5&sigma; (&Delta;&chi;&sup2; = 0.21)</span></td><td>0.5&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 0.21</span></td><td>&delta; = 0: 2.7&sigma;<br>&delta; = &pi;: 1.2&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 7.08 and 1.46</span></td></tr>
-      <tr><th scope="row"><span class="gd-ds">LBL Acc + Solar + LBL Reac</span><br><span class="gd-j gd-j0">without JUNO</span></th><td><b class="io">IO</b> at 1.6&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 2.64</span></td><td>first (&theta;<sub>23</sub> &lt; 45&deg;)<span class="kn-d">other octant: 0.7&sigma; (&Delta;&chi;&sup2; = 0.52)</span></td><td>0.7&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 0.52</span></td><td>&delta; = 0: 3.1&sigma;<br>&delta; = &pi;: 1.9&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 9.46 and 3.58</span></td></tr>
+      <tr><th scope="row"><span class="gd-ds">All data</span><br><span class="gd-j">final combination</span></th><td><b class="no">NO</b> at 3.9&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 15.34</span></td><td>first (&theta;<sub>23</sub> &lt; 45&deg;)<span class="kn-d">other octant: 0.3&sigma; (&Delta;&chi;&sup2; = 0.08)</span></td><td>0.3&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 0.08</span></td><td>&delta; = 0: 3.2&sigma;<br>&delta; = &pi;: 1.4&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 10.48 and 1.90</span></td></tr>
+      <tr><th scope="row"><span class="gd-ds">SolRea + JUNO + AC</span><br><span class="gd-sub">= SolRea + JUNO + ACdis + ACapp</span></th><td><b class="no">NO</b> at 2.0&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 3.99</span></td><td>first (&theta;<sub>23</sub> &lt; 45&deg;)<span class="kn-d">other octant: 0.5&sigma; (&Delta;&chi;&sup2; = 0.21)</span></td><td>0.5&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 0.21</span></td><td>&delta; = 0: 2.7&sigma;<br>&delta; = &pi;: 1.2&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 7.08 and 1.46</span></td></tr>
+      <tr><th scope="row"><span class="gd-ds">SolRea + JUNO + ACdis</span><br></th><td><b class="no">NO</b> at 2.0&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 3.97</span></td><td>first (&theta;<sub>23</sub> &lt; 45&deg;)<span class="kn-d">other octant: 0.2&sigma; (&Delta;&chi;&sup2; = 0.03)</span></td><td>0.4&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 0.15</span></td><td><span class="gd-no">not constrained</span></td></tr>
+      <tr><th scope="row"><span class="gd-ds">SolRea + JUNO</span><br></th><td><b class="io">IO</b> at 0.7&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 0.48</span></td><td><span class="gd-no">not constrained</span></td><td><span class="gd-no">not constrained</span></td><td><span class="gd-no">not constrained</span></td></tr>
+      <tr><th scope="row"><span class="gd-ds">SolRea</span><br><span class="gd-sub">= Solar + LBrea + SBrea</span></th><td>no preference<span class="kn-d">&Delta;&chi;&sup2;(IO&minus;NO) = +0.001</span></td><td><span class="gd-no">not constrained</span></td><td><span class="gd-no">not constrained</span></td><td><span class="gd-no">not constrained</span></td></tr>
     </tbody>
   </table></div>
   
@@ -628,211 +847,76 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
 
 <div class="gn-tabelle">
 <h2>Best fits and allowed ranges</h2>
-<p class="rs-lede">The oscillation parameters of the three data sets, for either mass ordering. Every value is read from the analysis output, not transcribed.</p>
+<p class="rs-lede">The oscillation parameters for each step of the combination, for either mass ordering. Every value is read from the analysis output, not transcribed.</p>
 <p class="gn-nota"><b>How the quoted values are obtained.</b> Every number comes from exact profiles of the χ²: at each node all the other parameters and all the nuisances are minimised over. The quoted best fit is the continuous minimum of the profile — the vertex of the parabola through the lowest node and its two neighbours — not the lowest node itself; the 1σ, 2σ and 3σ ranges are where the profile crosses Δχ² = 1, 4, 9, taken linearly between neighbouring nodes. The figures show the profiles as computed.</p>
-<p class="rq-nota">The bars share one axis: <b>per cent of the best fit</b>, so their length <i>is</i> the precision &mdash; a short bar means a well measured parameter. sin&sup2;&theta;&#8322;&#8323; and &delta; sit on a wider scale, drawn dashed: they are an order of magnitude less constrained, and one is bimodal, the other cyclic. Arrowheads mean the interval continues past the edge.</p><div class="rq-griglia"><div class="rq"><span class="rq-k">δm² / 10⁻⁵ eV²</span><span class="rq-v">7.465</span><span class="rq-u">1σ accuracy 1.0% · NO</span><svg class="rq-bar" viewBox="0 0 240 30" role="img" aria-label="Allowed ranges on a common scale, percent of the best fit"><line x1="120.0" y1="4" x2="120.0" y2="27" stroke="var(--gn-line)" stroke-width="1"/><line x1="82.0" y1="6" x2="82.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="158.0" y1="6" x2="158.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="44.0" y1="6" x2="44.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="196.0" y1="6" x2="196.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="81.5" y1="10.0" x2="156.6" y2="10.0" stroke="var(--gn-no)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>NO 3σ: 7.239 – 7.681  (-3.0% / +2.9%)</title></line><line x1="106.5" y1="10.0" x2="132.3" y2="10.0" stroke="var(--gn-no)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>NO 1σ: 7.386 – 7.538  (-1.1% / +1.0%)</title></line><circle cx="120.0" cy="10.0" r="3" fill="var(--gn-no)"><title>NO best fit 7.465</title></circle><line x1="78.0" y1="21.0" x2="153.4" y2="21.0" stroke="var(--gn-io)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>IO 3σ: 7.218 – 7.662  (-3.3% / +2.6%)</title></line><line x1="102.9" y1="21.0" x2="128.6" y2="21.0" stroke="var(--gn-io)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>IO 1σ: 7.364 – 7.516  (-1.4% / +0.7%)</title></line><circle cx="115.5" cy="21.0" r="3" fill="var(--gn-io)"><title>IO best fit 7.439</title></circle></svg><span class="rq-lab">scale ±9% of the best fit · 1σ thick, 3σ thin</span></div><div class="rq"><span class="rq-k">sin²θ₁₂</span><span class="rq-v">0.3047</span><span class="rq-u">1σ accuracy 1.8% · NO</span><svg class="rq-bar" viewBox="0 0 240 30" role="img" aria-label="Allowed ranges on a common scale, percent of the best fit"><line x1="120.0" y1="4" x2="120.0" y2="27" stroke="var(--gn-line)" stroke-width="1"/><line x1="82.0" y1="6" x2="82.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="158.0" y1="6" x2="158.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="44.0" y1="6" x2="44.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="196.0" y1="6" x2="196.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="53.9" y1="10.0" x2="190.7" y2="10.0" stroke="var(--gn-no)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>NO 3σ: 0.2888 – 0.3217  (-5.2% / +5.6%)</title></line><line x1="97.4" y1="10.0" x2="143.4" y2="10.0" stroke="var(--gn-no)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>NO 1σ: 0.2993 – 0.3104  (-1.8% / +1.8%)</title></line><circle cx="120.0" cy="10.0" r="3" fill="var(--gn-no)"><title>NO best fit 0.3047</title></circle><line x1="49.0" y1="21.0" x2="186.7" y2="21.0" stroke="var(--gn-io)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>IO 3σ: 0.2876 – 0.3208  (-5.6% / +5.3%)</title></line><line x1="92.6" y1="21.0" x2="138.7" y2="21.0" stroke="var(--gn-io)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>IO 1σ: 0.2981 – 0.3092  (-2.2% / +1.5%)</title></line><circle cx="115.4" cy="21.0" r="3" fill="var(--gn-io)"><title>IO best fit 0.3036</title></circle></svg><span class="rq-lab">scale ±9% of the best fit · 1σ thick, 3σ thin</span></div><div class="rq"><span class="rq-k">Δm² / 10⁻³ eV²</span><span class="rq-v">2.4720</span><span class="rq-u">1σ accuracy 0.5% · NO</span><svg class="rq-bar" viewBox="0 0 240 30" role="img" aria-label="Allowed ranges on a common scale, percent of the best fit"><line x1="120.0" y1="4" x2="120.0" y2="27" stroke="var(--gn-line)" stroke-width="1"/><line x1="82.0" y1="6" x2="82.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="158.0" y1="6" x2="158.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="44.0" y1="6" x2="44.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="196.0" y1="6" x2="196.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="99.4" y1="10.0" x2="143.3" y2="10.0" stroke="var(--gn-no)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>NO 3σ: |Δm²| 2.4317 – 2.5174  (-1.6% / +1.8%)</title></line><line x1="113.1" y1="10.0" x2="126.8" y2="10.0" stroke="var(--gn-no)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>NO 1σ: |Δm²| 2.4586 – 2.4853  (-0.5% / +0.5%)</title></line><circle cx="120.0" cy="10.0" r="3" fill="var(--gn-no)"><title>NO best fit |Δm²| 2.4720</title></circle><line x1="98.0" y1="21.0" x2="149.4" y2="21.0" stroke="var(--gn-io)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>IO 3σ: |Δm²| 2.4291 – 2.5293  (-1.7% / +2.3%)</title></line><line x1="116.3" y1="21.0" x2="132.6" y2="21.0" stroke="var(--gn-io)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>IO 1σ: |Δm²| 2.4648 – 2.4965  (-0.3% / +1.0%)</title></line><circle cx="124.6" cy="21.0" r="3" fill="var(--gn-io)"><title>IO best fit |Δm²| 2.4810</title></circle></svg><span class="rq-lab">scale ±9% of the best fit · 1σ thick, 3σ thin</span></div><div class="rq"><span class="rq-k">sin²θ₁₃</span><span class="rq-v">0.0222</span><span class="rq-u">1σ accuracy 2.5% · NO</span><svg class="rq-bar" viewBox="0 0 240 30" role="img" aria-label="Allowed ranges on a common scale, percent of the best fit"><line x1="120.0" y1="4" x2="120.0" y2="27" stroke="var(--gn-line)" stroke-width="1"/><line x1="82.0" y1="6" x2="82.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="158.0" y1="6" x2="158.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="44.0" y1="6" x2="44.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="196.0" y1="6" x2="196.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="23.6" y1="10.0" x2="214.8" y2="10.0" stroke="var(--gn-no)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>NO 3σ: 0.0205 – 0.0238  (-7.6% / +7.5%)</title></line><line x1="88.3" y1="10.0" x2="151.6" y2="10.0" stroke="var(--gn-no)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>NO 1σ: 0.0216 – 0.0227  (-2.5% / +2.5%)</title></line><circle cx="120.0" cy="10.0" r="3" fill="var(--gn-no)"><title>NO best fit 0.0222</title></circle><line x1="31.6" y1="21.0" x2="220.2" y2="21.0" stroke="var(--gn-io)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>IO 3σ: 0.0206 – 0.0239  (-7.0% / +7.9%)</title></line><line x1="94.7" y1="21.0" x2="157.3" y2="21.0" stroke="var(--gn-io)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>IO 1σ: 0.0217 – 0.0228  (-2.0% / +2.9%)</title></line><circle cx="126.0" cy="21.0" r="3" fill="var(--gn-io)"><title>IO best fit 0.0223</title></circle></svg><span class="rq-lab">scale ±9% of the best fit · 1σ thick, 3σ thin</span></div><div class="rq rq--largo"><span class="rq-k">sin²θ₂₃</span><span class="rq-v">0.4908</span><span class="rq-u">1σ accuracy 4.4% · NO</span><svg class="rq-bar" viewBox="0 0 240 30" role="img" aria-label="Allowed ranges on a common scale, percent of the best fit"><line x1="120.0" y1="4" x2="120.0" y2="27" stroke="var(--gn-line)" stroke-width="1"/><line x1="101.0" y1="6" x2="101.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="139.0" y1="6" x2="139.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="63.0" y1="6" x2="63.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="177.0" y1="6" x2="177.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="101.8" y1="10.0" x2="152.0" y2="10.0" stroke="var(--gn-no)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>NO 3σ: 0.4439 – 0.5735  (-9.6% / +16.8%)</title></line><line x1="112.1" y1="10.0" x2="138.4" y2="10.0" stroke="var(--gn-no)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>NO 1σ: 0.4703 – 0.5383  (-4.2% / +9.7%)</title></line><circle cx="120.0" cy="10.0" r="3" fill="var(--gn-no)"><title>NO best fit 0.4908</title></circle><line x1="100.6" y1="21.0" x2="155.2" y2="21.0" stroke="var(--gn-io)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>IO 3σ: 0.4408 – 0.5819  (-10.2% / +18.5%)</title></line><line x1="130.8" y1="21.0" x2="146.4" y2="21.0" stroke="var(--gn-io)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>IO 1σ: 0.5188 – 0.5592  (+5.7% / +13.9%)</title></line><circle cx="140.8" cy="21.0" r="3" fill="var(--gn-io)"><title>IO best fit 0.5446</title></circle></svg><span class="rq-lab"><b>different scale</b>: ±60% · 1σ thick, 3σ thin</span></div><div class="rq rq--largo"><span class="rq-k">δ/π</span><span class="rq-v">1.19</span><span class="rq-u">1σ accuracy 12.3% · NO</span><svg class="rq-bar" viewBox="0 0 240 30" role="img" aria-label="Allowed ranges on a common scale, percent of the best fit"><line x1="120.0" y1="4" x2="120.0" y2="27" stroke="var(--gn-line)" stroke-width="1"/><line x1="101.0" y1="6" x2="101.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="139.0" y1="6" x2="139.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="63.0" y1="6" x2="63.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="177.0" y1="6" x2="177.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="56.6" y1="10.0" x2="234.0" y2="10.0" stroke="var(--gn-no)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>NO 3σ: 0.79 – 1.95  (-33.4% / +64.5%)</title></line><path d="M 234.0 6.0 l 5 4 l -5 4 z" fill="var(--gn-no)" opacity="0.3"/><line x1="98.5" y1="10.0" x2="145.2" y2="10.0" stroke="var(--gn-no)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>NO 1σ: 1.05 – 1.34  (-11.3% / +13.3%)</title></line><circle cx="120.0" cy="10.0" r="3" fill="var(--gn-no)"><title>NO best fit 1.19</title></circle><line x1="115.3" y1="21.0" x2="224.4" y2="21.0" stroke="var(--gn-io)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>IO 3σ: 1.16 – 1.84  (-2.5% / +54.9%)</title></line><line x1="154.1" y1="21.0" x2="191.4" y2="21.0" stroke="var(--gn-io)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>IO 1σ: 1.40 – 1.63  (+18.0% / +37.6%)</title></line><circle cx="173.0" cy="21.0" r="3" fill="var(--gn-io)"><title>IO best fit 1.52</title></circle></svg><span class="rq-lab"><b>different scale</b>: ±60% · 1σ thick, 3σ thin</span></div></div>
-<p class="rs-lede">LBL + Solar + Reac + Atmos (combined), favoured ordering. The three data sets in detail follow.</p>
-<div class="gn-caso">
-<h3 class="gn-caso-t">LBL + Solar + Reac + Atmos</h3>
-<p class="gn-caso-s">combined</p>
+<p class="rq-nota">The bars share one axis: <b>per cent of the best fit</b>, so their length <i>is</i> the precision &mdash; a short bar means a well measured parameter. sin&sup2;&theta;&#8322;&#8323; and &delta; sit on a wider scale, drawn dashed: they are an order of magnitude less constrained, and one is bimodal, the other cyclic. Arrowheads mean the interval continues past the edge. The 1σ accuracy is one sixth of the 3σ range, divided by the best fit.</p><div class="rq-griglia"><div class="rq"><span class="rq-k">δm² / 10⁻⁵ eV²</span><span class="rq-v">7.465</span><span class="rq-u">1σ accuracy 1.0% · NO</span><svg class="rq-bar" viewBox="0 0 240 30" role="img" aria-label="Allowed ranges on a common scale, percent of the best fit"><line x1="120.0" y1="4" x2="120.0" y2="27" stroke="var(--gn-line)" stroke-width="1"/><line x1="82.0" y1="6" x2="82.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="158.0" y1="6" x2="158.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="44.0" y1="6" x2="44.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="196.0" y1="6" x2="196.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="81.5" y1="10.0" x2="156.6" y2="10.0" stroke="var(--gn-no)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>NO 3σ: 7.239 – 7.681  (-3.0% / +2.9%)</title></line><line x1="106.5" y1="10.0" x2="132.3" y2="10.0" stroke="var(--gn-no)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>NO 1σ: 7.386 – 7.538  (-1.1% / +1.0%)</title></line><circle cx="120.0" cy="10.0" r="3" fill="var(--gn-no)"><title>NO best fit 7.465</title></circle><line x1="78.0" y1="21.0" x2="153.4" y2="21.0" stroke="var(--gn-io)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>IO 3σ: 7.218 – 7.662  (-3.3% / +2.6%)</title></line><line x1="102.9" y1="21.0" x2="128.6" y2="21.0" stroke="var(--gn-io)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>IO 1σ: 7.364 – 7.516  (-1.4% / +0.7%)</title></line><circle cx="115.5" cy="21.0" r="3" fill="var(--gn-io)"><title>IO best fit 7.439</title></circle></svg><span class="rq-lab">scale ±9% of the best fit · 1σ thick, 3σ thin</span></div><div class="rq"><span class="rq-k">sin²θ₁₂</span><span class="rq-v">0.3047</span><span class="rq-u">1σ accuracy 1.8% · NO</span><svg class="rq-bar" viewBox="0 0 240 30" role="img" aria-label="Allowed ranges on a common scale, percent of the best fit"><line x1="120.0" y1="4" x2="120.0" y2="27" stroke="var(--gn-line)" stroke-width="1"/><line x1="82.0" y1="6" x2="82.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="158.0" y1="6" x2="158.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="44.0" y1="6" x2="44.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="196.0" y1="6" x2="196.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="53.9" y1="10.0" x2="190.7" y2="10.0" stroke="var(--gn-no)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>NO 3σ: 0.2888 – 0.3217  (-5.2% / +5.6%)</title></line><line x1="97.4" y1="10.0" x2="143.4" y2="10.0" stroke="var(--gn-no)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>NO 1σ: 0.2993 – 0.3104  (-1.8% / +1.8%)</title></line><circle cx="120.0" cy="10.0" r="3" fill="var(--gn-no)"><title>NO best fit 0.3047</title></circle><line x1="49.0" y1="21.0" x2="186.7" y2="21.0" stroke="var(--gn-io)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>IO 3σ: 0.2876 – 0.3208  (-5.6% / +5.3%)</title></line><line x1="92.6" y1="21.0" x2="138.7" y2="21.0" stroke="var(--gn-io)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>IO 1σ: 0.2981 – 0.3092  (-2.2% / +1.5%)</title></line><circle cx="115.4" cy="21.0" r="3" fill="var(--gn-io)"><title>IO best fit 0.3036</title></circle></svg><span class="rq-lab">scale ±9% of the best fit · 1σ thick, 3σ thin</span></div><div class="rq"><span class="rq-k">Δm² / 10⁻³ eV²</span><span class="rq-v">2.4720</span><span class="rq-u">1σ accuracy 0.5% · NO</span><svg class="rq-bar" viewBox="0 0 240 30" role="img" aria-label="Allowed ranges on a common scale, percent of the best fit"><line x1="120.0" y1="4" x2="120.0" y2="27" stroke="var(--gn-line)" stroke-width="1"/><line x1="82.0" y1="6" x2="82.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="158.0" y1="6" x2="158.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="44.0" y1="6" x2="44.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="196.0" y1="6" x2="196.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="99.4" y1="10.0" x2="143.3" y2="10.0" stroke="var(--gn-no)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>NO 3σ: |Δm²| 2.4317 – 2.5174  (-1.6% / +1.8%)</title></line><line x1="113.1" y1="10.0" x2="126.8" y2="10.0" stroke="var(--gn-no)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>NO 1σ: |Δm²| 2.4586 – 2.4853  (-0.5% / +0.5%)</title></line><circle cx="120.0" cy="10.0" r="3" fill="var(--gn-no)"><title>NO best fit |Δm²| 2.4720</title></circle><line x1="98.0" y1="21.0" x2="149.4" y2="21.0" stroke="var(--gn-io)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>IO 3σ: |Δm²| 2.4291 – 2.5293  (-1.7% / +2.3%)</title></line><line x1="116.3" y1="21.0" x2="132.6" y2="21.0" stroke="var(--gn-io)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>IO 1σ: |Δm²| 2.4648 – 2.4965  (-0.3% / +1.0%)</title></line><circle cx="124.6" cy="21.0" r="3" fill="var(--gn-io)"><title>IO best fit |Δm²| 2.4810</title></circle></svg><span class="rq-lab">scale ±9% of the best fit · 1σ thick, 3σ thin</span></div><div class="rq"><span class="rq-k">sin²θ₁₃</span><span class="rq-v">0.02218</span><span class="rq-u">1σ accuracy 2.5% · NO</span><svg class="rq-bar" viewBox="0 0 240 30" role="img" aria-label="Allowed ranges on a common scale, percent of the best fit"><line x1="120.0" y1="4" x2="120.0" y2="27" stroke="var(--gn-line)" stroke-width="1"/><line x1="82.0" y1="6" x2="82.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="158.0" y1="6" x2="158.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="44.0" y1="6" x2="44.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="196.0" y1="6" x2="196.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="23.6" y1="10.0" x2="214.8" y2="10.0" stroke="var(--gn-no)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>NO 3σ: 0.02049 – 0.02384  (-7.6% / +7.5%)</title></line><line x1="88.3" y1="10.0" x2="151.6" y2="10.0" stroke="var(--gn-no)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>NO 1σ: 0.02162 – 0.02273  (-2.5% / +2.5%)</title></line><circle cx="120.0" cy="10.0" r="3" fill="var(--gn-no)"><title>NO best fit 0.02218</title></circle><line x1="31.6" y1="21.0" x2="220.2" y2="21.0" stroke="var(--gn-io)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>IO 3σ: 0.02063 – 0.02393  (-7.0% / +7.9%)</title></line><line x1="94.7" y1="21.0" x2="157.3" y2="21.0" stroke="var(--gn-io)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>IO 1σ: 0.02173 – 0.02283  (-2.0% / +2.9%)</title></line><circle cx="126.0" cy="21.0" r="3" fill="var(--gn-io)"><title>IO best fit 0.02228</title></circle></svg><span class="rq-lab">scale ±9% of the best fit · 1σ thick, 3σ thin</span></div><div class="rq rq--largo"><span class="rq-k">sin²θ₂₃</span><span class="rq-v">0.4908</span><span class="rq-u">1σ accuracy 4.4% · NO</span><svg class="rq-bar" viewBox="0 0 240 30" role="img" aria-label="Allowed ranges on a common scale, percent of the best fit"><line x1="120.0" y1="4" x2="120.0" y2="27" stroke="var(--gn-line)" stroke-width="1"/><line x1="101.0" y1="6" x2="101.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="139.0" y1="6" x2="139.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="63.0" y1="6" x2="63.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="177.0" y1="6" x2="177.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="101.8" y1="10.0" x2="152.0" y2="10.0" stroke="var(--gn-no)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>NO 3σ: 0.4439 – 0.5735  (-9.6% / +16.8%)</title></line><line x1="112.1" y1="10.0" x2="138.4" y2="10.0" stroke="var(--gn-no)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>NO 1σ: 0.4703 – 0.5383  (-4.2% / +9.7%)</title></line><circle cx="120.0" cy="10.0" r="3" fill="var(--gn-no)"><title>NO best fit 0.4908</title></circle><line x1="100.6" y1="21.0" x2="155.2" y2="21.0" stroke="var(--gn-io)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>IO 3σ: 0.4408 – 0.5819  (-10.2% / +18.5%)</title></line><line x1="130.8" y1="21.0" x2="146.4" y2="21.0" stroke="var(--gn-io)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>IO 1σ: 0.5188 – 0.5592  (+5.7% / +13.9%)</title></line><circle cx="140.8" cy="21.0" r="3" fill="var(--gn-io)"><title>IO best fit 0.5446</title></circle></svg><span class="rq-lab"><b>different scale</b>: ±60% · 1σ thick, 3σ thin</span></div><div class="rq rq--largo"><span class="rq-k">δ/π</span><span class="rq-v">1.19</span><span class="rq-u">1σ accuracy 12.3% · NO</span><svg class="rq-bar" viewBox="0 0 240 30" role="img" aria-label="Allowed ranges on a common scale, percent of the best fit"><line x1="120.0" y1="4" x2="120.0" y2="27" stroke="var(--gn-line)" stroke-width="1"/><line x1="101.0" y1="6" x2="101.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="139.0" y1="6" x2="139.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="63.0" y1="6" x2="63.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="177.0" y1="6" x2="177.0" y2="25" stroke="var(--gn-line)" stroke-width="1" stroke-dasharray="1.5 2.5" opacity=".7"/><line x1="56.6" y1="10.0" x2="234.0" y2="10.0" stroke="var(--gn-no)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>NO 3σ: 0.79 – 1.95  (-33.4% / +64.5%)</title></line><path d="M 234.0 6.0 l 5 4 l -5 4 z" fill="var(--gn-no)" opacity="0.3"/><line x1="98.5" y1="10.0" x2="145.2" y2="10.0" stroke="var(--gn-no)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>NO 1σ: 1.05 – 1.34  (-11.3% / +13.3%)</title></line><circle cx="120.0" cy="10.0" r="3" fill="var(--gn-no)"><title>NO best fit 1.19</title></circle><line x1="115.3" y1="21.0" x2="224.4" y2="21.0" stroke="var(--gn-io)" stroke-width="2.0" stroke-linecap="round" opacity="0.3"><title>IO 3σ: 1.16 – 1.84  (-2.5% / +54.9%)</title></line><line x1="154.1" y1="21.0" x2="191.4" y2="21.0" stroke="var(--gn-io)" stroke-width="5.0" stroke-linecap="round" opacity="0.6"><title>IO 1σ: 1.40 – 1.63  (+18.0% / +37.6%)</title></line><circle cx="173.0" cy="21.0" r="3" fill="var(--gn-io)"><title>IO best fit 1.52</title></circle></svg><span class="rq-lab"><b>different scale</b>: ±60% · 1σ thick, 3σ thin</span></div></div>
+<p class="rs-lede">All data, favoured ordering. The 5 steps of the combination in detail follow.</p>
+<div class="rp-tabs" role="tablist" aria-label="Data set" data-default="4" hidden><button type="button" role="tab" id="rp-bf-t0" aria-controls="rp-bf-p0" aria-selected="false" tabindex="-1">SolRea</button><button type="button" role="tab" id="rp-bf-t1" aria-controls="rp-bf-p1" aria-selected="false" tabindex="-1">SolRea + JUNO</button><button type="button" role="tab" id="rp-bf-t2" aria-controls="rp-bf-p2" aria-selected="false" tabindex="-1">SolRea + JUNO + ACdis</button><button type="button" role="tab" id="rp-bf-t3" aria-controls="rp-bf-p3" aria-selected="false" tabindex="-1">SolRea + JUNO + AC</button><button type="button" role="tab" id="rp-bf-t4" aria-controls="rp-bf-p4" aria-selected="false" tabindex="-1">All data</button></div>
+<div class="rp-panels"><div class="gn-caso rp-panel" role="tabpanel" id="rp-bf-p0" aria-labelledby="rp-bf-t0" tabindex="0" data-rp-panel>
+<h3 class="gn-caso-t">SolRea</h3>
+<p class="gn-caso-s">solar neutrinos (Cl, Ga, Super-Kamiokande, SNO, Borexino), the long-baseline reactors KamLAND, SNO+ and SK-Gd, the short-baseline reactors Daya Bay, RENO and Double Chooz</p>
 <figure class="gn-rrbox">
-<svg class="gn-rr" viewBox="0 0 780 302" role="img" aria-label="Allowed ranges of the six parameters, as a percentage of each parameter’s own best fit">
-<line x1="172.0" y1="26" x2="172.0" y2="286" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
+<svg class="gn-rr" viewBox="0 0 780 218" role="img" aria-label="Allowed ranges of the six parameters, as a percentage of each parameter’s own best fit">
+<line x1="172.0" y1="26" x2="172.0" y2="202" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
 <text x="172.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">-40%</text>
-<line x1="288.0" y1="26" x2="288.0" y2="286" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
+<line x1="288.0" y1="26" x2="288.0" y2="202" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
 <text x="288.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">-20%</text>
-<line x1="404.0" y1="26" x2="404.0" y2="286" stroke="currentColor" stroke-width="1" opacity="0.32"/>
+<line x1="404.0" y1="26" x2="404.0" y2="202" stroke="currentColor" stroke-width="1" opacity="0.32"/>
 <text x="404.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">best fit</text>
-<line x1="520.0" y1="26" x2="520.0" y2="286" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
+<line x1="520.0" y1="26" x2="520.0" y2="202" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
 <text x="520.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">+20%</text>
-<line x1="636.0" y1="26" x2="636.0" y2="286" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
+<line x1="636.0" y1="26" x2="636.0" y2="202" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
 <text x="636.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">+40%</text>
 <text x="152" y="44" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">δm² / 10⁻⁵ eV²</text>
 <text x="160" y="44" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
-<line x1="386.4" y1="40" x2="420.8" y2="40" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 7.239 – 7.681  (-3% / +3%)</title></line>
-<line x1="397.8" y1="40" x2="409.6" y2="40" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 7.386 – 7.538  (-1% / +1%)</title></line>
-<circle cx="404.0" cy="40" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 7.465</title></circle>
-<text x="646" y="44" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">7.465</text>
-<text x="160" y="65" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
-<line x1="386.7" y1="61" x2="421.4" y2="61" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 7.218 – 7.662  (-3% / +3%)</title></line>
-<line x1="398.2" y1="61" x2="410.0" y2="61" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 7.364 – 7.516  (-1% / +1%)</title></line>
-<circle cx="404.0" cy="61" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 7.439</title></circle>
-<text x="646" y="65" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">7.439</text>
-<text x="152" y="86" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">sin²θ₁₂</text>
-<text x="160" y="86" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
-<line x1="373.8" y1="82" x2="436.4" y2="82" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.2888 – 0.3217  (-5% / +6%)</title></line>
-<line x1="393.7" y1="82" x2="414.7" y2="82" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.2993 – 0.3104  (-2% / +2%)</title></line>
-<circle cx="404.0" cy="82" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.3047</title></circle>
-<text x="646" y="86" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.3047</text>
-<text x="160" y="107" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
-<line x1="373.5" y1="103" x2="436.8" y2="103" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.2876 – 0.3208  (-5% / +6%)</title></line>
-<line x1="393.5" y1="103" x2="414.7" y2="103" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.2981 – 0.3092  (-2% / +2%)</title></line>
-<circle cx="404.0" cy="103" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.3036</title></circle>
-<text x="646" y="107" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.3036</text>
-<text x="152" y="128" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">Δm² / 10⁻³ eV²</text>
-<text x="160" y="128" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
-<line x1="394.5" y1="124" x2="414.7" y2="124" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 2.4317 – 2.5174  (-2% / +2%)</title></line>
-<line x1="400.8" y1="124" x2="407.1" y2="124" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 2.4586 – 2.4853  (-1% / +1%)</title></line>
-<circle cx="404.0" cy="124" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 2.4720</title></circle>
-<text x="646" y="128" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">2.4720</text>
-<text x="160" y="149" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
-<line x1="392.7" y1="145" x2="416.1" y2="145" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: −2.5293 – −2.4291  (-2% / +2%)</title></line>
-<line x1="400.4" y1="145" x2="407.8" y2="145" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: −2.4965 – −2.4648  (-1% / +1%)</title></line>
-<circle cx="404.0" cy="145" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit −2.4810</title></circle>
-<text x="646" y="149" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">−2.4810</text>
-<text x="152" y="170" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">sin²θ₁₃</text>
-<text x="160" y="170" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
-<line x1="359.9" y1="166" x2="447.4" y2="166" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.0205 – 0.0238  (-8% / +7%)</title></line>
-<line x1="389.5" y1="166" x2="418.5" y2="166" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.0216 – 0.0227  (-3% / +2%)</title></line>
-<circle cx="404.0" cy="166" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.0222</title></circle>
-<text x="646" y="170" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.0222</text>
-<text x="160" y="191" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
-<line x1="361.0" y1="187" x2="446.9" y2="187" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.0206 – 0.0239  (-7% / +7%)</title></line>
-<line x1="389.7" y1="187" x2="418.3" y2="187" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.0217 – 0.0228  (-2% / +2%)</title></line>
-<circle cx="404.0" cy="187" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.0223</title></circle>
-<text x="646" y="191" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.0223</text>
-<text x="152" y="212" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">sin²θ₂₃</text>
-<text x="160" y="212" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
-<line x1="348.5" y1="208" x2="501.7" y2="208" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.4439 – 0.5735  (-10% / +17%)</title></line>
-<line x1="379.7" y1="208" x2="460.1" y2="208" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.4703 – 0.5383  (-4% / +10%)</title></line>
-<circle cx="404.0" cy="208" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.4908</title></circle>
-<text x="646" y="212" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.4908</text>
-<text x="160" y="233" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
-<line x1="293.4" y1="229" x2="443.7" y2="229" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.4408 – 0.5819  (-19% / +7%)</title></line>
-<line x1="376.5" y1="229" x2="419.5" y2="229" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.5188 – 0.5592  (-5% / +3%)</title></line>
-<circle cx="404.0" cy="229" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.5446</title></circle>
-<text x="646" y="233" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.5446</text>
-<text x="152" y="254" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">δ/π</text>
-<text x="160" y="254" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
-<line x1="210.5" y1="250" x2="636.0" y2="250" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.79 – 1.95  (-33% / +65%)</title></line>
-<path d="M 636.0 246 l 5 4 l -5 4 z" fill="var(--gn-no)" opacity="0.3"/>
-<line x1="338.3" y1="250" x2="481.0" y2="250" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 1.05 – 1.34  (-11% / +13%)</title></line>
-<circle cx="404.0" cy="250" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 1.19</title></circle>
-<text x="646" y="254" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">1.19</text>
-<text x="160" y="275" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
-<line x1="266.3" y1="271" x2="526.7" y2="271" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 1.16 – 1.84  (-24% / +21%)</title></line>
-<line x1="358.9" y1="271" x2="448.0" y2="271" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 1.40 – 1.63  (-8% / +8%)</title></line>
-<circle cx="404.0" cy="271" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 1.52</title></circle>
-<text x="646" y="275" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">1.52</text>
-</svg>
-<figcaption>The same numbers seen at a glance: each row is one parameter and one ordering, on a scale of per cent of <b>its own best fit</b> — so the width of a row is how well that parameter is known. Thin line: 3σ. Thick line: 1σ. Dot: the best fit. A row that runs past the edge ends in a triangle; its true range is in the table below and in the tooltip.</figcaption>
-</figure>
-<div class="table-scroll">
-<table class="data">
-<caption><b>combined</b> — ordering: Δχ²(IO−NO) = +15.34, NO favoured at 3.92σ. Each parameter is profiled, i.e. minimised over the other five and over all nuisances (Δχ² &lt; 1, 4, 9 for one degree of freedom); the 1σ range and the ± error are the same information, written two ways. Octant of θ₂₃ — NO: both octants allowed up to 3σ; IO: both octants allowed up to 3σ.</caption>
-<thead>
-<tr><th scope="col">Parameter</th><th scope="col">Ordering</th>
-    <th scope="col">Best fit ±<span class="sym">1σ</span></th>
-    <th scope="col"><span class="sym">1σ</span> range</th>
-    <th scope="col"><span class="sym">2σ</span> range</th>
-    <th scope="col"><span class="sym">3σ</span> range</th></tr>
-</thead>
-<tbody>
-<tr><th scope="row">δm² / 10⁻⁵ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">7.465<span class="rs-err"><span>+0.072</span><span>−0.080</span></span></td><td>7.386 – 7.538</td><td>7.312 – 7.609</td><td>7.239 – 7.681</td></tr>
-<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">7.439<span class="rs-err"><span>+0.077</span><span>−0.075</span></span></td><td>7.364 – 7.516</td><td>7.292 – 7.589</td><td>7.218 – 7.662</td></tr>
-<tr class="row-alt"><th scope="row">sin²θ₁₂</th><td class="ord ord--no">NO</td><td class="rs-bf">0.3047<span class="rs-err"><span>+0.0056</span><span>−0.0054</span></span></td><td>0.2993 – 0.3104</td><td>0.2940 – 0.3160</td><td>0.2888 – 0.3217</td></tr>
-<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.3036<span class="rs-err"><span>+0.0056</span><span>−0.0055</span></span></td><td>0.2981 – 0.3092</td><td>0.2928 – 0.3150</td><td>0.2876 – 0.3208</td></tr>
-<tr><th scope="row">Δm² / 10⁻³ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">2.4720<span class="rs-err"><span>+0.0132</span><span>−0.0135</span></span></td><td>2.4586 – 2.4853</td><td>2.4454 – 2.5007</td><td>2.4317 – 2.5174</td></tr>
-<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">−2.4810<span class="rs-err"><span>+0.0162</span><span>−0.0155</span></span></td><td>−2.4965 – −2.4648</td><td>−2.5134 – −2.4487</td><td>−2.5293 – −2.4291</td></tr>
-<tr class="row-alt"><th scope="row">sin²θ₁₃</th><td class="ord ord--no">NO</td><td class="rs-bf">0.0222<span class="rs-err"><span>+0.0006</span><span>−0.0006</span></span></td><td>0.0216 – 0.0227</td><td>0.0211 – 0.0233</td><td>0.0205 – 0.0238</td></tr>
-<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.0223<span class="rs-err"><span>+0.0005</span><span>−0.0005</span></span></td><td>0.0217 – 0.0228</td><td>0.0212 – 0.0234</td><td>0.0206 – 0.0239</td></tr>
-<tr><th scope="row">sin²θ₂₃</th><td class="ord ord--no">NO</td><td class="rs-bf">0.4908<span class="rs-err"><span>+0.0475</span><span>−0.0205</span></span></td><td>0.4703 – 0.5383</td><td>0.4557 – 0.5594</td><td>0.4439 – 0.5735</td></tr>
-<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.5446<span class="rs-err"><span>+0.0145</span><span>−0.0258</span></span></td><td>0.5188 – 0.5592</td><td>0.4546 – 0.5716</td><td>0.4408 – 0.5819</td></tr>
-<tr class="row-alt"><th scope="row">δ/π</th><td class="ord ord--no">NO</td><td class="rs-bf">1.19<span class="rs-err"><span>+0.16</span><span>−0.13</span></span></td><td>1.05 – 1.34</td><td>0.92 – 1.65</td><td>0.79 – 1.95</td></tr>
-<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">1.52<span class="rs-err"><span>+0.12</span><span>−0.12</span></span></td><td>1.40 – 1.63</td><td>1.28 – 1.74</td><td>1.16 – 1.84</td></tr>
-</tbody>
-</table>
-</div>
-</div>
-<div class="gn-caso">
-<h3 class="gn-caso-t">LBL Acc + Solar + LBL Reac</h3>
-<p class="gn-caso-s">without JUNO</p>
-<figure class="gn-rrbox">
-<svg class="gn-rr" viewBox="0 0 780 302" role="img" aria-label="Allowed ranges of the six parameters, as a percentage of each parameter’s own best fit">
-<line x1="172.0" y1="26" x2="172.0" y2="286" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
-<text x="172.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">-40%</text>
-<line x1="288.0" y1="26" x2="288.0" y2="286" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
-<text x="288.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">-20%</text>
-<line x1="404.0" y1="26" x2="404.0" y2="286" stroke="currentColor" stroke-width="1" opacity="0.32"/>
-<text x="404.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">best fit</text>
-<line x1="520.0" y1="26" x2="520.0" y2="286" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
-<text x="520.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">+20%</text>
-<line x1="636.0" y1="26" x2="636.0" y2="286" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
-<text x="636.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">+40%</text>
-<text x="152" y="44" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">δm² / 10⁻⁵ eV²</text>
-<text x="160" y="44" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
-<line x1="368.8" y1="40" x2="439.5" y2="40" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 7.274 – 8.218  (-6% / +6%)</title></line>
-<line x1="392.6" y1="40" x2="416.1" y2="40" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 7.592 – 7.906  (-2% / +2%)</title></line>
+<line x1="368.9" y1="40" x2="439.6" y2="40" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 7.275 – 8.219  (-6% / +6%)</title></line>
+<line x1="392.6" y1="40" x2="416.2" y2="40" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 7.592 – 7.907  (-2% / +2%)</title></line>
 <circle cx="404.0" cy="40" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 7.744</title></circle>
 <text x="646" y="44" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">7.744</text>
 <text x="160" y="65" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
-<line x1="368.8" y1="61" x2="439.6" y2="61" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 7.273 – 8.218  (-6% / +6%)</title></line>
-<line x1="392.5" y1="61" x2="416.1" y2="61" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 7.590 – 7.905  (-2% / +2%)</title></line>
-<circle cx="404.0" cy="61" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 7.743</title></circle>
-<text x="646" y="65" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">7.743</text>
+<line x1="368.9" y1="61" x2="439.6" y2="61" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 7.275 – 8.219  (-6% / +6%)</title></line>
+<line x1="392.6" y1="61" x2="416.2" y2="61" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 7.592 – 7.907  (-2% / +2%)</title></line>
+<circle cx="404.0" cy="61" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 7.744</title></circle>
+<text x="646" y="65" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">7.744</text>
 <text x="152" y="86" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">sin²θ₁₂</text>
 <text x="160" y="86" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
-<line x1="344.3" y1="82" x2="467.8" y2="82" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.2801 – 0.3466  (-10% / +11%)</title></line>
-<line x1="383.6" y1="82" x2="424.3" y2="82" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.3013 – 0.3232  (-4% / +4%)</title></line>
-<circle cx="404.0" cy="82" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.3123</title></circle>
-<text x="646" y="86" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.3123</text>
+<line x1="344.4" y1="82" x2="467.3" y2="82" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.2799 – 0.3460  (-10% / +11%)</title></line>
+<line x1="383.6" y1="82" x2="424.1" y2="82" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.3009 – 0.3227  (-4% / +3%)</title></line>
+<circle cx="404.0" cy="82" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.3119</title></circle>
+<text x="646" y="86" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.3119</text>
 <text x="160" y="107" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
-<line x1="344.0" y1="103" x2="468.4" y2="103" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.2810 – 0.3482  (-10% / +11%)</title></line>
-<line x1="383.5" y1="103" x2="424.6" y2="103" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.3023 – 0.3245  (-4% / +4%)</title></line>
-<circle cx="404.0" cy="103" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.3134</title></circle>
-<text x="646" y="107" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.3134</text>
+<line x1="344.4" y1="103" x2="467.3" y2="103" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.2799 – 0.3460  (-10% / +11%)</title></line>
+<line x1="383.6" y1="103" x2="424.1" y2="103" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.3009 – 0.3227  (-4% / +3%)</title></line>
+<circle cx="404.0" cy="103" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.3119</title></circle>
+<text x="646" y="107" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.3119</text>
 <text x="152" y="128" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">Δm² / 10⁻³ eV²</text>
 <text x="160" y="128" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
-<line x1="385.4" y1="124" x2="423.8" y2="124" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 2.4052 – 2.5701  (-3% / +3%)</title></line>
-<line x1="397.6" y1="124" x2="410.4" y2="124" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 2.4576 – 2.5126  (-1% / +1%)</title></line>
-<circle cx="404.0" cy="124" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 2.4851</title></circle>
-<text x="646" y="128" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">2.4851</text>
+<line x1="366.4" y1="124" x2="441.0" y2="124" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 2.3462 – 2.6691  (-6% / +6%)</title></line>
+<line x1="391.6" y1="124" x2="416.4" y2="124" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 2.4554 – 2.5627  (-2% / +2%)</title></line>
+<circle cx="404.0" cy="124" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 2.5091</title></circle>
+<text x="646" y="128" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">2.5091</text>
 <text x="160" y="149" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
-<line x1="383.6" y1="145" x2="423.1" y2="145" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: −2.5358 – −2.3690  (-4% / +3%)</title></line>
-<line x1="397.4" y1="145" x2="410.5" y2="145" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: −2.4778 – −2.4223  (-1% / +1%)</title></line>
-<circle cx="404.0" cy="145" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit −2.4497</title></circle>
-<text x="646" y="149" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">−2.4497</text>
+<line x1="368.2" y1="145" x2="441.3" y2="145" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: −2.6950 – −2.3751  (-6% / +6%)</title></line>
+<line x1="391.8" y1="145" x2="416.3" y2="145" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: −2.5915 – −2.4843  (-2% / +2%)</title></line>
+<circle cx="404.0" cy="145" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit −2.5383</title></circle>
+<text x="646" y="149" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">−2.5383</text>
 <text x="152" y="170" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">sin²θ₁₃</text>
 <text x="160" y="170" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
-<line x1="176.8" y1="166" x2="636.0" y2="166" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.0142 – 0.0328  (-39% / +41%)</title></line>
-<path d="M 636.0 162 l 5 4 l -5 4 z" fill="var(--gn-no)" opacity="0.3"/>
-<line x1="306.6" y1="166" x2="479.6" y2="166" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.0194 – 0.0263  (-17% / +13%)</title></line>
-<circle cx="404.0" cy="166" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.0233</title></circle>
-<text x="646" y="170" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.0233</text>
+<line x1="358.9" y1="166" x2="448.9" y2="166" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.02041 – 0.02384  (-8% / +8%)</title></line>
+<line x1="389.0" y1="166" x2="418.9" y2="166" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.02155 – 0.02269  (-3% / +3%)</title></line>
+<circle cx="404.0" cy="166" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.02213</title></circle>
+<text x="646" y="170" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.02213</text>
 <text x="160" y="191" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
-<line x1="208.2" y1="187" x2="605.9" y2="187" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.0180 – 0.0365  (-34% / +35%)</title></line>
-<line x1="335.0" y1="187" x2="466.8" y2="187" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.0239 – 0.0300  (-12% / +11%)</title></line>
-<circle cx="404.0" cy="187" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.0271</title></circle>
-<text x="646" y="191" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.0271</text>
-<text x="152" y="212" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">sin²θ₂₃</text>
-<text x="160" y="212" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
-<line x1="346.6" y1="208" x2="536.2" y2="208" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.4318 – 0.5885  (-10% / +23%)</title></line>
-<line x1="380.0" y1="208" x2="491.3" y2="208" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.4594 – 0.5514  (-4% / +15%)</title></line>
-<circle cx="404.0" cy="208" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.4792</title></circle>
-<text x="646" y="212" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.4792</text>
-<text x="160" y="233" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
-<line x1="347.3" y1="229" x2="536.7" y2="229" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.4306 – 0.5864  (-10% / +23%)</title></line>
-<line x1="380.6" y1="229" x2="480.4" y2="229" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.4580 – 0.5401  (-4% / +13%)</title></line>
-<circle cx="404.0" cy="229" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.4772</title></circle>
-<text x="646" y="233" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.4772</text>
-<text x="152" y="254" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">δ/π</text>
-<text x="160" y="254" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
-<line x1="178.8" y1="250" x2="636.0" y2="250" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.69 – 2.11  (-39% / +85%)</title></line>
-<path d="M 636.0 246 l 5 4 l -5 4 z" fill="var(--gn-no)" opacity="0.3"/>
-<line x1="332.7" y1="250" x2="488.1" y2="250" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 1.00 – 1.30  (-12% / +15%)</title></line>
-<circle cx="404.0" cy="250" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 1.14</title></circle>
-<text x="646" y="254" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">1.14</text>
-<text x="160" y="275" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
-<line x1="242.9" y1="271" x2="548.8" y2="271" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 1.11 – 1.92  (-28% / +25%)</title></line>
-<line x1="347.6" y1="271" x2="456.5" y2="271" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 1.39 – 1.68  (-10% / +9%)</title></line>
-<circle cx="404.0" cy="271" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 1.54</title></circle>
-<text x="646" y="275" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">1.54</text>
+<line x1="358.9" y1="187" x2="448.9" y2="187" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.02041 – 0.02384  (-8% / +8%)</title></line>
+<line x1="389.0" y1="187" x2="418.9" y2="187" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.02155 – 0.02269  (-3% / +3%)</title></line>
+<circle cx="404.0" cy="187" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.02212</title></circle>
+<text x="646" y="191" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.02212</text>
 </svg>
 <figcaption>The same numbers seen at a glance: each row is one parameter and one ordering, on a scale of per cent of <b>its own best fit</b> — so the width of a row is how well that parameter is known. Thin line: 3σ. Thick line: 1σ. Dot: the best fit. A row that runs past the edge ends in a triangle; its true range is in the table below and in the tooltip.</figcaption>
 </figure>
 <div class="table-scroll">
 <table class="data">
-<caption><b>without JUNO</b> — ordering: Δχ²(IO−NO) = −2.64, IO favoured at 1.62σ. Each parameter is profiled, i.e. minimised over the other five and over all nuisances (Δχ² &lt; 1, 4, 9 for one degree of freedom); the 1σ range and the ± error are the same information, written two ways. Ranges for δ/π are given modulo 2: an upper edge above 2 means the allowed region wraps through δ = 0. Octant of θ₂₃ — NO: both octants allowed up to 3σ; IO: both octants allowed up to 3σ.</caption>
+<caption><b>SolRea</b> — ordering: Δχ²(IO−NO) = +0.00, NO favoured at 0.04σ. Each parameter is profiled, i.e. minimised over the other five and over all nuisances (Δχ² &lt; 1, 4, 9 for one degree of freedom); the 1σ range and the ± error are the same information, written two ways. The last two rows carry the same information as Δm², in the variables Δm²₃₁ = Δm² + δm²/2 and Δm²₃₂ = Δm² − δm²/2 (negative in IO, like Δm²); each comes from its own profile, minimised over δm² as well. † the region reaches the edge of the scanned range and is therefore open on that side, not bounded at the quoted value.</caption>
 <thead>
 <tr><th scope="col">Parameter</th><th scope="col">Ordering</th>
     <th scope="col">Best fit ±<span class="sym">1σ</span></th>
@@ -841,25 +925,222 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
     <th scope="col"><span class="sym">3σ</span> range</th></tr>
 </thead>
 <tbody>
-<tr><th scope="row">δm² / 10⁻⁵ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">7.744<span class="rs-err"><span>+0.162</span><span>−0.152</span></span></td><td>7.592 – 7.906</td><td>7.431 – 8.064</td><td>7.274 – 8.218</td></tr>
-<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">7.743<span class="rs-err"><span>+0.162</span><span>−0.153</span></span></td><td>7.590 – 7.905</td><td>7.429 – 8.063</td><td>7.273 – 8.218</td></tr>
-<tr class="row-alt"><th scope="row">sin²θ₁₂</th><td class="ord ord--no">NO</td><td class="rs-bf">0.3123<span class="rs-err"><span>+0.0109</span><span>−0.0110</span></span></td><td>0.3013 – 0.3232</td><td>0.2905 – 0.3346</td><td>0.2801 – 0.3466</td></tr>
-<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.3134<span class="rs-err"><span>+0.0111</span><span>−0.0111</span></span></td><td>0.3023 – 0.3245</td><td>0.2915 – 0.3360</td><td>0.2810 – 0.3482</td></tr>
-<tr><th scope="row">Δm² / 10⁻³ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">2.4851<span class="rs-err"><span>+0.0275</span><span>−0.0275</span></span></td><td>2.4576 – 2.5126</td><td>2.4309 – 2.5412</td><td>2.4052 – 2.5701</td></tr>
-<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">−2.4497<span class="rs-err"><span>+0.0274</span><span>−0.0280</span></span></td><td>−2.4778 – −2.4223</td><td>−2.5067 – −2.3952</td><td>−2.5358 – −2.3690</td></tr>
-<tr class="row-alt"><th scope="row">sin²θ₁₃</th><td class="ord ord--no">NO</td><td class="rs-bf">0.0233<span class="rs-err"><span>+0.0030</span><span>−0.0039</span></span></td><td>0.0194 – 0.0263</td><td>0.0163 – 0.0295</td><td>0.0142 – 0.0328</td></tr>
-<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.0271<span class="rs-err"><span>+0.0029</span><span>−0.0032</span></span></td><td>0.0239 – 0.0300</td><td>0.0202 – 0.0332</td><td>0.0180 – 0.0365</td></tr>
-<tr><th scope="row">sin²θ₂₃</th><td class="ord ord--no">NO</td><td class="rs-bf">0.4792<span class="rs-err"><span>+0.0721</span><span>−0.0198</span></span></td><td>0.4594 – 0.5514</td><td>0.4445 – 0.5739</td><td>0.4318 – 0.5885</td></tr>
-<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.4772<span class="rs-err"><span>+0.0629</span><span>−0.0192</span></span></td><td>0.4580 – 0.5401</td><td>0.4433 – 0.5712</td><td>0.4306 – 0.5864</td></tr>
-<tr class="row-alt"><th scope="row">δ/π</th><td class="ord ord--no">NO</td><td class="rs-bf">1.14<span class="rs-err"><span>+0.16</span><span>−0.14</span></span></td><td>1.00 – 1.30</td><td>0.86 – 1.73</td><td>0.69 – 2.11</td></tr>
-<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">1.54<span class="rs-err"><span>+0.14</span><span>−0.15</span></span></td><td>1.39 – 1.68</td><td>1.24 – 1.80</td><td>1.11 – 1.92</td></tr>
+<tr><th scope="row">δm² / 10⁻⁵ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">7.744<span class="rs-err"><span>+0.163</span><span>−0.152</span></span></td><td>7.592 – 7.907</td><td>7.431 – 8.064</td><td>7.275 – 8.219</td></tr>
+<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">7.744<span class="rs-err"><span>+0.163</span><span>−0.152</span></span></td><td>7.592 – 7.907</td><td>7.431 – 8.064</td><td>7.275 – 8.219</td></tr>
+<tr class="row-alt"><th scope="row">sin²θ₁₂</th><td class="ord ord--no">NO</td><td class="rs-bf">0.3119<span class="rs-err"><span>+0.0108</span><span>−0.0110</span></span></td><td>0.3009 – 0.3227</td><td>0.2902 – 0.3340</td><td>0.2799 – 0.3460</td></tr>
+<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.3119<span class="rs-err"><span>+0.0108</span><span>−0.0110</span></span></td><td>0.3009 – 0.3227</td><td>0.2902 – 0.3340</td><td>0.2799 – 0.3460</td></tr>
+<tr><th scope="row">Δm² / 10⁻³ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">2.5091<span class="rs-err"><span>+0.0536</span><span>−0.0537</span></span></td><td>2.4554 – 2.5627</td><td>2.4012 – 2.6162</td><td>2.3462 – 2.6691</td></tr>
+<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">−2.5383<span class="rs-err"><span>+0.0540</span><span>−0.0532</span></span></td><td>−2.5915 – −2.4843</td><td>−2.6452 – −2.4300</td><td>−2.6950 – −2.3751<sup class="rs-mark">†</sup></td></tr>
+<tr class="row-alt"><th scope="row">sin²θ₁₃</th><td class="ord ord--no">NO</td><td class="rs-bf">0.02213<span class="rs-err"><span>+0.00057</span><span>−0.00057</span></span></td><td>0.02155 – 0.02269</td><td>0.02098 – 0.02327</td><td>0.02041 – 0.02384</td></tr>
+<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.02212<span class="rs-err"><span>+0.00057</span><span>−0.00057</span></span></td><td>0.02155 – 0.02269</td><td>0.02098 – 0.02327</td><td>0.02041 – 0.02384</td></tr>
+<tr><th scope="row">sin²θ₂₃</th><td class="rs-nc" colspan="5">not constrained by this data set</td></tr>
+<tr class="row-alt"><th scope="row">δ/π</th><td class="rs-nc" colspan="5">not constrained by this data set</td></tr>
+<tr class="rs-der"><th scope="row">Δm²₃₁ / 10⁻³ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">2.5478<span class="rs-err"><span>+0.0537</span><span>−0.0536</span></span></td><td>2.4943 – 2.6015</td><td>2.4398 – 2.6548</td><td>2.3850 – 2.7079</td></tr>
+<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">−2.4995<span class="rs-err"><span>+0.0537</span><span>−0.0533</span></span></td><td>−2.5529 – −2.4458</td><td>−2.6065 – −2.3912</td><td>−2.6508 – −2.3364<sup class="rs-mark">†</sup></td></tr>
+<tr class="row-alt"><th scope="row">Δm²₃₂ / 10⁻³ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">2.4704<span class="rs-err"><span>+0.0536</span><span>−0.0535</span></span></td><td>2.4168 – 2.5240</td><td>2.3624 – 2.5774</td><td>2.3075 – 2.6305</td></tr>
+<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">−2.5770<span class="rs-err"><span>+0.0539</span><span>−0.0534</span></span></td><td>−2.6304 – −2.5232</td><td>−2.6839 – −2.4687</td><td>−2.7208 – −2.4139<sup class="rs-mark">†</sup></td></tr>
 </tbody>
 </table>
 </div>
 </div>
-<div class="gn-caso">
-<h3 class="gn-caso-t">LBL Acc + Solar + Reac</h3>
-<p class="gn-caso-s">with JUNO</p>
+<div class="gn-caso rp-panel" role="tabpanel" id="rp-bf-p1" aria-labelledby="rp-bf-t1" tabindex="0" data-rp-panel>
+<h3 class="gn-caso-t">SolRea + JUNO</h3>
+<p class="gn-caso-s">plus JUNO (second data release, arXiv:2609.37895)</p>
+<figure class="gn-rrbox">
+<svg class="gn-rr" viewBox="0 0 780 218" role="img" aria-label="Allowed ranges of the six parameters, as a percentage of each parameter’s own best fit">
+<line x1="172.0" y1="26" x2="172.0" y2="202" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
+<text x="172.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">-40%</text>
+<line x1="288.0" y1="26" x2="288.0" y2="202" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
+<text x="288.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">-20%</text>
+<line x1="404.0" y1="26" x2="404.0" y2="202" stroke="currentColor" stroke-width="1" opacity="0.32"/>
+<text x="404.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">best fit</text>
+<line x1="520.0" y1="26" x2="520.0" y2="202" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
+<text x="520.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">+20%</text>
+<line x1="636.0" y1="26" x2="636.0" y2="202" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
+<text x="636.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">+40%</text>
+<text x="152" y="44" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">δm² / 10⁻⁵ eV²</text>
+<text x="160" y="44" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
+<line x1="386.4" y1="40" x2="420.8" y2="40" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 7.239 – 7.682  (-3% / +3%)</title></line>
+<line x1="397.8" y1="40" x2="409.6" y2="40" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 7.386 – 7.538  (-1% / +1%)</title></line>
+<circle cx="404.0" cy="40" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 7.466</title></circle>
+<text x="646" y="44" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">7.466</text>
+<text x="160" y="65" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
+<line x1="386.6" y1="61" x2="420.9" y2="61" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 7.247 – 7.688  (-3% / +3%)</title></line>
+<line x1="398.1" y1="61" x2="409.8" y2="61" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 7.394 – 7.545  (-1% / +1%)</title></line>
+<circle cx="404.0" cy="61" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 7.470</title></circle>
+<text x="646" y="65" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">7.470</text>
+<text x="152" y="86" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">sin²θ₁₂</text>
+<text x="160" y="86" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
+<line x1="373.6" y1="82" x2="436.5" y2="82" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.2889 – 0.3220  (-5% / +6%)</title></line>
+<line x1="393.6" y1="82" x2="414.8" y2="82" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.2994 – 0.3105  (-2% / +2%)</title></line>
+<circle cx="404.0" cy="82" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.3049</title></circle>
+<text x="646" y="86" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.3049</text>
+<text x="160" y="107" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
+<line x1="373.5" y1="103" x2="436.3" y2="103" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.2893 – 0.3224  (-5% / +6%)</title></line>
+<line x1="393.5" y1="103" x2="414.6" y2="103" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.2999 – 0.3110  (-2% / +2%)</title></line>
+<circle cx="404.0" cy="103" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.3054</title></circle>
+<text x="646" y="107" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.3054</text>
+<text x="152" y="128" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">Δm² / 10⁻³ eV²</text>
+<text x="160" y="128" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
+<line x1="392.0" y1="124" x2="419.6" y2="124" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 2.4237 – 2.5414  (-2% / +3%)</title></line>
+<line x1="400.2" y1="124" x2="408.4" y2="124" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 2.4587 – 2.4937  (-1% / +1%)</title></line>
+<circle cx="404.0" cy="124" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 2.4750</title></circle>
+<text x="646" y="128" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">2.4750</text>
+<text x="160" y="149" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
+<line x1="392.8" y1="145" x2="418.0" y2="145" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: −2.5766 – −2.4667  (-2% / +2%)</title></line>
+<line x1="400.4" y1="145" x2="408.0" y2="145" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: −2.5432 – −2.5103  (-1% / +1%)</title></line>
+<circle cx="404.0" cy="145" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit −2.5276</title></circle>
+<text x="646" y="149" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">−2.5276</text>
+<text x="152" y="170" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">sin²θ₁₃</text>
+<text x="160" y="170" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
+<line x1="359.4" y1="166" x2="448.2" y2="166" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.02048 – 0.02388  (-8% / +8%)</title></line>
+<line x1="389.2" y1="166" x2="418.7" y2="166" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.02162 – 0.02275  (-3% / +3%)</title></line>
+<circle cx="404.0" cy="166" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.02219</title></circle>
+<text x="646" y="170" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.02219</text>
+<text x="160" y="191" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
+<line x1="359.4" y1="187" x2="448.2" y2="187" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.02044 – 0.02383  (-8% / +8%)</title></line>
+<line x1="389.2" y1="187" x2="418.7" y2="187" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.02158 – 0.02271  (-3% / +3%)</title></line>
+<circle cx="404.0" cy="187" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.02214</title></circle>
+<text x="646" y="191" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.02214</text>
+</svg>
+<figcaption>The same numbers seen at a glance: each row is one parameter and one ordering, on a scale of per cent of <b>its own best fit</b> — so the width of a row is how well that parameter is known. Thin line: 3σ. Thick line: 1σ. Dot: the best fit. A row that runs past the edge ends in a triangle; its true range is in the table below and in the tooltip.</figcaption>
+</figure>
+<div class="table-scroll">
+<table class="data">
+<caption><b>SolRea + JUNO</b> — ordering: Δχ²(IO−NO) = −0.48, IO favoured at 0.69σ. Each parameter is profiled, i.e. minimised over the other five and over all nuisances (Δχ² &lt; 1, 4, 9 for one degree of freedom); the 1σ range and the ± error are the same information, written two ways. The last two rows carry the same information as Δm², in the variables Δm²₃₁ = Δm² + δm²/2 and Δm²₃₂ = Δm² − δm²/2 (negative in IO, like Δm²); each comes from its own profile, minimised over δm² as well. </caption>
+<thead>
+<tr><th scope="col">Parameter</th><th scope="col">Ordering</th>
+    <th scope="col">Best fit ±<span class="sym">1σ</span></th>
+    <th scope="col"><span class="sym">1σ</span> range</th>
+    <th scope="col"><span class="sym">2σ</span> range</th>
+    <th scope="col"><span class="sym">3σ</span> range</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">δm² / 10⁻⁵ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">7.466<span class="rs-err"><span>+0.072</span><span>−0.079</span></span></td><td>7.386 – 7.538</td><td>7.313 – 7.610</td><td>7.239 – 7.682</td></tr>
+<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">7.470<span class="rs-err"><span>+0.074</span><span>−0.076</span></span></td><td>7.394 – 7.545</td><td>7.320 – 7.616</td><td>7.247 – 7.688</td></tr>
+<tr class="row-alt"><th scope="row">sin²θ₁₂</th><td class="ord ord--no">NO</td><td class="rs-bf">0.3049<span class="rs-err"><span>+0.0057</span><span>−0.0055</span></span></td><td>0.2994 – 0.3105</td><td>0.2941 – 0.3162</td><td>0.2889 – 0.3220</td></tr>
+<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.3054<span class="rs-err"><span>+0.0056</span><span>−0.0055</span></span></td><td>0.2999 – 0.3110</td><td>0.2945 – 0.3167</td><td>0.2893 – 0.3224</td></tr>
+<tr><th scope="row">Δm² / 10⁻³ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">2.4750<span class="rs-err"><span>+0.0187</span><span>−0.0164</span></span></td><td>2.4587 – 2.4937</td><td>2.4422 – 2.5176</td><td>2.4237 – 2.5414</td></tr>
+<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">−2.5276<span class="rs-err"><span>+0.0173</span><span>−0.0156</span></span></td><td>−2.5432 – −2.5103</td><td>−2.5587 – −2.4889</td><td>−2.5766 – −2.4667</td></tr>
+<tr class="row-alt"><th scope="row">sin²θ₁₃</th><td class="ord ord--no">NO</td><td class="rs-bf">0.02219<span class="rs-err"><span>+0.00056</span><span>−0.00057</span></span></td><td>0.02162 – 0.02275</td><td>0.02105 – 0.02332</td><td>0.02048 – 0.02388</td></tr>
+<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.02214<span class="rs-err"><span>+0.00056</span><span>−0.00056</span></span></td><td>0.02158 – 0.02271</td><td>0.02101 – 0.02327</td><td>0.02044 – 0.02383</td></tr>
+<tr><th scope="row">sin²θ₂₃</th><td class="rs-nc" colspan="5">not constrained by this data set</td></tr>
+<tr class="row-alt"><th scope="row">δ/π</th><td class="rs-nc" colspan="5">not constrained by this data set</td></tr>
+<tr class="rs-der"><th scope="row">Δm²₃₁ / 10⁻³ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">2.5123<span class="rs-err"><span>+0.0187</span><span>−0.0164</span></span></td><td>2.4960 – 2.5311</td><td>2.4795 – 2.5550</td><td>2.4609 – 2.5788</td></tr>
+<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">−2.4903<span class="rs-err"><span>+0.0173</span><span>−0.0155</span></span></td><td>−2.5057 – −2.4730</td><td>−2.5213 – −2.4517</td><td>−2.5392 – −2.4296</td></tr>
+<tr class="row-alt"><th scope="row">Δm²₃₂ / 10⁻³ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">2.4377<span class="rs-err"><span>+0.0187</span><span>−0.0163</span></span></td><td>2.4213 – 2.4564</td><td>2.4049 – 2.4802</td><td>2.3864 – 2.5040</td></tr>
+<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">−2.5650<span class="rs-err"><span>+0.0174</span><span>−0.0155</span></span></td><td>−2.5805 – −2.5476</td><td>−2.5961 – −2.5261</td><td>−2.6141 – −2.5039</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="gn-caso rp-panel" role="tabpanel" id="rp-bf-p2" aria-labelledby="rp-bf-t2" tabindex="0" data-rp-panel>
+<h3 class="gn-caso-t">SolRea + JUNO + ACdis</h3>
+<p class="gn-caso-s">plus the accelerator muon-neutrino disappearance data (T2K, NOvA, MINOS)</p>
+<figure class="gn-rrbox">
+<svg class="gn-rr" viewBox="0 0 780 260" role="img" aria-label="Allowed ranges of the six parameters, as a percentage of each parameter’s own best fit">
+<line x1="172.0" y1="26" x2="172.0" y2="244" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
+<text x="172.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">-40%</text>
+<line x1="288.0" y1="26" x2="288.0" y2="244" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
+<text x="288.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">-20%</text>
+<line x1="404.0" y1="26" x2="404.0" y2="244" stroke="currentColor" stroke-width="1" opacity="0.32"/>
+<text x="404.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">best fit</text>
+<line x1="520.0" y1="26" x2="520.0" y2="244" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
+<text x="520.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">+20%</text>
+<line x1="636.0" y1="26" x2="636.0" y2="244" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
+<text x="636.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">+40%</text>
+<text x="152" y="44" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">δm² / 10⁻⁵ eV²</text>
+<text x="160" y="44" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
+<line x1="386.4" y1="40" x2="420.8" y2="40" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 7.240 – 7.683  (-3% / +3%)</title></line>
+<line x1="397.9" y1="40" x2="409.6" y2="40" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 7.388 – 7.539  (-1% / +1%)</title></line>
+<circle cx="404.0" cy="40" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 7.466</title></circle>
+<text x="646" y="44" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">7.466</text>
+<text x="160" y="65" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
+<line x1="386.4" y1="61" x2="421.1" y2="61" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 7.232 – 7.677  (-3% / +3%)</title></line>
+<line x1="397.9" y1="61" x2="409.8" y2="61" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 7.379 – 7.533  (-1% / +1%)</title></line>
+<circle cx="404.0" cy="61" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 7.458</title></circle>
+<text x="646" y="65" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">7.458</text>
+<text x="152" y="86" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">sin²θ₁₂</text>
+<text x="160" y="86" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
+<line x1="373.6" y1="82" x2="436.4" y2="82" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.2890 – 0.3221  (-5% / +6%)</title></line>
+<line x1="393.6" y1="82" x2="414.7" y2="82" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.2996 – 0.3107  (-2% / +2%)</title></line>
+<circle cx="404.0" cy="82" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.3050</title></circle>
+<text x="646" y="86" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.3050</text>
+<text x="160" y="107" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
+<line x1="373.3" y1="103" x2="436.7" y2="103" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.2885 – 0.3218  (-5% / +6%)</title></line>
+<line x1="393.4" y1="103" x2="414.8" y2="103" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.2991 – 0.3103  (-2% / +2%)</title></line>
+<circle cx="404.0" cy="103" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.3046</title></circle>
+<text x="646" y="107" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.3046</text>
+<text x="152" y="128" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">Δm² / 10⁻³ eV²</text>
+<text x="160" y="128" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
+<line x1="392.8" y1="124" x2="416.6" y2="124" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 2.4304 – 2.5323  (-2% / +2%)</title></line>
+<line x1="400.1" y1="124" x2="407.8" y2="124" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 2.4617 – 2.4946  (-1% / +1%)</title></line>
+<circle cx="404.0" cy="124" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 2.4783</title></circle>
+<text x="646" y="128" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">2.4783</text>
+<text x="160" y="149" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
+<line x1="393.4" y1="145" x2="416.7" y2="145" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: −2.5530 – −2.4523  (-2% / +2%)</title></line>
+<line x1="400.1" y1="145" x2="408.3" y2="145" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: −2.5240 – −2.4887  (-1% / +1%)</title></line>
+<circle cx="404.0" cy="145" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit −2.5073</title></circle>
+<text x="646" y="149" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">−2.5073</text>
+<text x="152" y="170" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">sin²θ₁₃</text>
+<text x="160" y="170" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
+<line x1="359.4" y1="166" x2="448.2" y2="166" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.02047 – 0.02387  (-8% / +8%)</title></line>
+<line x1="389.2" y1="166" x2="418.7" y2="166" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.02161 – 0.02274  (-3% / +3%)</title></line>
+<circle cx="404.0" cy="166" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.02218</title></circle>
+<text x="646" y="170" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.02218</text>
+<text x="160" y="191" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
+<line x1="359.4" y1="187" x2="448.1" y2="187" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.02047 – 0.02387  (-8% / +8%)</title></line>
+<line x1="389.2" y1="187" x2="418.7" y2="187" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.02161 – 0.02274  (-3% / +3%)</title></line>
+<circle cx="404.0" cy="187" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.02218</title></circle>
+<text x="646" y="191" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.02218</text>
+<text x="152" y="212" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">sin²θ₂₃</text>
+<text x="160" y="212" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
+<line x1="342.8" y1="208" x2="531.9" y2="208" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.4338 – 0.5919  (-11% / +22%)</title></line>
+<line x1="376.8" y1="208" x2="497.0" y2="208" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.4622 – 0.5627  (-5% / +16%)</title></line>
+<circle cx="404.0" cy="208" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.4849</title></circle>
+<text x="646" y="212" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.4849</text>
+<text x="160" y="233" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
+<line x1="260.1" y1="229" x2="442.3" y2="229" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.4219 – 0.5981  (-25% / +7%)</title></line>
+<line x1="285.4" y1="229" x2="315.3" y2="229" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.4463 – 0.4752  (-20% / -15%)</title></line>
+<line x1="384.3" y1="229" x2="418.6" y2="229" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.5420 – 0.5752  (-3% / +3%)</title></line>
+<circle cx="404.0" cy="229" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.5610</title></circle>
+<text x="646" y="233" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.5610</text>
+</svg>
+<figcaption>The same numbers seen at a glance: each row is one parameter and one ordering, on a scale of per cent of <b>its own best fit</b> — so the width of a row is how well that parameter is known. Thin line: 3σ. Thick line: 1σ. Dot: the best fit. A row that runs past the edge ends in a triangle; its true range is in the table below and in the tooltip.</figcaption>
+</figure>
+<div class="table-scroll">
+<table class="data">
+<caption><b>SolRea + JUNO + ACdis</b> — ordering: Δχ²(IO−NO) = +3.97, NO favoured at 1.99σ. Each parameter is profiled, i.e. minimised over the other five and over all nuisances (Δχ² &lt; 1, 4, 9 for one degree of freedom); the 1σ range and the ± error are the same information, written two ways. The last two rows carry the same information as Δm², in the variables Δm²₃₁ = Δm² + δm²/2 and Δm²₃₂ = Δm² − δm²/2 (negative in IO, like Δm²); each comes from its own profile, minimised over δm² as well. ⊕ separates disjoint allowed intervals. ∗ marks a parameter whose 1σ region is already disjoint, so the ± notation does not describe it: read the ranges. Octant of θ₂₃ — NO: both octants allowed at 1σ, 2σ and 3σ; IO: both octants allowed at 1σ, 2σ and 3σ.</caption>
+<thead>
+<tr><th scope="col">Parameter</th><th scope="col">Ordering</th>
+    <th scope="col">Best fit ±<span class="sym">1σ</span></th>
+    <th scope="col"><span class="sym">1σ</span> range</th>
+    <th scope="col"><span class="sym">2σ</span> range</th>
+    <th scope="col"><span class="sym">3σ</span> range</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">δm² / 10⁻⁵ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">7.466<span class="rs-err"><span>+0.073</span><span>−0.079</span></span></td><td>7.388 – 7.539</td><td>7.314 – 7.610</td><td>7.240 – 7.683</td></tr>
+<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">7.458<span class="rs-err"><span>+0.075</span><span>−0.078</span></span></td><td>7.379 – 7.533</td><td>7.306 – 7.605</td><td>7.232 – 7.677</td></tr>
+<tr class="row-alt"><th scope="row">sin²θ₁₂</th><td class="ord ord--no">NO</td><td class="rs-bf">0.3050<span class="rs-err"><span>+0.0056</span><span>−0.0055</span></span></td><td>0.2996 – 0.3107</td><td>0.2942 – 0.3163</td><td>0.2890 – 0.3221</td></tr>
+<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.3046<span class="rs-err"><span>+0.0057</span><span>−0.0056</span></span></td><td>0.2991 – 0.3103</td><td>0.2937 – 0.3160</td><td>0.2885 – 0.3218</td></tr>
+<tr><th scope="row">Δm² / 10⁻³ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">2.4783<span class="rs-err"><span>+0.0163</span><span>−0.0166</span></span></td><td>2.4617 – 2.4946</td><td>2.4460 – 2.5133</td><td>2.4304 – 2.5323</td></tr>
+<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">−2.5073<span class="rs-err"><span>+0.0186</span><span>−0.0167</span></span></td><td>−2.5240 – −2.4887</td><td>−2.5389 – −2.4707</td><td>−2.5530 – −2.4523</td></tr>
+<tr class="row-alt"><th scope="row">sin²θ₁₃</th><td class="ord ord--no">NO</td><td class="rs-bf">0.02218<span class="rs-err"><span>+0.00056</span><span>−0.00057</span></span></td><td>0.02161 – 0.02274</td><td>0.02104 – 0.02331</td><td>0.02047 – 0.02387</td></tr>
+<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.02218<span class="rs-err"><span>+0.00056</span><span>−0.00057</span></span></td><td>0.02161 – 0.02274</td><td>0.02104 – 0.02331</td><td>0.02047 – 0.02387</td></tr>
+<tr><th scope="row">sin²θ₂₃</th><td class="ord ord--no">NO</td><td class="rs-bf">0.4849<span class="rs-err"><span>+0.0778</span><span>−0.0227</span></span></td><td>0.4622 – 0.5627</td><td>0.4466 – 0.5789</td><td>0.4338 – 0.5919</td></tr>
+<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.5610<span class="rs-err"><span>+0.0142</span><span>−0.0191</span></span><sup class="rs-mark">∗</sup></td><td>0.4463 – 0.4752 ⊕ 0.5420 – 0.5752</td><td>0.4331 – 0.5872</td><td>0.4219 – 0.5981</td></tr>
+<tr class="row-alt"><th scope="row">δ/π</th><td class="rs-nc" colspan="5">not constrained by this data set</td></tr>
+<tr class="rs-der"><th scope="row">Δm²₃₁ / 10⁻³ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">2.5156<span class="rs-err"><span>+0.0163</span><span>−0.0166</span></span></td><td>2.4990 – 2.5320</td><td>2.4832 – 2.5507</td><td>2.4676 – 2.5697</td></tr>
+<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">−2.4700<span class="rs-err"><span>+0.0185</span><span>−0.0167</span></span></td><td>−2.4867 – −2.4515</td><td>−2.5015 – −2.4335</td><td>−2.5156 – −2.4151</td></tr>
+<tr class="row-alt"><th scope="row">Δm²₃₂ / 10⁻³ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">2.4410<span class="rs-err"><span>+0.0163</span><span>−0.0166</span></span></td><td>2.4243 – 2.4573</td><td>2.4087 – 2.4759</td><td>2.3932 – 2.4949</td></tr>
+<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">−2.5445<span class="rs-err"><span>+0.0187</span><span>−0.0168</span></span></td><td>−2.5613 – −2.5259</td><td>−2.5763 – −2.5079</td><td>−2.5904 – −2.4894</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="gn-caso rp-panel" role="tabpanel" id="rp-bf-p3" aria-labelledby="rp-bf-t3" tabindex="0" data-rp-panel>
+<h3 class="gn-caso-t">SolRea + JUNO + AC</h3>
+<p class="gn-caso-s">plus the accelerator electron-neutrino appearance data (T2K, NOvA, MINOS)</p>
 <figure class="gn-rrbox">
 <svg class="gn-rr" viewBox="0 0 780 302" role="img" aria-label="Allowed ranges of the six parameters, as a percentage of each parameter’s own best fit">
 <line x1="172.0" y1="26" x2="172.0" y2="286" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
@@ -907,15 +1188,15 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
 <text x="646" y="149" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">−2.5020</text>
 <text x="152" y="170" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">sin²θ₁₃</text>
 <text x="160" y="170" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
-<line x1="359.7" y1="166" x2="447.3" y2="166" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.0205 – 0.0239  (-8% / +7%)</title></line>
-<line x1="389.5" y1="166" x2="418.4" y2="166" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.0216 – 0.0227  (-2% / +2%)</title></line>
-<circle cx="404.0" cy="166" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.0222</title></circle>
-<text x="646" y="170" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.0222</text>
+<line x1="359.7" y1="166" x2="447.3" y2="166" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.02050 – 0.02385  (-8% / +7%)</title></line>
+<line x1="389.5" y1="166" x2="418.4" y2="166" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.02164 – 0.02274  (-2% / +2%)</title></line>
+<circle cx="404.0" cy="166" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.02219</title></circle>
+<text x="646" y="170" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.02219</text>
 <text x="160" y="191" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
-<line x1="360.9" y1="187" x2="446.9" y2="187" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.0206 – 0.0239  (-7% / +7%)</title></line>
-<line x1="389.7" y1="187" x2="418.2" y2="187" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.0217 – 0.0228  (-2% / +2%)</title></line>
-<circle cx="404.0" cy="187" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.0222</title></circle>
-<text x="646" y="191" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.0222</text>
+<line x1="360.9" y1="187" x2="446.9" y2="187" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.02058 – 0.02388  (-7% / +7%)</title></line>
+<line x1="389.7" y1="187" x2="418.2" y2="187" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.02168 – 0.02278  (-2% / +2%)</title></line>
+<circle cx="404.0" cy="187" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.02223</title></circle>
+<text x="646" y="191" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.02223</text>
 <text x="152" y="212" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">sin²θ₂₃</text>
 <text x="160" y="212" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
 <line x1="346.2" y1="208" x2="520.9" y2="208" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.4366 – 0.5827  (-10% / +20%)</title></line>
@@ -944,7 +1225,7 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
 </figure>
 <div class="table-scroll">
 <table class="data">
-<caption><b>with JUNO</b> — ordering: Δχ²(IO−NO) = +3.99, NO favoured at 2.00σ. Each parameter is profiled, i.e. minimised over the other five and over all nuisances (Δχ² &lt; 1, 4, 9 for one degree of freedom); the 1σ range and the ± error are the same information, written two ways. Ranges for δ/π are given modulo 2: an upper edge above 2 means the allowed region wraps through δ = 0. Octant of θ₂₃ — NO: both octants allowed up to 3σ; IO: both octants allowed up to 3σ.</caption>
+<caption><b>SolRea + JUNO + AC</b> — ordering: Δχ²(IO−NO) = +3.99, NO favoured at 2.00σ. Each parameter is profiled, i.e. minimised over the other five and over all nuisances (Δχ² &lt; 1, 4, 9 for one degree of freedom); the 1σ range and the ± error are the same information, written two ways. The last two rows carry the same information as Δm², in the variables Δm²₃₁ = Δm² + δm²/2 and Δm²₃₂ = Δm² − δm²/2 (negative in IO, like Δm²); each comes from its own profile, minimised over δm² as well. Ranges for δ/π are given modulo 2: an upper edge above 2 means the allowed region wraps through δ = 0. Octant of θ₂₃ — NO: both octants allowed at 1σ, 2σ and 3σ; IO: both octants allowed at 2σ and 3σ.</caption>
 <thead>
 <tr><th scope="col">Parameter</th><th scope="col">Ordering</th>
     <th scope="col">Best fit ±<span class="sym">1σ</span></th>
@@ -959,101 +1240,186 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
 <tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.3044<span class="rs-err"><span>+0.0057</span><span>−0.0056</span></span></td><td>0.2989 – 0.3101</td><td>0.2935 – 0.3158</td><td>0.2883 – 0.3216</td></tr>
 <tr><th scope="row">Δm² / 10⁻³ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">2.4773<span class="rs-err"><span>+0.0155</span><span>−0.0142</span></span></td><td>2.4631 – 2.4929</td><td>2.4493 – 2.5108</td><td>2.4350 – 2.5295</td></tr>
 <tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">−2.5020<span class="rs-err"><span>+0.0186</span><span>−0.0179</span></span></td><td>−2.5199 – −2.4834</td><td>−2.5354 – −2.4660</td><td>−2.5497 – −2.4486</td></tr>
-<tr class="row-alt"><th scope="row">sin²θ₁₃</th><td class="ord ord--no">NO</td><td class="rs-bf">0.0222<span class="rs-err"><span>+0.0005</span><span>−0.0006</span></span></td><td>0.0216 – 0.0227</td><td>0.0211 – 0.0233</td><td>0.0205 – 0.0239</td></tr>
-<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.0222<span class="rs-err"><span>+0.0005</span><span>−0.0005</span></span></td><td>0.0217 – 0.0228</td><td>0.0211 – 0.0233</td><td>0.0206 – 0.0239</td></tr>
+<tr class="row-alt"><th scope="row">sin²θ₁₃</th><td class="ord ord--no">NO</td><td class="rs-bf">0.02219<span class="rs-err"><span>+0.00055</span><span>−0.00055</span></span></td><td>0.02164 – 0.02274</td><td>0.02108 – 0.02330</td><td>0.02050 – 0.02385</td></tr>
+<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.02223<span class="rs-err"><span>+0.00054</span><span>−0.00055</span></span></td><td>0.02168 – 0.02278</td><td>0.02113 – 0.02333</td><td>0.02058 – 0.02388</td></tr>
 <tr><th scope="row">sin²θ₂₃</th><td class="ord ord--no">NO</td><td class="rs-bf">0.4850<span class="rs-err"><span>+0.0586</span><span>−0.0206</span></span></td><td>0.4644 – 0.5436</td><td>0.4494 – 0.5677</td><td>0.4366 – 0.5827</td></tr>
 <tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.5614<span class="rs-err"><span>+0.0141</span><span>−0.0176</span></span></td><td>0.5437 – 0.5755</td><td>0.4500 – 0.5873</td><td>0.4318 – 0.5980</td></tr>
 <tr class="row-alt"><th scope="row">δ/π</th><td class="ord ord--no">NO</td><td class="rs-bf">1.17<span class="rs-err"><span>+0.14</span><span>−0.13</span></span></td><td>1.04 – 1.31</td><td>0.89 – 1.67</td><td>0.74 – 2.09</td></tr>
 <tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">1.57<span class="rs-err"><span>+0.12</span><span>−0.13</span></span></td><td>1.43 – 1.69</td><td>1.29 – 1.80</td><td>1.16 – 1.90</td></tr>
+<tr class="rs-der"><th scope="row">Δm²₃₁ / 10⁻³ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">2.5147<span class="rs-err"><span>+0.0156</span><span>−0.0142</span></span></td><td>2.5004 – 2.5303</td><td>2.4866 – 2.5482</td><td>2.4722 – 2.5670</td></tr>
+<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">−2.4647<span class="rs-err"><span>+0.0185</span><span>−0.0178</span></span></td><td>−2.4825 – −2.4462</td><td>−2.4980 – −2.4288</td><td>−2.5124 – −2.4114</td></tr>
+<tr class="row-alt"><th scope="row">Δm²₃₂ / 10⁻³ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">2.4400<span class="rs-err"><span>+0.0155</span><span>−0.0142</span></span></td><td>2.4258 – 2.4555</td><td>2.4120 – 2.4734</td><td>2.3977 – 2.4921</td></tr>
+<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">−2.5393<span class="rs-err"><span>+0.0186</span><span>−0.0179</span></span></td><td>−2.5572 – −2.5207</td><td>−2.5728 – −2.5032</td><td>−2.5872 – −2.4857</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="gn-caso rp-panel" role="tabpanel" id="rp-bf-p4" aria-labelledby="rp-bf-t4" tabindex="0" data-rp-panel>
+<h3 class="gn-caso-t">All data</h3>
+<p class="gn-caso-s">plus the atmospheric data (Super-Kamiokande, IceCube-DeepCore, KM3NeT/ORCA6)</p>
+<figure class="gn-rrbox">
+<svg class="gn-rr" viewBox="0 0 780 302" role="img" aria-label="Allowed ranges of the six parameters, as a percentage of each parameter’s own best fit">
+<line x1="172.0" y1="26" x2="172.0" y2="286" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
+<text x="172.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">-40%</text>
+<line x1="288.0" y1="26" x2="288.0" y2="286" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
+<text x="288.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">-20%</text>
+<line x1="404.0" y1="26" x2="404.0" y2="286" stroke="currentColor" stroke-width="1" opacity="0.32"/>
+<text x="404.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">best fit</text>
+<line x1="520.0" y1="26" x2="520.0" y2="286" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
+<text x="520.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">+20%</text>
+<line x1="636.0" y1="26" x2="636.0" y2="286" stroke="currentColor" stroke-width="1" opacity="0.13" stroke-dasharray="3 5"/>
+<text x="636.0" y="19" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".6">+40%</text>
+<text x="152" y="44" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">δm² / 10⁻⁵ eV²</text>
+<text x="160" y="44" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
+<line x1="386.4" y1="40" x2="420.8" y2="40" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 7.239 – 7.681  (-3% / +3%)</title></line>
+<line x1="397.8" y1="40" x2="409.6" y2="40" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 7.386 – 7.538  (-1% / +1%)</title></line>
+<circle cx="404.0" cy="40" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 7.465</title></circle>
+<text x="646" y="44" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">7.465</text>
+<text x="160" y="65" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
+<line x1="386.7" y1="61" x2="421.4" y2="61" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 7.218 – 7.662  (-3% / +3%)</title></line>
+<line x1="398.2" y1="61" x2="410.0" y2="61" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 7.364 – 7.516  (-1% / +1%)</title></line>
+<circle cx="404.0" cy="61" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 7.439</title></circle>
+<text x="646" y="65" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">7.439</text>
+<text x="152" y="86" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">sin²θ₁₂</text>
+<text x="160" y="86" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
+<line x1="373.8" y1="82" x2="436.4" y2="82" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.2888 – 0.3217  (-5% / +6%)</title></line>
+<line x1="393.7" y1="82" x2="414.7" y2="82" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.2993 – 0.3104  (-2% / +2%)</title></line>
+<circle cx="404.0" cy="82" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.3047</title></circle>
+<text x="646" y="86" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.3047</text>
+<text x="160" y="107" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
+<line x1="373.5" y1="103" x2="436.8" y2="103" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.2876 – 0.3208  (-5% / +6%)</title></line>
+<line x1="393.5" y1="103" x2="414.7" y2="103" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.2981 – 0.3092  (-2% / +2%)</title></line>
+<circle cx="404.0" cy="103" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.3036</title></circle>
+<text x="646" y="107" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.3036</text>
+<text x="152" y="128" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">Δm² / 10⁻³ eV²</text>
+<text x="160" y="128" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
+<line x1="394.5" y1="124" x2="414.7" y2="124" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 2.4317 – 2.5174  (-2% / +2%)</title></line>
+<line x1="400.8" y1="124" x2="407.1" y2="124" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 2.4586 – 2.4853  (-1% / +1%)</title></line>
+<circle cx="404.0" cy="124" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 2.4720</title></circle>
+<text x="646" y="128" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">2.4720</text>
+<text x="160" y="149" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
+<line x1="392.7" y1="145" x2="416.1" y2="145" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: −2.5293 – −2.4291  (-2% / +2%)</title></line>
+<line x1="400.4" y1="145" x2="407.8" y2="145" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: −2.4965 – −2.4648  (-1% / +1%)</title></line>
+<circle cx="404.0" cy="145" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit −2.4810</title></circle>
+<text x="646" y="149" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">−2.4810</text>
+<text x="152" y="170" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">sin²θ₁₃</text>
+<text x="160" y="170" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
+<line x1="359.9" y1="166" x2="447.4" y2="166" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.02049 – 0.02384  (-8% / +7%)</title></line>
+<line x1="389.5" y1="166" x2="418.5" y2="166" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.02162 – 0.02273  (-3% / +2%)</title></line>
+<circle cx="404.0" cy="166" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.02218</title></circle>
+<text x="646" y="170" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.02218</text>
+<text x="160" y="191" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
+<line x1="361.0" y1="187" x2="446.9" y2="187" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.02063 – 0.02393  (-7% / +7%)</title></line>
+<line x1="389.7" y1="187" x2="418.3" y2="187" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.02173 – 0.02283  (-2% / +2%)</title></line>
+<circle cx="404.0" cy="187" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.02228</title></circle>
+<text x="646" y="191" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.02228</text>
+<text x="152" y="212" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">sin²θ₂₃</text>
+<text x="160" y="212" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
+<line x1="348.5" y1="208" x2="501.7" y2="208" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.4439 – 0.5735  (-10% / +17%)</title></line>
+<line x1="379.7" y1="208" x2="460.1" y2="208" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.4703 – 0.5383  (-4% / +10%)</title></line>
+<circle cx="404.0" cy="208" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.4908</title></circle>
+<text x="646" y="212" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.4908</text>
+<text x="160" y="233" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
+<line x1="293.4" y1="229" x2="443.7" y2="229" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.4408 – 0.5819  (-19% / +7%)</title></line>
+<line x1="376.5" y1="229" x2="419.5" y2="229" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 0.5188 – 0.5592  (-5% / +3%)</title></line>
+<circle cx="404.0" cy="229" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 0.5446</title></circle>
+<text x="646" y="233" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">0.5446</text>
+<text x="152" y="254" text-anchor="end" font-size="12" font-weight="600" fill="currentColor">δ/π</text>
+<text x="160" y="254" font-size="9.5" font-weight="600" fill="var(--gn-no)" opacity=".85">NO</text>
+<line x1="210.5" y1="250" x2="636.0" y2="250" stroke="var(--gn-no)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 0.79 – 1.95  (-33% / +65%)</title></line>
+<path d="M 636.0 246 l 5 4 l -5 4 z" fill="var(--gn-no)" opacity="0.3"/>
+<line x1="338.3" y1="250" x2="481.0" y2="250" stroke="var(--gn-no)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 1.05 – 1.34  (-11% / +13%)</title></line>
+<circle cx="404.0" cy="250" r="4.5" fill="var(--gn-no)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 1.19</title></circle>
+<text x="646" y="254" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">1.19</text>
+<text x="160" y="275" font-size="9.5" font-weight="600" fill="var(--gn-io)" opacity=".85">IO</text>
+<line x1="266.3" y1="271" x2="526.7" y2="271" stroke="var(--gn-io)" stroke-width="3" stroke-linecap="round" opacity="0.3"><title>3σ: 1.16 – 1.84  (-24% / +21%)</title></line>
+<line x1="358.9" y1="271" x2="448.0" y2="271" stroke="var(--gn-io)" stroke-width="7" stroke-linecap="round" opacity="0.55"><title>1σ: 1.40 – 1.63  (-8% / +8%)</title></line>
+<circle cx="404.0" cy="271" r="4.5" fill="var(--gn-io)" stroke="var(--gn-bg)" stroke-width="2" paint-order="stroke"><title>best fit 1.52</title></circle>
+<text x="646" y="275" font-size="11" font-family="var(--mono,"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace)" fill="currentColor" opacity=".72">1.52</text>
+</svg>
+<figcaption>The same numbers seen at a glance: each row is one parameter and one ordering, on a scale of per cent of <b>its own best fit</b> — so the width of a row is how well that parameter is known. Thin line: 3σ. Thick line: 1σ. Dot: the best fit. A row that runs past the edge ends in a triangle; its true range is in the table below and in the tooltip.</figcaption>
+</figure>
+<div class="table-scroll">
+<table class="data">
+<caption><b>All data</b> — ordering: Δχ²(IO−NO) = +15.34, NO favoured at 3.92σ. Each parameter is profiled, i.e. minimised over the other five and over all nuisances (Δχ² &lt; 1, 4, 9 for one degree of freedom); the 1σ range and the ± error are the same information, written two ways. The last two rows carry the same information as Δm², in the variables Δm²₃₁ = Δm² + δm²/2 and Δm²₃₂ = Δm² − δm²/2 (negative in IO, like Δm²); each comes from its own profile, minimised over δm² as well. Octant of θ₂₃ — NO: both octants allowed at 1σ, 2σ and 3σ; IO: both octants allowed at 2σ and 3σ.</caption>
+<thead>
+<tr><th scope="col">Parameter</th><th scope="col">Ordering</th>
+    <th scope="col">Best fit ±<span class="sym">1σ</span></th>
+    <th scope="col"><span class="sym">1σ</span> range</th>
+    <th scope="col"><span class="sym">2σ</span> range</th>
+    <th scope="col"><span class="sym">3σ</span> range</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">δm² / 10⁻⁵ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">7.465<span class="rs-err"><span>+0.072</span><span>−0.080</span></span></td><td>7.386 – 7.538</td><td>7.312 – 7.609</td><td>7.239 – 7.681</td></tr>
+<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">7.439<span class="rs-err"><span>+0.077</span><span>−0.075</span></span></td><td>7.364 – 7.516</td><td>7.292 – 7.589</td><td>7.218 – 7.662</td></tr>
+<tr class="row-alt"><th scope="row">sin²θ₁₂</th><td class="ord ord--no">NO</td><td class="rs-bf">0.3047<span class="rs-err"><span>+0.0056</span><span>−0.0054</span></span></td><td>0.2993 – 0.3104</td><td>0.2940 – 0.3160</td><td>0.2888 – 0.3217</td></tr>
+<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.3036<span class="rs-err"><span>+0.0056</span><span>−0.0055</span></span></td><td>0.2981 – 0.3092</td><td>0.2928 – 0.3150</td><td>0.2876 – 0.3208</td></tr>
+<tr><th scope="row">Δm² / 10⁻³ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">2.4720<span class="rs-err"><span>+0.0132</span><span>−0.0135</span></span></td><td>2.4586 – 2.4853</td><td>2.4454 – 2.5007</td><td>2.4317 – 2.5174</td></tr>
+<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">−2.4810<span class="rs-err"><span>+0.0162</span><span>−0.0155</span></span></td><td>−2.4965 – −2.4648</td><td>−2.5134 – −2.4487</td><td>−2.5293 – −2.4291</td></tr>
+<tr class="row-alt"><th scope="row">sin²θ₁₃</th><td class="ord ord--no">NO</td><td class="rs-bf">0.02218<span class="rs-err"><span>+0.00055</span><span>−0.00055</span></span></td><td>0.02162 – 0.02273</td><td>0.02106 – 0.02328</td><td>0.02049 – 0.02384</td></tr>
+<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.02228<span class="rs-err"><span>+0.00055</span><span>−0.00055</span></span></td><td>0.02173 – 0.02283</td><td>0.02118 – 0.02338</td><td>0.02063 – 0.02393</td></tr>
+<tr><th scope="row">sin²θ₂₃</th><td class="ord ord--no">NO</td><td class="rs-bf">0.4908<span class="rs-err"><span>+0.0475</span><span>−0.0205</span></span></td><td>0.4703 – 0.5383</td><td>0.4557 – 0.5594</td><td>0.4439 – 0.5735</td></tr>
+<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">0.5446<span class="rs-err"><span>+0.0145</span><span>−0.0258</span></span></td><td>0.5188 – 0.5592</td><td>0.4546 – 0.5716</td><td>0.4408 – 0.5819</td></tr>
+<tr class="row-alt"><th scope="row">δ/π</th><td class="ord ord--no">NO</td><td class="rs-bf">1.19<span class="rs-err"><span>+0.16</span><span>−0.13</span></span></td><td>1.05 – 1.34</td><td>0.92 – 1.65</td><td>0.79 – 1.95</td></tr>
+<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">1.52<span class="rs-err"><span>+0.12</span><span>−0.12</span></span></td><td>1.40 – 1.63</td><td>1.28 – 1.74</td><td>1.16 – 1.84</td></tr>
+<tr class="rs-der"><th scope="row">Δm²₃₁ / 10⁻³ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">2.5094<span class="rs-err"><span>+0.0133</span><span>−0.0135</span></span></td><td>2.4958 – 2.5226</td><td>2.4827 – 2.5380</td><td>2.4689 – 2.5548</td></tr>
+<tr><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">−2.4438<span class="rs-err"><span>+0.0162</span><span>−0.0155</span></span></td><td>−2.4593 – −2.4276</td><td>−2.4761 – −2.4115</td><td>−2.4920 – −2.3919</td></tr>
+<tr class="row-alt"><th scope="row">Δm²₃₂ / 10⁻³ eV²</th><td class="ord ord--no">NO</td><td class="rs-bf">2.4347<span class="rs-err"><span>+0.0133</span><span>−0.0135</span></span></td><td>2.4212 – 2.4479</td><td>2.4081 – 2.4633</td><td>2.3945 – 2.4800</td></tr>
+<tr class="row-alt"><th scope="row"></th><td class="ord ord--io">IO</td><td class="rs-bf">−2.5182<span class="rs-err"><span>+0.0162</span><span>−0.0156</span></span></td><td>−2.5338 – −2.5020</td><td>−2.5507 – −2.4859</td><td>−2.5667 – −2.4663</td></tr>
 </tbody>
 </table>
 </div>
 </div>
 </div>
+</div>
 
 </div>
 </section>
+<section id="paths"><div class="wrap">
+  <h2>Four paths to the same answer</h2>
+  <p class="lede">Where does the preference for normal ordering come from? Starting from SolRea, which cannot tell the two orderings apart, the other data sets are added one at a time in four different orders. After each step: &Delta;&chi;&sup2;(IO&minus;NO) and, below it, N&sigma; with its sign (positive: NO favoured). Every path ends at the same all-data value; the steps show which data sets reinforce each other and which pull apart. The first path is the sequence of the data sets on this page.</p>
+  <div class="tw"><table class="gd-tab pc-tab">
+    <thead><tr><th>Path 1</th><th>Path 2</th><th>Path 3</th><th>Path 4</th></tr></thead>
+    <tbody>
+      <tr><td><span class="pc-s">SolRea</span><b class="">+0.00</b><span class="pc-n">+0.0&sigma;</span></td><td><span class="pc-s">SolRea</span><b class="">+0.00</b><span class="pc-n">+0.0&sigma;</span></td><td><span class="pc-s">SolRea</span><b class="">+0.00</b><span class="pc-n">+0.0&sigma;</span></td><td><span class="pc-s">SolRea</span><b class="">+0.00</b><span class="pc-n">+0.0&sigma;</span></td></tr>
+      <tr><td><span class="pc-s">+ JUNO</span><b class="io">-0.48</b><span class="pc-n">-0.7&sigma;</span></td><td><span class="pc-s">+ JUNO</span><b class="io">-0.48</b><span class="pc-n">-0.7&sigma;</span></td><td><span class="pc-s">+ ACdis</span><b class="no">+2.04</b><span class="pc-n">+1.4&sigma;</span></td><td><span class="pc-s">+ Atmos</span><b class="no">+9.06</b><span class="pc-n">+3.0&sigma;</span></td></tr>
+      <tr><td><span class="pc-s">+ ACdis</span><b class="no">+3.97</b><span class="pc-n">+2.0&sigma;</span></td><td><span class="pc-s">+ Atmos</span><b class="no">+13.42</b><span class="pc-n">+3.7&sigma;</span></td><td><span class="pc-s">+ ACapp</span><b class="no">+0.90</b><span class="pc-n">+1.0&sigma;</span></td><td><span class="pc-s">+ ACdis</span><b class="no">+8.87</b><span class="pc-n">+3.0&sigma;</span></td></tr>
+      <tr><td><span class="pc-s">+ ACapp</span><b class="no">+3.99</b><span class="pc-n">+2.0&sigma;</span></td><td><span class="pc-s">+ ACdis</span><b class="no">+16.52</b><span class="pc-n">+4.1&sigma;</span></td><td><span class="pc-s">+ Atmos</span><b class="no">+7.37</b><span class="pc-n">+2.7&sigma;</span></td><td><span class="pc-s">+ ACapp</span><b class="no">+7.37</b><span class="pc-n">+2.7&sigma;</span></td></tr>
+      <tr><td><span class="pc-s">+ Atmos</span><b class="no">+15.34</b><span class="pc-n">+3.9&sigma;</span></td><td><span class="pc-s">+ ACapp</span><b class="no">+15.34</b><span class="pc-n">+3.9&sigma;</span></td><td><span class="pc-s">+ JUNO</span><b class="no">+15.34</b><span class="pc-n">+3.9&sigma;</span></td><td><span class="pc-s">+ JUNO</span><b class="no">+15.34</b><span class="pc-n">+3.9&sigma;</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="lede" style="font-size:14px">&Delta;&chi;&sup2; values do not add up step by step: what a data set contributes depends on what is already in the fit, since all of them share |&Delta;m&sup2;|.</p>
+  
+</div></section>
 <section id="sinossi-sezione">
 <div class="wrap">
 <h2>Synopsis figures</h2>
 <p class="rs-lede">One panel per parameter, Nσ = √(Δχ²) against the parameter,
 both orderings on the joint scale.</p>
-<div class="rs-griglia">
-<figure class="rs-fig"><img width="3953" height="2363" src="release-2026a/figures/synopsis/fig3c_synopsis_grid.png?v=593f8b9d" alt="LBL Acc + Solar + Reac + Atmos — with JUNO + atmospheric" loading="lazy"><figcaption>LBL Acc + Solar + Reac + Atmos — with JUNO + atmospheric</figcaption></figure>
-<figure class="rs-fig"><img width="3953" height="2363" src="release-2026a/figures/synopsis/fig3b_synopsis_grid.png?v=c37501ed" alt="LBL Acc + Solar + Reac — with JUNO" loading="lazy"><figcaption>LBL Acc + Solar + Reac — with JUNO</figcaption></figure>
-<figure class="rs-fig"><img width="3953" height="2363" src="release-2026a/figures/synopsis/fig3a_synopsis_LBL_solar_KL.png?v=17960af7" alt="LBL Acc + Solar + LBL Reac — without JUNO" loading="lazy"><figcaption>LBL Acc + Solar + LBL Reac — without JUNO</figcaption></figure>
+<div class="rp-tabs" role="tablist" aria-label="Data set" data-default="4" hidden><button type="button" role="tab" id="rp-sy-t0" aria-controls="rp-sy-p0" aria-selected="false" tabindex="-1">SolRea</button><button type="button" role="tab" id="rp-sy-t1" aria-controls="rp-sy-p1" aria-selected="false" tabindex="-1">SolRea + JUNO</button><button type="button" role="tab" id="rp-sy-t2" aria-controls="rp-sy-p2" aria-selected="false" tabindex="-1">SolRea + JUNO + ACdis</button><button type="button" role="tab" id="rp-sy-t3" aria-controls="rp-sy-p3" aria-selected="false" tabindex="-1">SolRea + JUNO + AC</button><button type="button" role="tab" id="rp-sy-t4" aria-controls="rp-sy-p4" aria-selected="false" tabindex="-1">All data</button></div>
+<div class="rs-griglia rp-panels">
+<figure class="rs-fig rp-panel" role="tabpanel" id="rp-sy-p0" aria-labelledby="rp-sy-t0" tabindex="0" data-rp-panel><img width="3070" height="2373" src="release-2026a/figures/synopsis/bari2026_synopsis_SolRea.png?v=ddc27e87" alt="SolRea" loading="lazy"><figcaption>SolRea</figcaption></figure>
+<figure class="rs-fig rp-panel" role="tabpanel" id="rp-sy-p1" aria-labelledby="rp-sy-t1" tabindex="0" data-rp-panel><img width="3070" height="2373" src="release-2026a/figures/synopsis/bari2026_synopsis_SolRea_JUNO.png?v=36a88540" alt="SolRea + JUNO" loading="lazy"><figcaption>SolRea + JUNO</figcaption></figure>
+<figure class="rs-fig rp-panel" role="tabpanel" id="rp-sy-p2" aria-labelledby="rp-sy-t2" tabindex="0" data-rp-panel><img width="3070" height="2373" src="release-2026a/figures/synopsis/bari2026_synopsis_SolRea_JUNO_ACdis.png?v=cab1f5ba" alt="SolRea + JUNO + ACdis" loading="lazy"><figcaption>SolRea + JUNO + ACdis</figcaption></figure>
+<figure class="rs-fig rp-panel" role="tabpanel" id="rp-sy-p3" aria-labelledby="rp-sy-t3" tabindex="0" data-rp-panel><img width="3070" height="2373" src="release-2026a/figures/synopsis/bari2026_synopsis_SolRea_JUNO_AC.png?v=8dc1e470" alt="SolRea + JUNO + AC" loading="lazy"><figcaption>SolRea + JUNO + AC</figcaption></figure>
+<figure class="rs-fig rp-panel" role="tabpanel" id="rp-sy-p4" aria-labelledby="rp-sy-t4" tabindex="0" data-rp-panel><img width="3070" height="2373" src="release-2026a/figures/synopsis/bari2026_synopsis_ALL.png?v=5f3b25a3" alt="All data" loading="lazy"><figcaption>All data</figcaption></figure>
 </div>
 </div>
 </section>
-<section><div class="wrap">
+<section id="s-two-dimensional-planes"><div class="wrap">
   <h2>Two-dimensional planes</h2>
-  <p class="lede">The five planes of the &Delta;&chi;&sup2; surfaces, one figure per
-    plane, both mass orderings overlaid. Produced by the notebook from the tables
-    above.  The one-dimensional profiles are the synopsis figures
-    just above.</p>
+  <p class="lede">Five planes of the &Delta;&chi;&sup2; surfaces, one figure per
+    plane: one column per data set (only those that constrain the plane), normal
+    ordering above, inverted below; contours at &Delta;&chi;&sup2; = 1, 4, 9.
+    Produced by the notebook from the tables above.  All 18 planes are in
+    the 2D downloads.</p>
   <div class="gal" id="gal2"></div>
 </div></section>
 
 <section id="data"><div class="wrap"><h2>Data files</h2><span id="data-6d"></span><span id="chi2-6d-sezione"></span><p class="prelim-files"><strong class="prelim">Preliminary</strong> The Δχ² tables (1D, 2D and the full 6D χ²), the tables as PDF, the notebook and the release package will be published with the paper. Until then the values on this site are preliminary and may change.</p></div></section>
-<section><div class="wrap">
-  <h2>The three data sets</h2>
-  <p class="lede">Named by the <em>baseline</em> of the reactor sector rather than by
-    experiment, because that is what the physics depends on. The tags below are the
-    ones the figures carry; every experiment is listed once, here.</p>
-  
-  <div class="gloss">
-      <div class="gl-h">tag</div><div class="gl-h">experiments</div><div class="gl-h">baseline</div>
-      <div class="gl-k">LBL Acc</div><div class="gl-v">T2K, NO&nu;A, MINOS</div><div class="gl-b">accelerators</div>
-      <div class="gl-k">Solar</div><div class="gl-v">solar data + KamLAND</div><div class="gl-b">&mdash;</div>
-      <div class="gl-k">LBL Reac</div><div class="gl-v">KamLAND, SNO+, SK-Gd</div><div class="gl-b">~180&ndash;240 km</div>
-      <div class="gl-k">SBL Reac</div><div class="gl-v">Daya Bay, RENO, Double Chooz</div><div class="gl-b">~0.4&ndash;1.5 km</div>
-      <div class="gl-k">MBL Reac</div><div class="gl-v"><b>JUNO</b></div><div class="gl-b">~53 km</div>
-      <div class="gl-k">Reac</div><div class="gl-v">all three reactor baselines together</div><div class="gl-b">&mdash;</div>
-      <div class="gl-k">Atmos</div><div class="gl-v">Super-Kamiokande, IceCube/DeepCore, KM3NeT/ORCA6</div><div class="gl-b">&mdash;</div>
-  </div>
-  
-  <div class="cards3">
-    <div class="card">
-      <div class="cont">LBL Acc + Solar + Reac + Atmos</div>
-      <div class="lab lab--sotto">with JUNO + atmospheric</div>
-      <div class="big no">NO at 3.92&sigma;</div>
-      <div class="note">mass ordering; &Delta;&chi;&sup2;(IO&minus;NO) = +15.34</div>
-    </div>
-    <div class="card">
-      <div class="cont">LBL Acc + Solar + Reac</div>
-      <div class="lab lab--sotto">with JUNO</div>
-      <div class="big no">NO at 2.00&sigma;</div>
-      <div class="note">mass ordering; &Delta;&chi;&sup2;(IO&minus;NO) = +3.99</div>
-    </div>
-    <div class="card">
-      <div class="cont">LBL Acc + Solar + LBL Reac</div>
-      <div class="lab lab--sotto">without JUNO</div>
-      <div class="big io">IO at 1.62&sigma;</div>
-      <div class="note">mass ordering; &Delta;&chi;&sup2;(IO&minus;NO) = &minus;2.64</div>
-    </div>
-  </div>
-  <div class="cards3">
-    <div class="card">
-      <div class="lab">Atmospheric splitting &mdash; best known</div>
-      <div class="big">2.4720</div>
-      <div class="note">&Delta;m&sup2; [10<sup>&minus;3</sup> eV&sup2;], normal ordering; known to <strong>0.5%</strong>, the tightest of the six</div>
-    </div>
-    <div class="card">
-      <div class="lab">Solar splitting &mdash; final combination</div>
-      <div class="big">7.465</div>
-      <div class="note">&delta;m&sup2; [10<sup>&minus;5</sup> eV&sup2;]; JUNO tightens it from 2.0% to <strong>1.0%</strong></div>
-    </div>
-    <div class="card">
-      <div class="lab"><span class="sym">&theta;<sub>23</sub></span> octant</div>
-      <div class="big">undetermined</div>
-      <div class="note">both octants allowed up to 3&sigma; in every data set</div>
-    </div>
-  </div>
-  
-  
-</div></section>
-<section><div class="wrap">
-  <h2>How to read the tables</h2>
+<p class="rp-group">Reference, tools and citation</p>
+<section id="s-how-to-read-the-tables"><div class="wrap">
+  <details class="rp-d"><summary><h2>How to read the tables</h2><span class="rp-d-s">Each ordering is referred to its own minimum; the offset and the file conventions.</span></summary><div class="rp-d-b">
   <p class="lede">One point deserves attention before any use of these files.</p>
   <div class="warn">
     <b>Each ordering is referred to its own minimum.</b> Both &Delta;&chi;&sup2;
@@ -1070,12 +1436,15 @@ Dchi2_joint_IO = Dchi2_IO + max(0, +offset)</code></pre>
     N&sigma; = &radic;(&Delta;&chi;&sup2;) with one degree of freedom, as in our papers.
     The six parameters live on <em>different</em> grids, so the tables are in long
     format: one row per node, columns <code>parameter value unit Dchi2_NO Dchi2_IO</code>.
-    All three data sets give exact <b>profiles</b>, in 1D and in 2D: at every
+    SolRea and SolRea + JUNO do not constrain &theta;<sub>23</sub> and &delta;, and
+    their files leave them out; in SolRea + JUNO + ACdis &delta; stays below
+    &Delta;&chi;&sup2; = 4 everywhere and is reported as not constrained.
+    All five data sets give exact <b>profiles</b>, in 1D and in 2D: at every
     node all the other parameters and all the nuisances are minimised over
     &mdash; each file states it in its header.</p>
-</div></section>
-<section><div class="wrap">
-  <h2>Notation, and how to translate it</h2>
+</div></details></div></section>
+<section id="s-notation-and-how-to-translate-it"><div class="wrap">
+  <details class="rp-d"><summary><h2>Notation, and how to translate it</h2><span class="rp-d-s">How the mass splittings are defined, a converter, and the comparison with other analyses.</span></summary><div class="rp-d-b">
   <p class="lede">Different global analyses use different mass-squared variables.
     Getting the translation wrong is the single easiest way to misread a
     comparison, so we state ours explicitly.</p>
@@ -1118,47 +1487,99 @@ IO, on magnitudes:   |Δm²₃₂| = |Δm²| + δm²/2       |Δm²₃₁| = |Δ
     quotes |&Delta;m&sup2;&#8323;&#8321;| for <em>both</em>. The comparison table
     below is labelled accordingly.</p>
 
-  <h3>Propagating the error</h3>
-  <p class="lede">For y = |&Delta;m&sup2;| + &delta;m&sup2;/2 &mdash; that is
-    &Delta;m&sup2;&#8323;&#8321; in NO and |&Delta;m&sup2;&#8323;&#8322;| in IO
-    &mdash; the full Gaussian formula is
-    <code>var(y) = var(&Delta;m&sup2;) + var(&delta;m&sup2;)/4 + cov(&Delta;m&sup2;, &delta;m&sup2;)</code>.
-    The variances are those of the tables above; the correlation &rho; is
-    <strong>measured, not assumed zero</strong>. It turns out small, and the
-    last column shows how little it matters &mdash; but that is a result, not
-    an assumption.</p>
+  <h3 id="convert">From &Delta;m&sup2; to &Delta;m&sup2;<sub>31</sub> and &Delta;m&sup2;<sub>32</sub>: a worked example and a calculator</h3>
+  <p class="lede">Our tables also give the atmospheric splitting as &Delta;m&sup2;<sub>31</sub> and
+    &Delta;m&sup2;<sub>32</sub>, with the sign of the ordering. Their best fits follow from the
+    identities above. Their <strong>ranges</strong> come from an exact profile in that variable:
+    at each value of &Delta;m&sup2;<sub>31</sub> (or &Delta;m&sup2;<sub>32</sub>) the &chi;&sup2; is minimised over
+    all the other parameters, &delta;m&sup2; included. Below, the simple sum done by hand is set against
+    the exact profile. Units: &Delta;m&sup2; in 10<sup>&minus;3</sup> eV&sup2;, &delta;m&sup2; in
+    10<sup>&minus;5</sup> eV&sup2;, so &delta;m&sup2;/2 in 10<sup>&minus;3</sup> eV&sup2; is &delta;m&sup2;/200.</p>
   <div class="tw"><table>
-    <thead><tr><th>Ord.</th><th>Quantity</th><th class="num">&Delta;m&sup2;</th>
-      <th class="num">&delta;m&sup2;</th><th class="num">converted &plusmn; 1&sigma;</th>
-      <th class="num">&rho;</th><th class="num">effect on &sigma;</th></tr></thead>
+    <thead><tr><th>Ord.</th><th>Quantity</th><th class="num">by hand, from the best fits [10<sup>&minus;3</sup> eV&sup2;]</th>
+      <th class="num">exact profile, best fit &plusmn; 1&sigma;</th><th class="num">exact &minus; by hand</th></tr></thead>
     <tbody>
-<tr><td>NO</td><td>&Delta;m&sup2;<sub>31</sub></td><td class='num'>2.4720</td><td class='num'>7.47</td><td class='num'><strong>2.5093 &plusmn; 0.0134</strong></td><td class='num'>+0.052</td><td class='num'>+0.19%</td></tr>
-<tr><td>IO</td><td>|&Delta;m&sup2;<sub>32</sub>|</td><td class='num'>&minus;2.4810</td><td class='num'>7.44</td><td class='num'><strong>2.5182 &plusmn; 0.0159</strong></td><td class='num'>+0.094</td><td class='num'>+0.25%</td></tr>
+<tr><td>NO</td><td>&Delta;m&sup2;<sub>31</sub></td><td class='num'>2.47202 + 0.03733 = <b>2.50935</b></td><td class='num'><b>2.50935</b><sup>+0.0133</sup><sub>&minus;0.0135</sub></td><td class='num'>+0.00001</td></tr>
+<tr><td></td><td>&Delta;m&sup2;<sub>32</sub></td><td class='num'>2.47202 &minus; 0.03733 = <b>2.43469</b></td><td class='num'><b>2.43469</b><sup>+0.0133</sup><sub>&minus;0.0135</sub></td><td class='num'>+0.00000</td></tr>
+<tr><td>IO</td><td>&Delta;m&sup2;<sub>31</sub></td><td class='num'>&minus;2.48100 + 0.03719 = <b>&minus;2.44381</b></td><td class='num'><b>&minus;2.44381</b><sup>+0.0162</sup><sub>&minus;0.0155</sub></td><td class='num'>&minus;0.00001</td></tr>
+<tr><td></td><td>&Delta;m&sup2;<sub>32</sub></td><td class='num'>&minus;2.48100 &minus; 0.03719 = <b>&minus;2.51819</b></td><td class='num'><b>&minus;2.51820</b><sup>+0.0162</sup><sub>&minus;0.0156</sub></td><td class='num'>&minus;0.00001</td></tr>
     </tbody>
   </table></div>
+  <p class="lede" style="font-size:14px">All data. The two columns agree: at the best fit
+    the identities hold exactly, and the last column shows only the effect of locating the minimum
+    of each profile between grid nodes. The errors need more care, because &delta;m&sup2; has its own
+    uncertainty and may be correlated with &Delta;m&sup2;. On magnitudes, y = |&Delta;m&sup2;| + c&thinsp;&delta;m&sup2;/2
+    with c = +1 for &Delta;m&sup2;<sub>31</sub> in NO and &Delta;m&sup2;<sub>32</sub> in IO, c = &minus;1 otherwise; if the
+    errors were Gaussian, <code>var(y) = var(&Delta;m&sup2;) + var(&delta;m&sup2;)/4 + c &rho; &sigma;(&Delta;m&sup2;) &sigma;(&delta;m&sup2;)</code>,
+    with &rho; the correlation between |&Delta;m&sup2;| and &delta;m&sup2;, read off our two-dimensional profile in
+    (|&Delta;m&sup2;|, &delta;m&sup2;). Symmetrised
+    1&sigma; errors, in 10<sup>&minus;3</sup> eV&sup2;:</p>
+  <div class="tw"><table>
+    <thead><tr><th>Ord.</th><th>Quantity</th><th class="num">&sigma;(&Delta;m&sup2;)</th>
+      <th class="num">&sigma;(&delta;m&sup2;)/2</th><th class="num">&rho;</th>
+      <th class="num">Gaussian propagation</th><th class="num">exact profile</th></tr></thead>
+    <tbody>
+<tr><td>NO</td><td>&Delta;m&sup2;<sub>31</sub></td><td class='num'>0.0134</td><td class='num'>0.00038</td><td class='num'>+0.052</td><td class='num'>0.0134</td><td class='num'><b>0.0134</b></td></tr>
+<tr><td></td><td>&Delta;m&sup2;<sub>32</sub></td><td class='num'>0.0134</td><td class='num'>0.00038</td><td class='num'>+0.052</td><td class='num'>0.0133</td><td class='num'><b>0.0134</b></td></tr>
+<tr><td>IO</td><td>&Delta;m&sup2;<sub>31</sub></td><td class='num'>0.0159</td><td class='num'>0.00038</td><td class='num'>+0.094</td><td class='num'>0.0158</td><td class='num'><b>0.0158</b></td></tr>
+<tr><td></td><td>&Delta;m&sup2;<sub>32</sub></td><td class='num'>0.0159</td><td class='num'>0.00038</td><td class='num'>+0.094</td><td class='num'>0.0159</td><td class='num'><b>0.0159</b></td></tr>
+    </tbody>
+  </table></div>
+  <p class="lede" style="font-size:14px">In the final combination &delta;m&sup2; is known to 1%, so &sigma;(&delta;m&sup2;)/2 is
+    about 35 times smaller than &sigma;(&Delta;m&sup2;): the conversion moves the central value by
+    &delta;m&sup2;/2 and leaves the error almost unchanged. The tables do not rely on this
+    approximation; they quote the exact profiles.</p>
+  <div class="cv" id="converter">
+    <div class="cv-r">
+      <label>Data set <select id="cv-ds" aria-label="Data set"></select></label>
+      <label>Ordering <select id="cv-h" aria-label="Ordering"><option>NO</option><option>IO</option></select></label>
+      <label>&Delta;m&sup2; [10<sup>&minus;3</sup> eV&sup2;] <input id="cv-a" inputmode="decimal" aria-label="Delta m squared"></label>
+      <label>&delta;m&sup2; [10<sup>&minus;5</sup> eV&sup2;] <input id="cv-s" inputmode="decimal" aria-label="delta m squared"></label>
+      <button type="button" id="cv-reset">best fit</button>
+    </div>
+    <div class="cv-o" id="cv-out" aria-live="polite">The calculator needs JavaScript; the worked example above gives the same numbers for the final combination.</div>
+    <div class="tw"><table>
+      <thead><tr><th>Quantity</th><th class="num">best fit &plusmn; 1&sigma;</th><th class="num">1&sigma; range</th>
+        <th class="num">2&sigma; range</th><th class="num">3&sigma; range</th></tr></thead>
+      <tbody id="cv-tab"></tbody>
+    </table></div>
+    <p class="cv-n">The two fields start at the best fit of the chosen data set and ordering; change them to
+      convert any other value. The table always shows the exact profiles of that data set
+      (signed, in 10<sup>&minus;3</sup> eV&sup2;) and, in grey, the &Delta;m&sup2; ranges simply shifted by
+      &plusmn;&delta;m&sup2;/2 at its best fit, with the largest difference between the two.</p>
+  </div>
 
-  <h3 id="results">Our results &mdash; final combination (with JUNO + atmospheric)</h3>
+
+
+  <h3 id="results">Our results &mdash; final combination (all data)</h3>
   <div class="tw"><table>
     <thead><tr><th>Parameter</th><th>Ord.</th><th class="num">best fit &plusmn; 1&sigma;</th>
-      <th class="num">rel. 1&sigma;</th><th class="num">1&sigma; range</th><th class="num">2&sigma; range</th>
+      <th class="num">1&sigma; accuracy</th><th class="num">1&sigma; range</th><th class="num">2&sigma; range</th>
       <th class="num">3&sigma; range</th></tr></thead>
     <tbody>
-<tr><td>&delta;m&sup2; [10<sup>&minus;5</sup> eV&sup2;]</td><td>NO</td><td class='num'>7.465<sup>+0.072</sup><sub>&minus;0.080</sub></td><td class='num'>1.02%</td><td class='num'>7.386&ndash;7.538</td><td class='num'>7.312&ndash;7.609</td><td class='num'>7.239&ndash;7.681</td></tr>
-<tr><td></td><td>IO</td><td class='num'>7.439<sup>+0.077</sup><sub>&minus;0.075</sub></td><td class='num'>1.02%</td><td class='num'>7.364&ndash;7.516</td><td class='num'>7.292&ndash;7.589</td><td class='num'>7.218&ndash;7.662</td></tr>
-<tr><td>sin&sup2;&theta;<sub>12</sub></td><td>NO</td><td class='num'>0.3047<sup>+0.0056</sup><sub>&minus;0.0054</sub></td><td class='num'>1.81%</td><td class='num'>0.2993&ndash;0.3104</td><td class='num'>0.2940&ndash;0.3160</td><td class='num'>0.2888&ndash;0.3217</td></tr>
-<tr><td></td><td>IO</td><td class='num'>0.3036<sup>+0.0056</sup><sub>&minus;0.0055</sub></td><td class='num'>1.83%</td><td class='num'>0.2981&ndash;0.3092</td><td class='num'>0.2928&ndash;0.3150</td><td class='num'>0.2876&ndash;0.3208</td></tr>
-<tr><td>&Delta;m&sup2; [10<sup>&minus;3</sup> eV&sup2;]</td><td>NO</td><td class='num'>2.4720<sup>+0.0132</sup><sub>&minus;0.0135</sub></td><td class='num'>0.54%</td><td class='num'>2.4586&ndash;2.4853</td><td class='num'>2.4454&ndash;2.5007</td><td class='num'>2.4317&ndash;2.5174</td></tr>
-<tr><td></td><td>IO</td><td class='num'>&minus;2.4810<sup>+0.0162</sup><sub>&minus;0.0155</sub></td><td class='num'>0.64%</td><td class='num'>&minus;2.4965 &ndash; &minus;2.4648</td><td class='num'>&minus;2.5134 &ndash; &minus;2.4487</td><td class='num'>&minus;2.5293 &ndash; &minus;2.4291</td></tr>
-<tr><td>sin&sup2;&theta;<sub>13</sub></td><td>NO</td><td class='num'>0.0222<sup>+0.0006</sup><sub>&minus;0.0006</sub></td><td class='num'>2.50%</td><td class='num'>0.0216&ndash;0.0227</td><td class='num'>0.0211&ndash;0.0233</td><td class='num'>0.0205&ndash;0.0238</td></tr>
-<tr><td></td><td>IO</td><td class='num'>0.0223<sup>+0.0005</sup><sub>&minus;0.0005</sub></td><td class='num'>2.46%</td><td class='num'>0.0217&ndash;0.0228</td><td class='num'>0.0212&ndash;0.0234</td><td class='num'>0.0206&ndash;0.0239</td></tr>
-<tr><td>sin&sup2;&theta;<sub>23</sub></td><td>NO</td><td class='num'>0.4908<sup>+0.0475</sup><sub>&minus;0.0205</sub></td><td class='num'>6.93%</td><td class='num'>0.4703&ndash;0.5383</td><td class='num'>0.4557&ndash;0.5594</td><td class='num'>0.4439&ndash;0.5735</td></tr>
-<tr><td></td><td>IO</td><td class='num'>0.5446<sup>+0.0145</sup><sub>&minus;0.0258</sub></td><td class='num'>3.71%</td><td class='num'>0.5188&ndash;0.5592</td><td class='num'>0.4546&ndash;0.5716</td><td class='num'>0.4408&ndash;0.5819</td></tr>
-<tr><td>&delta;/&pi;</td><td>NO</td><td class='num'>1.19<sup>+0.16</sup><sub>&minus;0.13</sub></td><td class='num'>12.30%</td><td class='num'>1.05&ndash;1.34</td><td class='num'>0.92&ndash;1.65</td><td class='num'>0.79&ndash;1.95</td></tr>
-<tr><td></td><td>IO</td><td class='num'>1.52<sup>+0.12</sup><sub>&minus;0.12</sub></td><td class='num'>7.68%</td><td class='num'>1.40&ndash;1.63</td><td class='num'>1.28&ndash;1.74</td><td class='num'>1.16&ndash;1.84</td></tr>
+<tr><td>&delta;m&sup2; [10<sup>&minus;5</sup> eV&sup2;]</td><td>NO</td><td class='num'>7.465<sup>+0.072</sup><sub>&minus;0.080</sub></td><td class='num'>1.0%</td><td class='num'>7.386&ndash;7.538</td><td class='num'>7.312&ndash;7.609</td><td class='num'>7.239&ndash;7.681</td></tr>
+<tr><td></td><td>IO</td><td class='num'>7.439<sup>+0.077</sup><sub>&minus;0.075</sub></td><td class='num'>1.0%</td><td class='num'>7.364&ndash;7.516</td><td class='num'>7.292&ndash;7.589</td><td class='num'>7.218&ndash;7.662</td></tr>
+<tr><td>sin&sup2;&theta;<sub>12</sub></td><td>NO</td><td class='num'>0.3047<sup>+0.0056</sup><sub>&minus;0.0054</sub></td><td class='num'>1.8%</td><td class='num'>0.2993&ndash;0.3104</td><td class='num'>0.2940&ndash;0.3160</td><td class='num'>0.2888&ndash;0.3217</td></tr>
+<tr><td></td><td>IO</td><td class='num'>0.3036<sup>+0.0056</sup><sub>&minus;0.0055</sub></td><td class='num'>1.8%</td><td class='num'>0.2981&ndash;0.3092</td><td class='num'>0.2928&ndash;0.3150</td><td class='num'>0.2876&ndash;0.3208</td></tr>
+<tr><td>&Delta;m&sup2; [10<sup>&minus;3</sup> eV&sup2;]</td><td>NO</td><td class='num'>2.4720<sup>+0.0132</sup><sub>&minus;0.0135</sub></td><td class='num'>0.6%</td><td class='num'>2.4586&ndash;2.4853</td><td class='num'>2.4454&ndash;2.5007</td><td class='num'>2.4317&ndash;2.5174</td></tr>
+<tr><td></td><td>IO</td><td class='num'>&minus;2.4810<sup>+0.0162</sup><sub>&minus;0.0155</sub></td><td class='num'>0.7%</td><td class='num'>&minus;2.4965 &ndash; &minus;2.4648</td><td class='num'>&minus;2.5134 &ndash; &minus;2.4487</td><td class='num'>&minus;2.5293 &ndash; &minus;2.4291</td></tr>
+<tr><td>sin&sup2;&theta;<sub>13</sub></td><td>NO</td><td class='num'>0.02218<sup>+0.00055</sup><sub>&minus;0.00055</sub></td><td class='num'>2.5%</td><td class='num'>0.02162&ndash;0.02273</td><td class='num'>0.02106&ndash;0.02328</td><td class='num'>0.02049&ndash;0.02384</td></tr>
+<tr><td></td><td>IO</td><td class='num'>0.02228<sup>+0.00055</sup><sub>&minus;0.00055</sub></td><td class='num'>2.5%</td><td class='num'>0.02173&ndash;0.02283</td><td class='num'>0.02118&ndash;0.02338</td><td class='num'>0.02063&ndash;0.02393</td></tr>
+<tr><td>sin&sup2;&theta;<sub>23</sub></td><td>NO</td><td class='num'>0.4908<sup>+0.0475</sup><sub>&minus;0.0205</sub></td><td class='num'>4.4%</td><td class='num'>0.4703&ndash;0.5383</td><td class='num'>0.4557&ndash;0.5594</td><td class='num'>0.4439&ndash;0.5735</td></tr>
+<tr><td></td><td>IO</td><td class='num'>0.5446<sup>+0.0145</sup><sub>&minus;0.0258</sub></td><td class='num'>4.3%</td><td class='num'>0.5188&ndash;0.5592</td><td class='num'>0.4546&ndash;0.5716</td><td class='num'>0.4408&ndash;0.5819</td></tr>
+<tr><td>&delta;/&pi;</td><td>NO</td><td class='num'>1.19<sup>+0.16</sup><sub>&minus;0.13</sub></td><td class='num'>16.3%</td><td class='num'>1.05&ndash;1.34</td><td class='num'>0.92&ndash;1.65</td><td class='num'>0.79&ndash;1.95</td></tr>
+<tr><td></td><td>IO</td><td class='num'>1.52<sup>+0.12</sup><sub>&minus;0.12</sub></td><td class='num'>7.5%</td><td class='num'>1.40&ndash;1.63</td><td class='num'>1.28&ndash;1.74</td><td class='num'>1.16&ndash;1.84</td></tr>
+<tr><td colspan='7' style='color:var(--dim);font-size:13px'>The same atmospheric splitting as &Delta;m&sup2;<sub>31</sub> = &Delta;m&sup2; + &delta;m&sup2;/2 and &Delta;m&sup2;<sub>32</sub> = &Delta;m&sup2; &minus; &delta;m&sup2;/2, each from its own profile (<a href='#convert'>how</a>):</td></tr>
+<tr><td>&Delta;m&sup2;<sub>31</sub> [10<sup>&minus;3</sup> eV&sup2;]</td><td>NO</td><td class='num'>2.5094<sup>+0.0133</sup><sub>&minus;0.0135</sub></td><td class='num'>0.6%</td><td class='num'>2.4958&ndash;2.5226</td><td class='num'>2.4827&ndash;2.5380</td><td class='num'>2.4689&ndash;2.5548</td></tr>
+<tr><td></td><td>IO</td><td class='num'>&minus;2.4438<sup>+0.0162</sup><sub>&minus;0.0155</sub></td><td class='num'>0.7%</td><td class='num'>&minus;2.4593 &ndash; &minus;2.4276</td><td class='num'>&minus;2.4761 &ndash; &minus;2.4115</td><td class='num'>&minus;2.4920 &ndash; &minus;2.3919</td></tr>
+<tr><td>&Delta;m&sup2;<sub>32</sub> [10<sup>&minus;3</sup> eV&sup2;]</td><td>NO</td><td class='num'>2.4347<sup>+0.0133</sup><sub>&minus;0.0135</sub></td><td class='num'>0.6%</td><td class='num'>2.4212&ndash;2.4479</td><td class='num'>2.4081&ndash;2.4633</td><td class='num'>2.3945&ndash;2.4800</td></tr>
+<tr><td></td><td>IO</td><td class='num'>&minus;2.5182<sup>+0.0162</sup><sub>&minus;0.0156</sub></td><td class='num'>0.7%</td><td class='num'>&minus;2.5338 &ndash; &minus;2.5020</td><td class='num'>&minus;2.5507 &ndash; &minus;2.4859</td><td class='num'>&minus;2.5667 &ndash; &minus;2.4663</td></tr>
     </tbody>
   </table></div>
-  <p class="lede" style="font-size:14px">The relative uncertainty uses the
-    symmetrised 1&sigma; error, (&sigma;<sub>+</sub>+&sigma;<sub>&minus;</sub>)/2.
+  <p class="lede" style="font-size:14px">The fractional 1&sigma; accuracy is the
+    width of the 3&sigma; range divided by 6, relative to the best fit; it is not
+    given where the 3&sigma; range wraps around the circle or reaches the edge of
+    the scanned range.
     &oplus; separates disjoint allowed intervals.</p>
 
   <h3>Comparison with other global analyses</h3>
@@ -1170,10 +1591,10 @@ IO, on magnitudes:   |Δm²₃₂| = |Δm²| + δm²/2       |Δm²₃₁| = |Δ
 <tr><td></td><td>IO</td><td class='num'>7.439<sup>+0.077</sup><sub>&minus;0.075</sub><br><span style='opacity:.65;font-size:.85em'>7.218&ndash;7.662</span></td><td class='num'>7.53<sup>+0.10</sup><sub>&minus;0.10</sub><br><span style='opacity:.65;font-size:.85em'>7.24&ndash;7.82</span></td><td class='num'>7.55<sup>+0.22</sup><sub>&minus;0.20</sub><br><span style='opacity:.65;font-size:.85em'>6.98&ndash;8.19</span></td></tr>
 <tr><td>sin&sup2;&theta;<sub>12</sub></td><td>NO</td><td class='num'>0.3047<sup>+0.0056</sup><sub>&minus;0.0054</sub><br><span style='opacity:.65;font-size:.85em'>0.2888&ndash;0.3217</span></td><td class='num'>0.3081<sup>+0.0075</sup><sub>&minus;0.0060</sub><br><span style='opacity:.65;font-size:.85em'>0.2893&ndash;0.3295</span></td><td class='num'>0.304<sup>+0.016</sup><sub>&minus;0.016</sub><br><span style='opacity:.65;font-size:.85em'>0.257&ndash;0.355</span></td></tr>
 <tr><td></td><td>IO</td><td class='num'>0.3036<sup>+0.0056</sup><sub>&minus;0.0055</sub><br><span style='opacity:.65;font-size:.85em'>0.2876&ndash;0.3208</span></td><td class='num'>0.3080<sup>+0.0076</sup><sub>&minus;0.0059</sub><br><span style='opacity:.65;font-size:.85em'>0.2892&ndash;0.3295</span></td><td class='num'>0.304<sup>+0.016</sup><sub>&minus;0.016</sub><br><span style='opacity:.65;font-size:.85em'>0.257&ndash;0.355</span></td></tr>
-<tr><td>&Delta;m&sup2;<sub>31</sub> / |&Delta;m&sup2;<sub>32</sub>| [10<sup>&minus;3</sup>]</td><td>NO</td><td class='num'>2.5093<sup>+0.0134</sup><sub>&minus;0.0134</sub><br><span style='opacity:.65;font-size:.85em'>2.4691&ndash;2.5547</span></td><td class='num'>2.5102<sup>+0.0226</sup><sub>&minus;0.0189</sub><br><span style='opacity:.65;font-size:.85em'>2.4500&ndash;2.5764</span></td><td class='num'>2.51<sup>+0.02</sup><sub>&minus;0.03</sub><br><span style='opacity:.65;font-size:.85em'>2.43&ndash;2.58</span></td></tr>
-<tr><td></td><td>IO</td><td class='num'>2.5182<sup>+0.0159</sup><sub>&minus;0.0159</sub><br><span style='opacity:.65;font-size:.85em'>2.4663&ndash;2.5665</span></td><td class='num'>2.4848<sup>+0.0188</sup><sub>&minus;0.0222</sub><br><span style='opacity:.65;font-size:.85em'>2.4211&ndash;2.5466</span></td><td class='num'>2.49<sup>+0.03</sup><sub>&minus;0.02</sub><br><span style='opacity:.65;font-size:.85em'>2.42&ndash;2.57</span></td></tr>
-<tr><td>sin&sup2;&theta;<sub>13</sub></td><td>NO</td><td class='num'>0.0222<sup>+0.0006</sup><sub>&minus;0.0006</sub><br><span style='opacity:.65;font-size:.85em'>0.0205&ndash;0.0238</span></td><td class='num'>0.0225<sup>+0.0005</sup><sub>&minus;0.0006</sub><br><span style='opacity:.65;font-size:.85em'>0.0206&ndash;0.0242</span></td><td class='num'>0.0220<sup>+0.0005</sup><sub>&minus;0.0006</sub><br><span style='opacity:.65;font-size:.85em'>0.0203&ndash;0.0238</span></td></tr>
-<tr><td></td><td>IO</td><td class='num'>0.0223<sup>+0.0005</sup><sub>&minus;0.0005</sub><br><span style='opacity:.65;font-size:.85em'>0.0206&ndash;0.0239</span></td><td class='num'>0.0226<sup>+0.0006</sup><sub>&minus;0.0005</sub><br><span style='opacity:.65;font-size:.85em'>0.0209&ndash;0.0244</span></td><td class='num'>0.0220<sup>+0.0007</sup><sub>&minus;0.0004</sub><br><span style='opacity:.65;font-size:.85em'>0.0204&ndash;0.0238</span></td></tr>
+<tr><td>&Delta;m&sup2;<sub>31</sub> / |&Delta;m&sup2;<sub>32</sub>| [10<sup>&minus;3</sup>]</td><td>NO</td><td class='num'>2.5094<sup>+0.0133</sup><sub>&minus;0.0135</sub><br><span style='opacity:.65;font-size:.85em'>2.4689&ndash;2.5548</span></td><td class='num'>2.5102<sup>+0.0226</sup><sub>&minus;0.0189</sub><br><span style='opacity:.65;font-size:.85em'>2.4500&ndash;2.5764</span></td><td class='num'>2.51<sup>+0.02</sup><sub>&minus;0.03</sub><br><span style='opacity:.65;font-size:.85em'>2.43&ndash;2.58</span></td></tr>
+<tr><td></td><td>IO</td><td class='num'>2.5182<sup>+0.0156</sup><sub>&minus;0.0162</sub><br><span style='opacity:.65;font-size:.85em'>2.4663&ndash;2.5667</span></td><td class='num'>2.4848<sup>+0.0188</sup><sub>&minus;0.0222</sub><br><span style='opacity:.65;font-size:.85em'>2.4211&ndash;2.5466</span></td><td class='num'>2.49<sup>+0.03</sup><sub>&minus;0.02</sub><br><span style='opacity:.65;font-size:.85em'>2.42&ndash;2.57</span></td></tr>
+<tr><td>sin&sup2;&theta;<sub>13</sub></td><td>NO</td><td class='num'>0.02218<sup>+0.00055</sup><sub>&minus;0.00055</sub><br><span style='opacity:.65;font-size:.85em'>0.02049&ndash;0.02384</span></td><td class='num'>0.02250<sup>+0.00053</sup><sub>&minus;0.00061</sub><br><span style='opacity:.65;font-size:.85em'>0.02064&ndash;0.02418</span></td><td class='num'>0.0220<sup>+0.0005</sup><sub>&minus;0.0006</sub><br><span style='opacity:.65;font-size:.85em'>0.0203&ndash;0.0238</span></td></tr>
+<tr><td></td><td>IO</td><td class='num'>0.02228<sup>+0.00055</sup><sub>&minus;0.00055</sub><br><span style='opacity:.65;font-size:.85em'>0.02063&ndash;0.02393</span></td><td class='num'>0.02261<sup>+0.00059</sup><sub>&minus;0.00054</sub><br><span style='opacity:.65;font-size:.85em'>0.02093&ndash;0.02441</span></td><td class='num'>0.0220<sup>+0.0007</sup><sub>&minus;0.0004</sub><br><span style='opacity:.65;font-size:.85em'>0.0204&ndash;0.0238</span></td></tr>
 <tr><td>sin&sup2;&theta;<sub>23</sub></td><td>NO</td><td class='num'>0.4908<sup>+0.0475</sup><sub>&minus;0.0205</sub><br><span style='opacity:.65;font-size:.85em'>0.4439&ndash;0.5735</span></td><td class='num'>0.4701<sup>+0.0170</sup><sub>&minus;0.0137</sub><br><span style='opacity:.65;font-size:.85em'>0.4350&ndash;0.5844</span></td><td class='num'>0.564<sup>+0.015</sup><sub>&minus;0.021</sub><br><span style='opacity:.65;font-size:.85em'>0.423&ndash;0.604</span></td></tr>
 <tr><td></td><td>IO</td><td class='num'>0.5446<sup>+0.0145</sup><sub>&minus;0.0258</sub><br><span style='opacity:.65;font-size:.85em'>0.4408&ndash;0.5819</span></td><td class='num'>0.5499<sup>+0.0132</sup><sub>&minus;0.0156</sub><br><span style='opacity:.65;font-size:.85em'>0.4391&ndash;0.5839</span></td><td class='num'>0.564<sup>+0.015</sup><sub>&minus;0.018</sub><br><span style='opacity:.65;font-size:.85em'>0.427&ndash;0.603</span></td></tr>
 <tr><td>&delta;/&pi;</td><td>NO</td><td class='num'>1.19<sup>+0.16</sup><sub>&minus;0.13</sub><br><span style='opacity:.65;font-size:.85em'>0.79&ndash;1.95</span></td><td class='num'>1.17<sup>+0.15</sup><sub>&minus;0.19</sub><br><span style='opacity:.65;font-size:.85em'>0.70&ndash;2.03</span></td><td class='num'>1.12<sup>+0.16</sup><sub>&minus;0.12</sub><br><span style='opacity:.65;font-size:.85em'>0.76&ndash;2.00</span></td></tr>
@@ -1224,15 +1645,15 @@ IO, on magnitudes:   |Δm²₃₂| = |Δm²| + δm²/2       |Δm²₃₁| = |Δ
     discrepancy. Read the table as a comparison of published results, each with
     its own source stated above, not as a consistency test.</p>
   </div>
-</div></section>
+</div></details></div></section>
 
 
 <section id="news"><div class="wrap">
-  <h2>What&rsquo;s new, and how to cite</h2>
+  <details class="rp-d"><summary><h2>What&rsquo;s new, and how to cite</h2><span class="rp-d-s">The new data in 2026.a, the BibTeX entry and the contact address.</span></summary><div class="rp-d-b">
   <p class="lede">New data in release 2026.a, with respect to our previous analysis:</p>
   <div class="nv">
     <div class="nv-v"><div class="nv-d">JUNO</div><ul><li>The second JUNO data release, 207.2 live days, from the collaboration&rsquo;s paper <a href="https://arxiv.org/abs/2609.37895" rel="noopener noreferrer" target="_blank">arXiv:2609.37895</a>: the measured spectrum, with the backgrounds and the statistical treatment of the paper.</li></ul></div>
-    <div class="nv-v"><div class="nv-d">SK-Gd reactors</div><ul><li>Reactor antineutrinos in Super-Kamiokande with gadolinium (phases SK-VI and SK-VII, 411.52 live days), from the collaboration&rsquo;s paper &ldquo;First observation of electron antineutrinos from nuclear reactors at Super-Kamiokande&rdquo; (<a href="https://arxiv.org/abs/2610.03143" rel="noopener noreferrer" target="_blank">arXiv:2610.03143</a>), reproduced by the group and added to the long-baseline reactors of all three data sets.</li></ul></div>
+    <div class="nv-v"><div class="nv-d">SK-Gd reactors</div><ul><li>Reactor antineutrinos in Super-Kamiokande with gadolinium (phases SK-VI and SK-VII, 411.52 live days), from the collaboration&rsquo;s paper &ldquo;First observation of electron antineutrinos from nuclear reactors at Super-Kamiokande&rdquo; (<a href="https://arxiv.org/abs/2610.03143" rel="noopener noreferrer" target="_blank">arXiv:2610.03143</a>), reproduced by the group and added to the long-baseline reactors (LBrea) of every data set.</li></ul></div>
     <div class="nv-v"><div class="nv-d">T2K</div><ul><li>The new T2K oscillation results, appearance and disappearance, presented by S. King for the T2K Collaboration, &ldquo;Recent results and perspectives from the T2K experiment&rdquo;, Neutrino 2026, 4 June 2026.</li></ul></div>
     <div class="nv-v"><div class="nv-d">KM3NeT/ORCA6</div><ul><li>Atmospheric neutrinos in KM3NeT/ORCA6, 433 kton-years, from the collaboration&rsquo;s open data release (KM3NeT Collaboration, JHEP 10 (2024) 206, <a href="https://arxiv.org/abs/2408.07015" rel="noopener noreferrer" target="_blank">arXiv:2408.07015</a>).</li></ul></div>
   </div>
@@ -1242,23 +1663,23 @@ IO, on magnitudes:   |Δm²₃₂| = |Δm²| + δm²/2       |Δm²₃₁| = |Δ
   author       = {{Bari Group}},
   title        = {Global analysis of neutrino oscillation data, release 2026.a},
   year         = {2026},
-  note         = {Preliminary version of 2026-10-15},
+  note         = {Version of 2026-11-15},
   howpublished = {\url{https://global-nu.org/results.html}}
 }</code></pre>
   <p class="lede" style="font-size:14px">Questions, problems with a file, requests: <a href="mailto:antonio.marrone@ba.infn.it">antonio.marrone@ba.infn.it</a>.</p>
   
-</div></section>
-
-
-
-
-
+</div></details></div></section>
+<div class="rp-end"></div>
+</div>
+</div>
 
 </div>
 
 
 <section class="section section--paper section--alt"><div class="wrap">
 <div class="earlier-link"><a class="btn btn--ghost" href="earlier-releases.html">Earlier releases: the 2026 (1,&nbsp;2)-sector update and the March 2025 full release →</a></div>
+
+<p class="small muted" style="text-align:center">Found an error in these results or on this page? Please write to <a href="mailto:antonio.marrone@uniba.it">antonio.marrone@uniba.it</a> or <a href="mailto:antonio.marrone@ba.infn.it">antonio.marrone@ba.infn.it</a>.</p>
 
 </div></section>
 </main>
@@ -1292,7 +1713,7 @@ IO, on magnitudes:   |Δm²₃₂| = |Δm²| + δm²/2       |Δm²₃₁| = |Δ
         <h4>Navigate</h4>
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="results.html">Results</a></li>
+          <li><a href="results.html">Releases</a></li>
           <li><a href="history.html">Parameter history</a></li>
           <li><a href="data.html">Data</a></li>
           <li><a href="resources.html">Resources</a></li>
@@ -1321,9 +1742,10 @@ IO, on magnitudes:   |Δm²₃₂| = |Δm²| + δm²/2       |Δm²₃₁| = |Δ
     stroke-linecap="round" stroke-linejoin="round"/></svg>
 </button>
 
-<script src="assets/js/site.js?v=239a5c47" defer></script>
+<script src="assets/js/site.js?v=34a44baf" defer></script>
 <script src="assets/js/figure.js?v=778f8d08" defer></script>
-<script src="data/relpage/relpage.js?v=23823e7f" defer></script>
+<script src="data/relpage/relpage.js?v=4f637d6e" defer></script>
+<script src="assets/js/release-layout.js?v=eaf15c31" defer></script>
 <script data-goatcounter="https://global-nu.goatcounter.com/count" async src="assets/vendor/goatcounter/count.js?v=185aa0b9"></script>
 
 </body>

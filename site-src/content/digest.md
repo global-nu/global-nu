@@ -25,7 +25,7 @@ katex: false
 <span aria-hidden="true">⚠</span>
 <div><b>This page is generated automatically by a script from the arXiv RSS feeds,
 and may contain errors.</b>
-<span class="stamp">Last successful update: 09 December 2026, 10:25 CET</span></div>
+<span class="stamp">Last successful update: 09 December 2026, 10:30 CET</span></div>
 </div>
 <p class="digest-dates small"><b>This edition:</b> arXiv announcement of 9 Dec 2026. Each entry gives its own dates: first submission, latest update when there is one, and announcement when the source states it. Submission dates are not in the announcement feed.</p>
 <!-- QUIET:BEGIN -->
