@@ -501,6 +501,41 @@ check("a real git pull --rebase right afterwards is not blocked",
       _h["rebase_probe"].stdout + _h["rebase_probe"].stderr)
 
 
+# 9 December 2026: NEW files under site/ were skipped. The release page went
+# online without its five synopses and release-layout.js, which the build had
+# written but nobody had ever committed; `git subtree push` publishes only what
+# is committed. An iCloud conflict copy ("index 2.html") must still stay out.
+def _new_files_under_site() -> dict:
+    root, remote = _build_repo_with_a_tracked_photo()
+    try:
+        fig = root / "site" / "release-2026a" / "figures" / "synopsis"
+        fig.mkdir(parents=True)
+        (fig / "bari2026_synopsis_ALL.png").write_bytes(b"png")
+        (root / "site" / "index 2.html").write_text("<html>old copy</html>\n")
+        log = _CollectingLog()
+        _orig_root = pipeline.ROOT
+        pipeline.ROOT = root
+        try:
+            published = pipeline._push_generated(log)
+        finally:
+            pipeline.ROOT = _orig_root
+        return {"published": published,
+                "remote_files": _git(root, "ls-tree", "-r", "--name-only", "origin/main").stdout}
+    finally:
+        for p in (root, remote, remote.parent):
+            shutil.rmtree(p, ignore_errors=True)
+
+
+_n = _new_files_under_site()
+check("a NEW file the build wrote under site/ reaches the remote — the five "
+      "synopses did not, on 9 December 2026",
+      _n["published"] is True and
+      "site/release-2026a/figures/synopsis/bari2026_synopsis_ALL.png" in _n["remote_files"],
+      _n)
+check("...but an iCloud conflict copy under site/ is not published",
+      "site/index 2.html" not in _n["remote_files"], _n["remote_files"])
+
+
 # site/ is swept; site-src/ deliberately is not, because what Antonio writes
 # there is his. So a half-written site-src page is the case that still
 # reaches the rebase with a dirty tree — and the message it produces is the

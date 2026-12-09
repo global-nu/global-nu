@@ -24,6 +24,7 @@ from __future__ import annotations
 import argparse
 import datetime as _dt
 import os
+import re
 import subprocess
 import sys
 import time
@@ -483,14 +484,26 @@ def _push_generated(log) -> bool:
     # fuori — quello che ci mette Antonio e' suo, e la sua meta' generata
     # (digest.md, news.md, conferences.md, le foto) e' gia' nelle due liste
     # qui sopra, per nome.
+    #
+    # E i file NUOVI di site/ con loro. Il 9 dicembre 2026 la pagina della
+    # release e' andata online senza le cinque sinossi e senza
+    # release-layout.js: il build li aveva scritti, ma qui si saltavano i non
+    # tracciati, e `git subtree push` pubblica solo cio' che e' nel commit. Per
+    # lo stesso motivo detto sopra (site/ e' output, non c'e' niente di scritto
+    # a mano) un file nuovo li' e' una pagina nuova. Restano fuori solo le
+    # copie di conflitto di iCloud («index 2.html»): versioni vecchie.
     sporchi = []
-    for riga in git("status", "--porcelain", "--", "site").stdout.splitlines():
+    for riga in git("status", "--porcelain", "-uall", "--", "site").stdout.splitlines():
         if len(riga) < 4:
             continue
         stato, nome = riga[:2], riga[3:].strip()
-        if stato == "??" or stato[1] == " ":   # non tracciato, o gia' in scena
+        nome = nome.split(" -> ")[-1].strip('"')
+        if stato != "??" and stato[1] == " ":   # gia' in scena
             continue
-        sporchi.append(nome.split(" -> ")[-1].strip('"'))
+        if stato == "??" and re.search(r" \d+(\.[^/]+)?$", nome):
+            log.warning("publish: %s looks like an iCloud conflict copy — not published", nome)
+            continue
+        sporchi.append(nome)
     if sporchi:
         log.info("publish: %d pagine rigenerate fuori dalle liste, messe in "
                  "scena qui (%s)", len(sporchi), ", ".join(sorted(sporchi)[:8]))
