@@ -153,6 +153,24 @@ check("an empty requirement list disables the gate rather than emptying "
 cfg_req = load_config()["arxiv"]["keywords"].get("require_any")
 check("the shipped config actually sets the gate", bool(cfg_req), cfg_req)
 
+# Since 9 December 2026 the shipped gate also admits astroparticle physics
+# (Antonio): dark matter, axions, cosmic rays, gamma rays. The X-ray binary and
+# the Type Ia supernova above must still be refused by it.
+cgate = lambda t, a="": fetch_arxiv.on_topic(t, a, fetch_arxiv._compile_stem(cfg_req))
+check("the shipped gate admits astroparticle papers (arXiv:2612.13400, 2612.11894)",
+      cgate("Promptly decaying photon-coupled axion-like particles at the "
+            "Electron-Ion Collider") and cgate("Axion Strings from Strong-Lens Polarimetry")
+      and cgate("Exotic charged multiplets and millicharged dark matter"), "")
+check("max_items 0 shows every admitted record, ranked (9 December 2026)",
+      fetch_arxiv.top([3, 2, 1], 0) == [3, 2, 1] and fetch_arxiv.top([3, 2, 1], 2) == [3, 2]
+      and int(load_config()["arxiv"].get("max_items", 12)) == 0, "")
+check("...and still refuses the X-ray binary and the Type Ia supernova",
+      not cgate("Compelling evidence of a link between the lags of the "
+                "quasi-periodic oscillations and the radio jet in the "
+                "black-hole X-ray binary GRS 1915+105")
+      and not cgate("Which Type Ia supernova observables best indicate the ages "
+                    "of their progenitors?"), "")
+
 print()
 if problems:
     print(f"  ! {len(problems)} of {checks} checks failed")

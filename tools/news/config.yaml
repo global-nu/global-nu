@@ -35,11 +35,13 @@ arxiv:
     - hep-ex
     - nucl-ex
     - astro-ph.HE
+    - astro-ph.CO
   window_hours: 168       # 168 h, not 24: arXiv does not announce at weekends,
                           # so a shorter window is empty every Sunday and
                           # Monday. The /arxiv digest uses the same 7 days.
   max_fetch: 400          # records pulled from the API before scoring
-  max_items: 16           # entries shown on the digest page (two streams)
+  max_items: 0            # entries shown on the digest page (two streams); 0 = all
+                          # admitted, ranked (since 9 Dec 2026: no top-16 cut)
   # Scoring: a title hit is worth 3, an abstract hit 1. Ordering matters only
   # through the totals, so keep the strong terms in `high`.
   # Every term also matches its own plural (see fetch_arxiv._compile), so do
@@ -63,6 +65,15 @@ arxiv:
       - pmns
       - flavon
       - pontecorvo
+      # Astroparticle physics, admitted since 9 December 2026 (Antonio): dark
+      # matter, axions and cosmic messengers. Their words are also in `low`,
+      # so a neutrino paper still ranks above them.
+      - astroparticle
+      - dark matter
+      - axion
+      - wimp
+      - cosmic ray
+      - gamma-ray
     high:
       - neutrino
       - oscillation
@@ -97,6 +108,12 @@ arxiv:
       - reactor
       - long-baseline
       - supernova
+      - astroparticle
+      - dark matter
+      - axion
+      - wimp
+      - cosmic ray
+      - gamma-ray
 
 # ------------------------------------------------------------------- INSPIRE
 # Two distinct endpoints. `literature` feeds Theory highlights and is

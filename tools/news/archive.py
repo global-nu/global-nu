@@ -145,7 +145,7 @@ def day_markdown(day: str, records: list[dict]) -> str:
     return (
         _front_matter(
             f"arXiv digest — {human}", f"digest/{day}.html",
-            f"The neutrino preprints the arXiv digest carried for {human}: "
+            f"The neutrino and astroparticle preprints the arXiv digest carried for {human}: "
             f"{n} paper{'' if n == 1 else 's'}, announced that day.")
         + f"""
 <section class="hero">

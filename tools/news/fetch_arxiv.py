@@ -496,8 +496,11 @@ def fetch(cfg: dict, log: logging.Logger) -> list[dict]:
 
 
 def top(records: list[dict], n: int) -> list[dict]:
-    """The n highest-scoring records — what the page actually shows."""
-    return records[:max(0, n)]
+    """The n highest-scoring records — what the page actually shows.
+
+    n <= 0 shows every admitted record, ranked: since 9 December 2026 the page
+    carries the whole selection, not a top 16 (Antonio)."""
+    return list(records) if n <= 0 else records[:n]
 
 
 if __name__ == "__main__":  # pragma: no cover

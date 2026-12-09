@@ -351,7 +351,7 @@ title: arXiv digest
 head_title: Daily arXiv digest of neutrino papers — global-nu
 url: digest.html
 description: >-
-  The newest neutrino preprints on arXiv, experimental and theoretical, ranked
+  The newest neutrino and astroparticle preprints on arXiv, experimental and theoretical, ranked
   by relevance — updated automatically every day.
 katex: false
 ---"""
@@ -557,8 +557,9 @@ API answers. Same categories, same keyword ranking, same everything else.</p>
     body = f"""<section class="hero">
   <div class="wrap hero__in">
     <p class="kicker">Updated daily</p>
-    <h1>Recent neutrino preprints on arXiv</h1>
-    <p class="lede">The newest neutrino preprints, ranked by relevance to the
+    <h1>Recent neutrino and astroparticle preprints on arXiv</h1>
+    <p class="lede">The newest neutrino and astroparticle preprints (dark matter,
+    axions, cosmic rays), ranked by relevance to the
     field, with experimental and theoretical work kept apart. Rebuilt every
     morning; the dates covered are stated below.</p>
   </div>
@@ -606,8 +607,8 @@ still appears under theory.</p>
 :::
 """
     _page(DIGEST_PAGE, DIGEST_FRONTMATTER, body)
-    _write_feed("digest.atom", "global-nu — recent neutrino preprints on arXiv", "digest.html",
-                "Neutrino preprints ranked by relevance, rebuilt every morning. Selected by "
+    _write_feed("digest.atom", "global-nu — recent neutrino and astroparticle preprints on arXiv", "digest.html",
+                "Neutrino and astroparticle preprints ranked by relevance, rebuilt every morning. Selected by "
                 "keyword score; no model involved.",
                 [{"id": (r.get("links") or {}).get("arxiv") or r.get("url") or r["id"],
                   "title": r.get("title", ""), "link": (r.get("links") or {}).get("arxiv") or r.get("url", ""),
