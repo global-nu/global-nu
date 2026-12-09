@@ -257,6 +257,26 @@ h4{font-weight:700;font-size:1.02rem}
 }
 .nav-toggle{display:none}
 
+/* Dropdown entry of the main menu: parent link, disclosure button, list. It
+   opens on hover and, for keyboard and touch, from the button (.is-open). */
+.nav-item{position:relative;display:flex;align-items:center;gap:.1rem}
+.nav-sub-toggle{background:none;border:0;padding:.2rem;margin:0;cursor:pointer;
+  color:var(--text-mute);display:inline-flex;border-radius:.35rem}
+.nav-sub-toggle:hover{color:var(--text)}
+.nav-sub-toggle svg{width:.8rem;height:.8rem;fill:none;stroke:currentColor;
+  stroke-width:2.2;transition:transform .15s}
+.nav-item.is-open .nav-sub-toggle svg{transform:rotate(180deg)}
+.nav-sub{display:none;position:absolute;top:calc(100% + .7rem);left:-.9rem;z-index:30;
+  min-width:19rem;margin:0;padding:.4rem;list-style:none;background:var(--bg);
+  border:1px solid var(--line-strong);border-radius:.7rem;box-shadow:var(--shadow-strong)}
+.nav-sub::before{content:"";position:absolute;left:0;right:0;top:-.8rem;height:.8rem}
+.nav-item:hover > .nav-sub,.nav-item.is-open > .nav-sub{display:block}
+.nav-item.is-esc:not(.is-open) > .nav-sub{display:none}
+.nav-sub a{display:block;padding:.5rem .7rem;border-radius:.45rem;color:var(--text-soft)}
+.nav-sub a:hover{background:var(--surface);color:var(--text)}
+.nav-sub a[aria-current="page"]{box-shadow:none;color:var(--text);font-weight:600}
+.section-head[id]{scroll-margin-top:5rem}
+
 /* ---------- page head / hero ---------- */
 .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:
   radial-gradient(80rem 30rem at 15% -10%,color-mix(in srgb,var(--no) 13%,transparent),transparent 65%),
@@ -700,6 +720,17 @@ table.data tr.row-alt th,table.data tr.row-alt td{background:var(--surface)}
   .nav a:last-child{border-bottom:0}
   .nav a[aria-current="page"]{box-shadow:none;color:var(--accent)}
   .nav-toggle{display:block}
+  /* In the menu overlay the children are an indented list, always shown. */
+  .nav-item{display:block;border-bottom:1px solid var(--line)}
+  .nav-item:last-child{border-bottom:0}
+  .nav-item > a{border-bottom:0}
+  .nav-sub-toggle{display:none}
+  .nav-sub,.nav-item:hover > .nav-sub,.nav-item.is-esc:not(.is-open) > .nav-sub{display:block;position:static;min-width:0;
+    padding:0 0 .5rem 1.1rem;border:0;box-shadow:none;background:none;border-radius:0}
+  .nav-sub::before{display:none}
+  .nav-sub a{display:flex;align-items:center;min-height:40px;border-radius:0;
+    border-bottom:0;padding:.2rem 0;font-size:.95rem}
+  .nav-sub a:hover{background:none}
   .theme-toggle,.nav-toggle{width:44px;height:44px;padding:.6rem}
 }
 /* Phones: the header is one line — the wordmark alone, the two buttons. */
@@ -1679,3 +1710,16 @@ a.srcbadge:hover{text-decoration:none;border-color:var(--accent);color:var(--acc
   pointer-events:none;font-weight:800;letter-spacing:.12em;font-size:clamp(1.6rem,6vw,3.4rem);
   color:var(--prelim);opacity:.16;transform:rotate(-14deg)}
 @media (prefers-reduced-motion:reduce){.prelim{animation:none}}
+
+/* Earlier-releases page: compact switcher in the hero and calmer rhythm
+   (only the page that carries the switcher). */
+.rp-switch{display:inline-flex;flex-wrap:wrap;margin-top:1.3rem;padding:.2rem;gap:.1rem;
+  background:var(--surface);border:1px solid var(--line);border-radius:999px}
+.rp-switch a{padding:.4rem .95rem;border-radius:999px;font-size:.85rem;font-weight:600;
+  color:var(--text-soft)}
+.rp-switch a:hover{background:var(--bg);color:var(--text);text-decoration:none}
+main:has(.rp-switch) .hero--compact .hero__in{padding-block:clamp(2.2rem,4.5vw,3.6rem)}
+main:has(.rp-switch) .section{padding-block:clamp(3rem,6vw,4.5rem)}
+main:has(.rp-switch) .section-head{margin-bottom:1.6rem}
+main:has(.rp-switch) .section-head h2{font-size:clamp(1.6rem,1.2rem + 1.2vw,2.1rem)}
+main:has(.rp-switch) .section{scroll-margin-top:4.5rem}

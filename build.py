@@ -444,16 +444,44 @@ def externalize_links(page: str, cfg: dict) -> str:
     return A_TAG_RE.sub(fix, page)
 
 
+_CHEVRON = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" '
+            'stroke-linecap="round" stroke-linejoin="round"/></svg>')
+
+
 def build_nav(cfg: dict, current: str, base: str = "") -> tuple[str, str]:
-    """Nav markup. `base` is the relative prefix ("" or "../") for sub-pages."""
+    """Nav markup. `base` is the relative prefix ("" or "../") for sub-pages.
+
+    An entry with `children` becomes a dropdown: the parent link, a disclosure
+    button (aria-expanded, driven by site.js) and the list of children. The
+    parent is the current page when `current` is its own page or any child's
+    page; the footer lists only the parent.
+    """
     nav_items, foot_items = [], []
-    for item in cfg["nav"]:
-        cur = ' aria-current="page"' if item["url"] == current else ""
-        nav_items.append(
-            f'      <a href="{base}{item["url"]}"{cur}>{html.escape(item["label"])}</a>')
+    for k, item in enumerate(cfg["nav"]):
+        kids = item.get("children") or []
+        pages = {item["url"]} | {c["url"].split("#")[0] for c in kids}
+        cur = ' aria-current="page"' if current in pages else ""
+        label = html.escape(item["label"])
+        link = f'<a href="{base}{item["url"]}"{cur}>{label}</a>'
+        if kids:
+            sid = f"nav-sub-{k}"
+            subs = "\n".join(
+                f'          <li><a href="{base}{c["url"]}"'
+                f'{cur if c["url"] == current else ""}>'
+                f'{html.escape(c["label"] + (" (preliminary)" if PRELIM and c.get("release") == PRELIM else ""))}'
+                f'</a></li>' for c in kids)
+            nav_items.append(
+                f'      <div class="nav-item nav-item--sub">\n'
+                f'        {link}\n'
+                f'        <button class="nav-sub-toggle" type="button" aria-expanded="false" '
+                f'aria-controls="{sid}" aria-label="{label}: show submenu">'
+                f'{_CHEVRON}</button>\n'
+                f'        <ul class="nav-sub" id="{sid}">\n{subs}\n        </ul>\n'
+                f'      </div>')
+        else:
+            nav_items.append(f'      {link}')
         foot_items.append(
-            f'          <li><a href="{base}{item["url"]}">'
-            f'{html.escape(item["label"])}</a></li>')
+            f'          <li><a href="{base}{item["url"]}">{label}</a></li>')
     return "\n".join(nav_items), "\n".join(foot_items)
 
 
@@ -943,7 +971,9 @@ def main() -> None:
         (OUT / "data" / "relpage").mkdir(parents=True, exist_ok=True)
         _write_if_changed(OUT / "data" / "relpage" / "relpage.js", js)
         preliminary.RELPAGE_V = hashlib.sha1(js.encode()).hexdigest()[:8]
-        n = copy_tree(DRAFTS / "release-2026a", OUT / "release-2026a")
+        # By bytes, not mtimes: a checkout gives site/'s figures today's date,
+        # so a regenerated figure with an older mtime would never replace them.
+        n = copy_tree(DRAFTS / "release-2026a", OUT / "release-2026a", overlay=True)
         print(f"  preliminary: relpage.js + {n} figure files copied")
 
     written, in_sitemap = build_pages(cfg, with_drafts=with_drafts)

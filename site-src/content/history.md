@@ -476,7 +476,7 @@ only at rendering time.</caption>
 
 ::: section alt glow
 
-<div class="section-head">
+<div class="section-head" id="bari-series">
   <h2>The Bari series</h2>
   <p>11 releases · best fit and 3σ range, for both mass orderings</p>
 </div>

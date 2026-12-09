@@ -13,7 +13,20 @@ nav:
   - url: index.html
     label: Home
   - url: results.html
-    label: Results
+    label: Releases
+    # Optional `children`: a dropdown under the entry. The parent link keeps
+    # its own page; the footer lists only the parent.
+    children:
+      # `release`: " (preliminary)" is added while `preliminary:` above names it.
+      - label: "2026.a — current"
+        url: results.html
+        release: "2026.a"
+      - label: "2026 (1, 2)-sector update"
+        url: earlier-releases.html#nu2026
+      - label: "March 2025 full release"
+        url: earlier-releases.html#nu2025
+      - label: "Every Bari release, parameter by parameter"
+        url: history.html#bari-series
   - url: history.html
     label: Parameter history
   - url: data.html

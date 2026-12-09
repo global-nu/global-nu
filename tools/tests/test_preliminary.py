@@ -123,6 +123,9 @@ def main() -> None:
                        'class="gd-f"'):
             check(f"results.html: no {marker!r}", marker not in res)
         check("results.html: the data notice is there", 'class="prelim-files"' in res)
+        # the new order (2026-11-14): five data sets, a) gone, files still held back
+        check("results.html: the five data sets are presented", "The five data sets" in res)
+        check("results.html: no link into the release's downloads", "release-2026a/download/" not in res)
 
     print()
     if problems:

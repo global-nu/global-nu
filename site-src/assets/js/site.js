@@ -109,6 +109,40 @@
   }
 })();
 
+/* Dropdown of the main menu: the disclosure button toggles it (hover is CSS),
+   Escape or a click elsewhere closes it, and so does focus leaving it. */
+(function () {
+  var items = document.querySelectorAll(".nav-item--sub");
+  if (!items.length) return;
+  function setOpen(item, open) {
+    item.classList.toggle("is-open", open);
+    item.querySelector(".nav-sub-toggle").setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  items.forEach(function (item) {
+    item.querySelector(".nav-sub-toggle").addEventListener("click", function () {
+      setOpen(item, !item.classList.contains("is-open"));
+    });
+    item.addEventListener("focusout", function (e) {
+      if (!item.contains(e.relatedTarget)) setOpen(item, false);
+    });
+    item.addEventListener("mouseleave", function () { item.classList.remove("is-esc"); });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    items.forEach(function (item) {
+      var open = item.classList.contains("is-open");
+      if (!open && !item.matches(":hover")) return;
+      setOpen(item, false);
+      item.classList.add("is-esc");          /* also closes the hover-opened list */
+      if (item.contains(document.activeElement))
+        item.querySelector(".nav-sub-toggle").focus();
+    });
+  });
+  document.addEventListener("click", function (e) {
+    items.forEach(function (item) { if (!item.contains(e.target)) setOpen(item, false); });
+  });
+})();
+
 /* Copy buttons and the "More details" toggle of the Results summary.
    Progressive: without JS the citation link goes to data.html#cite, the
    copy buttons do nothing harmful, and every column of the summary table is
