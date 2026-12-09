@@ -31,7 +31,7 @@
 <link rel="alternate" type="application/atom+xml" title="global-nu news (AI-generated summaries)" href="../data/feeds/news.atom">
 <link rel="preload" href="../assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/archivo-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/site.css?v=030cf88d">
+<link rel="stylesheet" href="../assets/css/site.css?v=2daa345a">
 <script>
 /* Apply the saved theme before the first paint. Inline and blocking on
    purpose: a deferred script runs after the page is drawn, and a reader who
@@ -46,7 +46,7 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://global-nu.org/index.html"},{"@type":"ListItem","position":2,"name":"arXiv digest","item":"https://global-nu.org/digest.html"},{"@type":"ListItem","position":3,"name":"arXiv digest — October 2026","item":"https://global-nu.org/digest/2026-10.html"}]}</script>
 
 </head>
-<body>
+<body data-preliminary="2026.a">
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
@@ -77,7 +77,16 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
     </button>
     <nav class="nav" id="nav" aria-label="Main">
       <a href="../index.html">Home</a>
-      <a href="../results.html">Results</a>
+      <div class="nav-item nav-item--sub">
+        <a href="../results.html">Releases</a>
+        <button class="nav-sub-toggle" type="button" aria-expanded="false" aria-controls="nav-sub-1" aria-label="Releases: show submenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <ul class="nav-sub" id="nav-sub-1">
+          <li><a href="../results.html">2026.a — current (preliminary)</a></li>
+          <li><a href="../earlier-releases.html#nu2026">2026 (1, 2)-sector update</a></li>
+          <li><a href="../earlier-releases.html#nu2025">March 2025 full release</a></li>
+          <li><a href="../history.html#bari-series">Every Bari release, parameter by parameter</a></li>
+        </ul>
+      </div>
       <a href="../history.html">Parameter history</a>
       <a href="../data.html">Data</a>
       <a href="../resources.html">Resources</a>
@@ -90,7 +99,7 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
   </div>
 </header>
 
-<main id="main">
+<main id="main"><div class="prelim-banner" role="note"><div class="wrap"><strong class="prelim">Preliminary</strong><span>Bari Release 2026.a: preliminary results, the paper is in preparation. Values may still change; no data files are distributed yet.</span></div></div>
 <section class="hero">
   <div class="wrap hero__in">
     <p class="kicker">arXiv digest · archive</p>
@@ -376,7 +385,7 @@ digest</a></p>
         <h4>Navigate</h4>
         <ul>
           <li><a href="../index.html">Home</a></li>
-          <li><a href="../results.html">Results</a></li>
+          <li><a href="../results.html">Releases</a></li>
           <li><a href="../history.html">Parameter history</a></li>
           <li><a href="../data.html">Data</a></li>
           <li><a href="../resources.html">Resources</a></li>
@@ -405,7 +414,7 @@ digest</a></p>
     stroke-linecap="round" stroke-linejoin="round"/></svg>
 </button>
 
-<script src="../assets/js/site.js?v=239a5c47" defer></script>
+<script src="../assets/js/site.js?v=34a44baf" defer></script>
 <script src="../assets/js/figure.js?v=778f8d08" defer></script>
 
 <script data-goatcounter="https://global-nu.goatcounter.com/count" async src="../assets/vendor/goatcounter/count.js?v=185aa0b9"></script>
