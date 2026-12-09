@@ -5,97 +5,97 @@
 <subtitle>Summaries written automatically with AI from fetched sources; each links to its source.</subtitle>
 <link rel="alternate" type="text/html" href="https://global-nu.org/news.html"/>
 <link rel="self" type="application/atom+xml" href="https://global-nu.org/data/feeds/news.atom"/>
-<updated>2026-12-09T06:47:09+00:00</updated>
+<updated>2026-12-09T07:47:03+01:00</updated>
 <author><name>global-nu.org, Bari group</name></author>
 <entry>
 <id>https://global-nu.org/news/f3f5eab2049cfdc2</id>
 <title>KM3NeT searches</title>
 <link rel="alternate" href="https://physicsworld.com/a/underwater-neutrino-detector-sets-new-limits-on-einsteins-special-relativity/"/>
-<updated>2026-12-09T06:47:09+00:00</updated>
+<updated>2026-12-09T07:47:03+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. Physics World reports that the collaboration found no violation of Lorentz invariance, and describes the result as new limits on special relativity. Two further papers use ARCA data: a stacking search for neutrino emission from ultra-luminous infrared galaxies and blazars, and a search for all-sky and Galactic Ridge diffuse emission with the first 2 years of data. The records give no numerical results for any of the three.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/799953b860156565</id>
 <title>IceCube recognition</title>
-<link rel="alternate" href="https://cerncourier.com/a/francis-halzen-wins-the-nobel-prize/"/>
-<updated>2026-12-09T06:47:09+00:00</updated>
+<link rel="alternate" href="https://icecube.wisc.edu/news/life-at-the-pole/2026/12/week-48-at-the-pole-6/"/>
+<updated>2026-12-09T07:47:03+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. CERN Courier reports that Francis Halzen was awarded the 2026 Nobel Prize in Physics for decisive contributions to the IceCube Neutrino Observatory. At the South Pole, the Week 48 update describes several flights (Baslers and LC-130s) bringing cargo and more people to the station.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/33586886f3aed662</id>
 <title>IceCube-220303A follow-up</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.13414"/>
-<updated>2026-12-09T06:47:09+00:00</updated>
+<updated>2026-12-09T07:47:03+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. A multiwavelength campaign examined this high-energy neutrino event of likely astrophysical origin. The authors identify a radio-quiet active galactic nucleus as the only viable source within the neutrino's uncertainty region. They provide its first spectroscopic redshift and classify it as a Seyfert type 2.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/da0f6ba0c9e6d562</id>
 <title>CONUS+ run 2</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.13585"/>
-<updated>2026-12-09T06:47:09+00:00</updated>
+<updated>2026-12-09T07:47:03+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. An independent phenomenological analysis of the run 2 coherent elastic neutrino-nucleus scattering data uses a covariance matrix with statistical, normalization, quenching, energy-calibration and background-shape uncertainties. Run 2 has a reactor-on exposure four times larger than run 1 and reduced systematic uncertainties. The weak mixing angle comes out as sin^2 theta_W = 0.224 (+0.023, -0.022), in agreement with the CONUS+ collaboration and the low-energy Standard Model prediction.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/9755419b54af48d0</id>
 <title>Borexino and JUNO 14C</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.10633"/>
-<updated>2026-12-09T06:47:09+00:00</updated>
+<link rel="alternate" href="https://global-nu.org/news.html"/>
+<updated>2026-12-09T07:47:03+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. Liquid-scintillator detectors record 14C beta decays as an irreducible background to sub-MeV solar-neutrino measurements. A new projection, based on published rates, exposures and resolutions, treats these decays as a signal for precision beta spectroscopy. Borexino has of order 10^10 such decays on tape, and JUNO is expected by the authors to accumulate of order 10^12.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/99a7c688f21fab05</id>
 <title>DUNE and SBND modelling</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.06601"/>
-<updated>2026-12-09T06:47:09+00:00</updated>
+<link rel="alternate" href="https://global-nu.org/news.html"/>
+<updated>2026-12-09T07:47:03+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. A study interfaces the INCL cascade and ABLA de-excitation models with the NuWro generator for charged-current quasi-elastic muon-neutrino interactions on argon. At the neutrino energies expected at DUNE and SBND, INCL+ABLA predicts emission of light nuclear fragments: deuterons, tritons, 3He nuclei and alpha particles. The fragments have non-trivial production rates and momenta.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/aa08fdf018c611d1</id>
 <title>LZ accidental backgrounds</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.11993"/>
-<updated>2026-12-09T06:47:09+00:00</updated>
+<updated>2026-12-09T07:47:03+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. A data-driven method models the background from accidental coincidences of charge and light signals in dual-phase xenon time projection chambers. These events dominate searches for rare low-energy nuclear recoils, including those from 8B solar neutrinos via coherent elastic neutrino-nucleus scattering. The model follows the correlated time variation of isolated scintillation and electroluminescence signals.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/66d2d4ee827bbd9e</id>
 <title>The paper proves that every completely positive trace-preserving evolution of two-flavour oscillations that is</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3217753"/>
-<updated>2026-12-09T06:47:09+00:00</updated>
+<updated>2026-12-09T07:47:03+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. The paper proves that every completely positive trace-preserving evolution of two-flavour oscillations that is covariant under rotations of the mass-coherence plane is blind to a Majorana phase. A rate anisotropy in the environment provides a phase reference, and the paper gives the resulting time dependence. It sets the conditions under which decoherence could reveal a Majorana phase in oscillations.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/d809388b4d8deec4</id>
 <title>The authors revisit the measured 7Li recoil peak after K-electron capture of 7Be, reported by Smolsky et al., </title>
 <link rel="alternate" href="https://inspirehep.net/literature/3232939"/>
-<updated>2026-12-09T06:47:09+00:00</updated>
+<updated>2026-12-09T07:47:03+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. The authors revisit the measured 7Li recoil peak after K-electron capture of 7Be, reported by Smolsky et al., to determine the spatial extent of the neutrino wave packet. They start from the measured width (FWHM = 6.7 eV, sigma_E = 2.9 eV) and tie the wave-packet size to production and decoherence. It gives an experimental handle on a quantity usually treated only theoretically.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/b0b2027b83fd31ff</id>
 <title>The paper computes charged-current (anti)neutrino scattering cross sections on 129Xe and 131Xe with the micros</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3234898"/>
-<updated>2026-12-09T06:47:09+00:00</updated>
+<updated>2026-12-09T07:47:03+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. The paper computes charged-current (anti)neutrino scattering cross sections on 129Xe and 131Xe with the microscopic quasiparticle-phonon model, including meson-exchange contributions. Directly measured cross sections do not exist for these nuclei. The results are relevant to liquid-xenon detectors used for dark matter and neutrino physics.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/4a0a55dc37b016f3</id>
 <title>The authors ask what next-generation kiloton-scale detectors such as Hyper-Kamiokande can learn about the prim</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3220874"/>
-<updated>2026-12-09T06:47:09+00:00</updated>
+<updated>2026-12-09T07:47:03+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. The authors ask what next-generation kiloton-scale detectors such as Hyper-Kamiokande can learn about the primary cosmic-ray spectrum from atmospheric neutrinos. They find that such detectors can distinguish cosmic-ray models with high statistical significance, including uncertainties from neutrino cross sections and hadronic interactions. They also introduce a technique for reconstructing the primary spectrum.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/4447a335adfafd41</id>
 <title>The paper derives exclusion limits on anomaly-free U(1)_X dark photon models with kinetic and mass mixing, usi</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3211628"/>
-<updated>2026-12-09T06:47:09+00:00</updated>
+<updated>2026-12-09T07:47:03+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. The paper derives exclusion limits on anomaly-free U(1)_X dark photon models with kinetic and mass mixing, using solar neutrino-electron scattering data from PandaX-4T and XENONnT. It covers six benchmark models and also gives model-independent limits for pure kinetic and pure mass mixing. The strength of the limits correlates with the leptonic charge assignments.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/57f0e90a5e9f9b62</id>
 <title>The paper computes direct-Urca neutrino emissivity in hyperonic neutron star matter using the FSU2H equation o</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3216317"/>
-<updated>2026-12-09T06:47:09+00:00</updated>
+<updated>2026-12-09T07:47:03+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. The paper computes direct-Urca neutrino emissivity in hyperonic neutron star matter using the FSU2H equation of state and the full six-form-factor structure. It compares static flavour-SU(3) couplings with form factors informed by lattice QCD. This tests how sensitive neutron-star cooling is to the baryonic transition form factors.</summary>
 </entry>
 </feed>
