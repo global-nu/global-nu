@@ -5,97 +5,97 @@
 <subtitle>Summaries written automatically with AI from fetched sources; each links to its source.</subtitle>
 <link rel="alternate" type="text/html" href="https://global-nu.org/news.html"/>
 <link rel="self" type="application/atom+xml" href="https://global-nu.org/data/feeds/news.atom"/>
-<updated>2026-12-11T06:46:38+00:00</updated>
+<updated>2026-12-11T07:46:31+01:00</updated>
 <author><name>global-nu.org, Bari group</name></author>
 <entry>
 <id>https://global-nu.org/news/ec1223415534b88d</id>
 <title>Lake Vermilion detectors</title>
 <link rel="alternate" href="https://news.fnal.gov/2026/12/seven-neutrino-detectors-deployed/"/>
-<updated>2026-12-11T06:46:38+00:00</updated>
+<updated>2026-12-11T07:46:31+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. Fermilab deployed seven of ten neutrino detectors in Lake Vermilion before ending work for the season. The detectors are now taking data to study the behaviour of accelerator-sourced neutrinos in open water. The record gives no schedule for deploying the remaining three.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/51424b0257303aa9</id>
 <title>KM3NeT/ARCA results</title>
 <link rel="alternate" href="https://www.km3net.org/stacking-search-for-extreme-objects-in-the-universe/"/>
-<updated>2026-12-11T06:46:38+00:00</updated>
+<updated>2026-12-11T07:46:31+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. The collaboration posted two new papers on ARCA data. One is a stacking search for high-energy neutrino emission from ultra-luminous infrared galaxies and blazars, where signals from many objects are combined. The other uses the first two years of ARCA data to search for all-sky and Galactic Ridge diffuse emission, comparing theoretical predictions with the data. Physics World reports that a KM3NeT analysis found no violation of Lorentz invariance and set new limits on it.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/2dd7fef17bbfe00d</id>
 <title>IceCube X-ray binaries</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.14052"/>
-<updated>2026-12-11T06:46:38+00:00</updated>
+<updated>2026-12-11T07:46:31+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. The collaboration searched for neutrino emission from Galactic X-ray binaries using twelve years of combined track and cascade data. The motivation is the excess of astrophysical neutrino emission from the Galactic plane that IceCube observed earlier, which indicates hadronic cosmic-ray accelerators in the Milky Way. The first search uses existing leptohadronic modelling of individual sources. The record excerpt does not give the outcome.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/f6acd685d6a8d888</id>
 <title>IceCube follow-up</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.15630"/>
-<updated>2026-12-11T06:46:38+00:00</updated>
+<updated>2026-12-11T07:46:31+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. VERITAS observed the region of the neutrino event IceCube-240105A and the nearby flaring blazar PKS 0446+11 for 5.6 hours on 6, 11 and 12 January 2024. It saw no significant gamma-ray excess towards the blazar and reports flux upper limits. Separately, a multiwavelength follow-up study of IceCube-220303A found a radio-quiet active galactic nucleus as the only viable source in the neutrino's uncertainty region, and gives its first spectroscopic redshift and a Seyfert type 2 classification.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/680cf8ce6c624f19</id>
 <title>KATRIN data reanalysis</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.15661"/>
-<updated>2026-12-11T06:46:38+00:00</updated>
+<updated>2026-12-11T07:46:31+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. Alvarez, Carullo and De Bortoli present a Bayesian framework for the tritium beta-decay data, as an alternative to the standard KATRIN analysis. The standard analysis fits the squared neutrino mass and extends the spectrum to negative values to build intervals in the physical region. The Bayesian framework drops that prescription and parametrises the mass directly with the constraint that it is non-negative, letting selected spectral-model components vary jointly with it.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/0a905be426618729</id>
 <title>CONUS+ run 2</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.13585"/>
-<updated>2026-12-11T06:46:38+00:00</updated>
+<updated>2026-12-11T07:46:31+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. A phenomenological analysis of the CONUS+ run 2 coherent elastic neutrino-nucleus scattering data uses a Gaussian likelihood with a covariance matrix covering statistical, normalisation, quenching, energy-calibration and background-shape uncertainties. Run 2 has a reactor-on exposure four times that of run 1 and smaller systematic uncertainties. The authors of the analysis obtain sin^2 theta_W = 0.224 (+0.023, -0.022), in agreement with the CONUS+ collaboration and the low-energy Standard Model prediction.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/b33bef5cba294593</id>
 <title>Carbon-14 in scintillators</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.10633"/>
-<updated>2026-12-11T06:46:38+00:00</updated>
+<updated>2026-12-11T07:46:31+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. Gehrlein, Morton-Blake and Pinheiro point out that the intrinsic carbon-14 decays in liquid-scintillator detectors are a background for sub-MeV solar neutrinos but also a very large beta-spectroscopy sample. They quote about 10^10 decays for Borexino and about 10^12 expected for JUNO, against about 10^7 at dedicated beta spectrometers. Using published rates, exposures and resolutions, they project the reach for weak magnetism and the conserved vector current hypothesis.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/72cac7d2ec93b318</id>
 <title>The paper evaluates the neutrino emissivity of direct-Urca processes involving Delta isobars in neutron-star m</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3211621"/>
-<updated>2026-12-11T06:46:38+00:00</updated>
+<updated>2026-12-11T07:46:31+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. The paper evaluates the neutrino emissivity of direct-Urca processes involving Delta isobars in neutron-star matter. Delta isobars may be present in the cores of massive neutron stars, and the record states that the specific contribution of this process to neutrino emissivity had not been calculated explicitly before. It bears on neutron-star cooling, where Urca processes are the dominant neutrino-emitting mechanisms.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/c987fe0a64ea6410</id>
 <title>The authors compute charged-current (anti)neutrino scattering cross sections on xenon-129 and xenon-131 with t</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3234898"/>
-<updated>2026-12-11T06:46:38+00:00</updated>
+<updated>2026-12-11T07:46:31+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. The authors compute charged-current (anti)neutrino scattering cross sections on xenon-129 and xenon-131 with the microscopic quasiparticle-phonon model, using G-matrix-based two-nucleon interactions and including meson-exchange contributions. No directly measured cross sections exist for these nuclei, so liquid-xenon detectors for dark matter and neutrino physics depend on such calculations.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/5b529bf04d83fd6f</id>
 <title>The paper revisits the high-precision measurement of the lithium-7 recoil peak after electron capture of beryl</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3232939"/>
-<updated>2026-12-11T06:46:38+00:00</updated>
+<updated>2026-12-11T07:46:31+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. The paper revisits the high-precision measurement of the lithium-7 recoil peak after electron capture of beryllium-7 by Smolsky et al., which has a width of FWHM = 6.7 eV (sigma_E = 2.9 eV). It uses the width to determine the spatial extent of the neutrino wave packet, which depends on the production mechanism and on decoherence. This links a laboratory measurement to a parameter that enters the coherence conditions of oscillations.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/88791b8bc57c4c54</id>
 <title>The paper proves that, for open two-flavour neutrino oscillations, every completely positive trace-preserving </title>
 <link rel="alternate" href="https://inspirehep.net/literature/3217753"/>
-<updated>2026-12-11T06:46:38+00:00</updated>
+<updated>2026-12-11T07:46:31+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. The paper proves that, for open two-flavour neutrino oscillations, every completely positive trace-preserving evolution covariant under rotations of the mass-coherence plane is blind to a Majorana phase. A rate anisotropy among the transverse decoherence rates can supply a phase reference, and then the finite-time dependence takes the form A(t) + B(t) cos 2(phi - alpha). It states under which environmental conditions decoherence could in principle reveal a Majorana phase.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/41ce723274262f51</id>
 <title>The authors study whether kiloton-scale detectors such as Hyper-Kamiokande can determine the primary cosmic-ra</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3220874"/>
-<updated>2026-12-11T06:46:38+00:00</updated>
+<updated>2026-12-11T07:46:31+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. The authors study whether kiloton-scale detectors such as Hyper-Kamiokande can determine the primary cosmic-ray spectrum from the atmospheric neutrino flux. They find that future detectors can distinguish between cosmic-ray models with high statistical significance, including uncertainties in neutrino cross sections and hadronic interactions. They also introduce a technique to reconstruct the primary spectrum. This would use the atmospheric neutrino flux as a full-sky, long-term cosmic-ray monitor.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/495eeb5773f4328a</id>
 <title>The paper derives exclusion limits on six anomaly-free U(1)_X dark photon models with kinetic and mass mixing,</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3211628"/>
-<updated>2026-12-11T06:46:38+00:00</updated>
+<updated>2026-12-11T07:46:31+01:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. The paper derives exclusion limits on six anomaly-free U(1)_X dark photon models with kinetic and mass mixing, using low-energy solar neutrino-electron elastic scattering data from PandaX-4T and XENONnT. The authors find that the strength of the limits correlates with the leptonic charge assignments of each model, and they also give model-independent limits for pure kinetic and pure mass mixing. It shows that dark matter detectors can constrain new neutrino-electron interactions.</summary>
 </entry>
 </feed>
