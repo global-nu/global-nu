@@ -5,8 +5,30 @@
 <subtitle>Neutrino and astroparticle preprints ranked by relevance, rebuilt every morning. Selected by keyword score; no model involved.</subtitle>
 <link rel="alternate" type="text/html" href="https://global-nu.org/digest.html"/>
 <link rel="self" type="application/atom+xml" href="https://global-nu.org/data/feeds/digest.atom"/>
-<updated>2026-12-10T00:00:00Z</updated>
+<updated>2026-12-11T00:00:00Z</updated>
 <author><name>global-nu.org, Bari group</name></author>
+<entry>
+<id>https://arxiv.org/abs/2612.18576</id>
+<title>To Precision PMNS Measurements and Beyond: the status and prospects of long-baseline neutrino oscillation experiments</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.18576"/>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>Stephen Dolan</name></author>
+<category term="hep-ex"/>
+<summary type="text">Accelerator-based long-baseline experiments now constrain most of the PMNS neutrino oscillation parameters at the few-percent level, leaving the CP-violating phase $δ_{CP}$ and the neutrino mass ordering as the principal unknowns. This contribution reviews the status of these measurements from T2K and NOvA, and their complementarity with reactor and atmospheric neutrino experiments, before turning to the prospects of Hyper-Kamiokande and DUNE. The physics motivating their precision goals is discussed, alongside the opportunity their statistics present to infer neutrino oscillation probabilities directly and thereby test the three-flavour neutrino mixing paradigm. The systematic uncertainties faced by this programme, dominated by neutrino interaction modelling, are also discussed.</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.18488</id>
+<title>Global fit analysis of neutrino oscillations in the JUNO era</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.18488"/>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>M. Beccaria</name></author>
+<author><name>D. V. Forero</name></author>
+<author><name>P. Martínez-Miravé et al.</name></author>
+<category term="hep-ph"/>
+<category term="astro-ph.CO"/>
+<category term="hep-ex"/>
+<summary type="text">We present a three-flavour global fit to neutrino oscillation data, updated as of December 2026. The solar analysis uses an updated state-of-the-art solar model. We include new reactor results from SNO+ and JUNO, with JUNO now giving most of the fit's sensitivity to $Δm^2_{21}$ and $θ_{12}$, as well as the final data releases of Daya Bay and RENO. We also update the long-baseline analyses of T2K, NOvA and MINOS, and include recent atmospheric data from IceCube DeepCore and Super-Kamiokande. We obtain improved determinations of $Δm^2_{21}$, $θ_{12}$, $θ_{13}$ and $|Δm^2_{31}|$. The data favour the second octant of $θ_{23}$, with the first octant disfavoured at only slightly above $1σ$ ($2σ$) for normal (inverted) ordering. The CP phase has its best fit at $δ= 1.08π$ ($1.54π$) for normal (inverted) ordering. Normal mass ordering is favoured over inverted ordering with $Δχ^2 = 14.1$, a nominal $3.8σ$. Adding JUNO data significantly strengthens this preference, because the determinations of the atmospheric mass splitting agree better for normal ordering.</summary>
+</entry>
 <entry>
 <id>https://arxiv.org/abs/2612.15304</id>
 <title>Long-Wavelength Oscillations in Muon-Neutrino Disappearance at DUNE</title>
@@ -18,6 +40,51 @@
 <category term="hep-ph"/>
 <category term="hep-ex"/>
 <summary type="text">With the advent of the Jiangmen Underground Neutrino Observatory (JUNO) and the upcoming Hyper-Kamiokande and the Deep Underground Neutrino Experiment (DUNE), neutrino oscillation physics is entering its precision era. In particular, we anticipate independent measurements of the parameters that define the different oscillation channels and allow mostly model-independent tests of the standard three-massive-active-neutrinos paradigm. The JUNO experiment, via precision measurements of $\barν_{e}$ disappearance, can independently measure the two oscillation frequencies and row-$e$ of the leptonic mixing matrix. We investigate how well precision measurements of $ν_μ$ disappearance at DUNE translate into independent measurements of the two oscillation frequencies and row-$μ$ of the leptonic mixing matrix. We find that, absent input from other experiments, DUNE is, practically, only sensitive to one oscillation frequency and one mixing parameter. Using information on the oscillation frequencies from reactor experiments, however, DUNE $ν_μ$ disappearance translates into a nontrivial measurement of $|U_{\mu2}|^2$ and allows for unique stress-tests of the standard paradigm.</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.17544</id>
+<title>Dark Matter Production during Pauli-Blocked Seesaw Cosmology</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.17544"/>
+<updated>2026-12-10T00:00:00Z</updated>
+<author><name>Catarina Cosme</name></author>
+<category term="hep-ph"/>
+<category term="astro-ph.CO"/>
+<summary type="text">We investigate heavy real-scalar Higgs-portal dark matter production during Pauli-blocked seesaw reheating, in which a scalar population transfers energy to the Standard Model through right-handed neutrinos (RHNs). Using a reheating background obtained from momentum-dependent kinetic equations including Pauli blocking, we consider thermal Higgs scatterings, collisions between energetic Higgs particles from RHN decays and thermal Higgs particles (primary hard-thermal production), and dark matter pair annihilations. The energetic Higgs population is modeled by a phenomenological continuous-energy-loss prescription. For $m_s=5\,\mathrm{TeV}$ and $T_{\max}\simeq526\,\mathrm{GeV}$, the observed relic abundance admits low- and high-coupling solutions, corresponding to freeze-in and freeze-out during reheating within our reduced kinetic description. Primary hard-thermal production shifts the required couplings and extends the viable mass range, with solutions up to $m_s=10\,\mathrm{TeV}$ for $κ=10^{-3}$, the largest mass investigated. The high-coupling branch is potentially testable: LZ 2025 already excludes part of the lower-mass region, while the $5\,\mathrm{TeV}$ benchmark predicts …</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.18178</id>
+<title>Effect of different formalisms in neutrino decoherence</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.18178"/>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>Monojit Ghosh</name></author>
+<author><name>Rudra Majhi</name></author>
+<author><name>Koushik Pal et al.</name></author>
+<category term="hep-ph"/>
+<summary type="text">In this proceedings, we discuss two formalisms of quantum decoherence in neutrino oscillation within the open quantum system approach. In Formalism-A, the decoherence matrix is taken to be diagonal in the matter mass eigenstate basis, whereas in Formalism-B, it is diagonal in the vacuum mass eigenstate basis and is rotated to the matter mass basis via a unitary transformation. We compare the two formalisms in the context of the future long-baseline experiments DUNE and P2SO. We find that the two formalisms give identical probabilities in vacuum when the decoherence parameter $Γ$ is small, but they differ significantly in presence of matter. As a consequence, the bounds on $Γ$ as well as the sensitivities to mass ordering, octant of $θ_{23}$ and CP violation depend on the choice of the formalism.</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.18656</id>
+<title>Distinct signatures of axion-like particles at neutrino experiments</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.18656"/>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>Zuowei Liu</name></author>
+<author><name>Jindong Lyu</name></author>
+<author><name>Ningqiang Song</name></author>
+<category term="hep-ph"/>
+<summary type="text">We demonstrate that large-scale neutrino experiments, in particular liquid-argon time projection chambers (LArTPCs) can be repurposed for searches for new physics beyond the Standard Model. With flavor-violating interactions, axion-like particles (ALPs) can be resonantly produced when muons from the atmosphere collide with electrons in LArTPCs, which produce distinct displaced-vertex-like signatures. We present a comprehensive calculation of the cross section including the tree-level coalescence process, the soft-plus-virtual correction and the radiative hard photon emission above the detection threshold. We find that the existing ICARUS data can already probe the ALP coupling more than one order of magnitude below the existing constraints for ALPs heavier than muon. Although the sensitivity from DUNE is suppressed due to overburden, a DUNE-size experiment operating near the surface will significantly improve the sensitivity to ALPs.</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.18654</id>
+<title>Radiative corrections favor light neutrino masses</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.18654"/>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>Diego Buccio</name></author>
+<author><name>Astrid Eichhorn</name></author>
+<author><name>Zois Gyftopoulos et al.</name></author>
+<category term="hep-ph"/>
+<category term="gr-qc"/>
+<category term="hep-th"/>
+<summary type="text">In a setting in which neutrinos are purely Dirac and the mass differences between them are fixed to the observed values, we find that the absolute neutrino mass scale is bounded from above. Radiative corrections drive the electron neutrino mass towards an attractor from above. At the resulting upper bound, the observed configuration of neutrino mixing angles does not constitute an attractor. To suppress radiative corrections that would drive the neutrino mixing angles towards zero and outside of the 95\% confidence interval of experimental values, it has to hold that $m_{ν_e}&lt; 0.55\, \rm eV$ under the assumption of no new physics below the Planck scale. This bound becomes significantly sharper in the asymptotically safe Standard Model, which unifies the Standard Model with quantum gravity. In this setting, which also prohibits neutrinoless double beta decay, we obtain the testable prediction that $m_{ν_e} &lt; 0.25 \, \rm eV$.</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2612.16569</id>
@@ -52,16 +119,6 @@
 <summary type="text">Quantifying the particle mass of dark matter (DM) that primarily interacts with the neutrino sector presents a significant experimental obstacle, since astrophysical and cosmological investigations only limit cumulative scattering rates, while colliders or nuclear-recoil experiments are oblivious to neutrinophilic dark sectors. We formulate the general theorem of gravitational thermodynamics: any celestial entity in hydrostatic equilibrium functions as a Boltzmann-weighted gravitational mass spectrometer, trapping asymmetric dark matter within an isothermal Gaussian core, where the scale height $\rth\propto\sqrt{T_c/(ρ_c\mchi)}$ is exclusively determined by the dark matter particle mass $\mchi$. When linked to active neutrinos through a light mediator, this core-bound group produces a localized matter potential that creates a mass-dependent zenith-angle interference horizon $\thedge\approx\arcsin(\rth/\Rearth)$ for multi-GeV atmospheric neutrinos passing through the geocenter. Employing continuous geophysical Earth models, an anomaly-free $U(1)_{L_μ-L_τ}$ benchmark aligned with early-Universe cosmology, and topology-resolved detector simulations that account for non-Gaussian …</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2612.10002</id>
-<title>Probing reheating temperature in non-thermal leptogenesis from inflaton decay</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.10002"/>
-<updated>2026-12-06T00:00:00Z</updated>
-<author><name>Xinyi Zhang</name></author>
-<category term="hep-ph"/>
-<category term="astro-ph.CO"/>
-<summary type="text">Non-thermal leptogenesis via direct inflaton couplings to right-handed neutrinos (RHNs) naturally connects inflation, baryogenesis, and neutrino physics, offering a minimal framework for describing the early history of the universe. In this work, we extend our previous studies to include contributions from all three generations of RHNs, as is generally necessary in the absence of significant washout. We systematically classify the possible decay scenarios, analyze the corresponding cosmological evolution, and derive analytical expressions for the resulting baryon yields. We demonstrate that compatibility with neutrino oscillation data excludes both the fully delayed-decay scenario and the mixed-decay scenario involving two delayed RHNs and one promptly decaying RHN, even before requiring agreement with the observed baryon yield. For the remaining viable scenarios, we determine the allowed ranges of the reheating temperature through numerical optimization and identify the physical constraints governing their boundaries. We find substantial differences in the viable parameter space compared with the single-generation treatment, highlighting the importance of accounting for …</summary>
-</entry>
-<entry>
 <id>https://arxiv.org/abs/2612.12005</id>
 <title>Radiative (P)reheating and Non-thermal Leptogenesis</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.12005"/>
@@ -74,15 +131,15 @@
 <summary type="text">We study reheating and leptogenesis in a minimal scenario in which an inflaton with a quartic attractor potential couples to the visible sector only through a Yukawa interaction with right-handed neutrinos (RHNs). The direct decay of the inflaton into RHNs can lead to successful non-thermal leptogenesis, largely independent of the details of reheating. We find however that the observed asymmetry is recovered in the non-perturbative regime for RHN production, where Pauli blocking can suppress it by up to three orders of magnitude relative to the Boltzmann estimate. The same inflaton coupling, together with the neutrino Yukawa interaction responsible for light-neutrino masses, further induces at one loop the decay of the inflaton into Higgs bosons. We show that this bosonic channel reheats the universe well above the electroweak scale, with $T_{\rm reh}\sim 10^{7}-10^{9}\,{\rm GeV}$ for RHN masses $M_N=10^{12}\,{\rm GeV}$, even after the inflaton has fragmented, as we verify by combining lattice simulations with a perturbative description of the decays. Finally, we show that the loop-induced, inflaton-dependent Higgs mass can drive a parametric resonance of the Higgs field (a …</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2612.11475</id>
-<title>Dark matter as an isopartner of normal matter</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.11475"/>
-<updated>2026-12-07T00:00:00Z</updated>
-<author><name>Chems eddine Merabet</name></author>
-<author><name>Nabil Baouche</name></author>
-<author><name>Amine Ahriche et al.</name></author>
+<id>https://arxiv.org/abs/2612.17529</id>
+<title>Neutrino Flavor Refraction From Virtual Beta Processes</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.17529"/>
+<updated>2026-12-10T00:00:00Z</updated>
+<author><name>Damiano F. G. Fiorillo</name></author>
+<author><name>Georg G. Raffelt</name></author>
 <category term="hep-ph"/>
-<summary type="text">According to weak isospin symmetry, each fermion belongs to a left-handed doublet, whereas the corresponding right-handed fermions are singlets. We propose a new isospin symmetry, denoted by $SU(2)_{H}$, under which each right-handed fermion is paired with a new isopartner that may belong to the dark sector. We demonstrate that $SU(2)_H$ unifies dark matter and ordinary matter within common multiplets, thereby extending the ordinary matter sector to include a dark sector. We assume that each new dark-sector particle carries a dark charge $D=\pm 1$, while ordinary standard model fields carry $D=0$. Since $D$ neither commutes nor closes algebraically with the $SU(2)_{H}$ generators, the gauge structure requires an additional Abelian charge, which we call the superdark charge. After gauge symmetry breaking, a residual dark parity, $P_{D}=(-1)^{D}$, remains conserved and stabilizes a dark matter candidate. Furthermore, the framework accommodates small neutrino masses via an inverse seesaw mechanism once sterile fermions are included. We analyze the gauge-boson sector, taking kinetic mixing into account, and diagonalize the scalar sector. Finally, we constrain the model using precision …</summary>
+<category term="astro-ph.HE"/>
+<summary type="text">Slow neutrino flavor instabilities require energy-dependent flavor splittings, provided by neutrino masses through $ω_E=Δm^2/2E$ and by the nonlocal refractive shift $δ_E$ from the finite $W$-boson mass. We identify another such CP-even contribution from forward scattering through virtual beta processes $ν_\ell n\to\ell^-p\toν_\ell n$ and $\overlineν_\ell p\to\ell^+n\to\overlineν_\ell p$. This contribution, traditionally neglected due to its loop suppression relative to $δ_E$, is enhanced by the large baryon density and the high energy of the virtual states, yielding $ν_e$-$ν_τ$ splittings that can exceed both $ω_E$ and $δ_E$ near a supernova neutrinosphere. It represents the previously neglected energy-dependent part of the $WW$ box contribution, whose energy-independent part dominates the familiar CP-odd $ν_μ$-$ν_τ$ radiative splitting.</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2612.13571</id>
@@ -96,17 +153,39 @@
 <summary type="text">Galaxy clusters stand out as natural laboratories for studying the acceleration and propagation of high-energy cosmic rays. These environments host large-scale shocks and turbulence capable of accelerating cosmic rays to very high energies, while their size and magnetic fields can confine these particles for long periods. This confinement allows cosmic rays to interact with the intracluster gas and produce high-energy neutrinos and gamma rays. In this work, we numerically investigate the diffusive transport of cosmic rays in galaxy clusters with different dynamical states and compare two spatial distributions of sources: a central source and sources distributed in proportion to the baryon density of the intracluster medium. We find that, for the same total injected cosmic-ray luminosity, the central-source configuration produces a differential neutrino flux approximately four times that of the extended-source configuration within the same environment. The projected intensity maps and angular distributions of the flux further show that configurations with comparable production levels can nevertheless exhibit distinct spatial distributions. Among the systems with extended sources …</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2612.11083</id>
-<title>RockCube: A meter-scale natural observatory for ultra-high-energy neutrinos with billion-year exposure</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.11083"/>
-<updated>2026-12-07T00:00:00Z</updated>
-<author><name>Jinhong Shen</name></author>
-<author><name>Leyun Gao</name></author>
-<author><name>Youpeng Wu et al.</name></author>
+<id>https://arxiv.org/abs/2612.18856</id>
+<title>Toward Closing the Turner Window and the Cosmological Triangle with Reactor Axions</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.18856"/>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>Haotian Li</name></author>
+<author><name>Zuowei Liu</name></author>
+<author><name>Ningqiang Song</name></author>
 <category term="hep-ph"/>
-<category term="astro-ph.HE"/>
+<summary type="text">Nuclear reactors provide intense, controlled sources of MeV-scale axions that freely escape the core even at large couplings. We present a comprehensive study of reactor axions produced and detected solely through hadronic axion-nucleon interactions, overcoming the trapping barrier that limits astrophysical probes. Using nuclear shell-model calculations, we evaluate previously unexplored $^{11}\mathrm{B}^*$ deexcitation axion lines. Employing Bugey-5 heavy-water data via axion dissociation with these lines closes the entire remaining Turner window above SNO for pure proton coupling. Mapped onto the axion-photon plane, this bound yields a cosmology-independent exclusion of the cosmological triangle for KSVZ and nearly all DFSZ benchmarks. We also derive the first consistent nonrelativistic cross section for inverse Compton-like scattering $a+A\to A+γ$. Applied to NEON and TEXONO data with full simulations, it sets the leading laboratory limits for $m_a\gtrsim 30$~keV, excluding $|C_{aN}|\gtrsim 0.07$--$0.1$~GeV$^{-1}$ up to $m_a\lesssim 4.45$~MeV for isoscalar coupling, while resonant absorption on $^7\mathrm{Li}$ and $^{11}\mathrm{B}$ in SoLid can push sensitivity down to …</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.18558</id>
+<title>Measurement of the neutrino-nucleon cross section across four decades in energy with IceCube</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.18558"/>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>R. Abbasi</name></author>
+<author><name>M. Ackermann</name></author>
+<author><name>J. Adams et al.</name></author>
 <category term="hep-ex"/>
-<summary type="text">Minerals can preserve damage from nuclear recoils over geological timescales. Previous paleo-detector studies have explored using these records to search for dark matter and reconstruct past atmospheric neutrino fluxes. We introduce RockCube, a new paleo-detector concept for identifying individual cosmic electron-antineutrino interactions in ancient rocks. Its defining idea is to use the spatial correlation among nuclear recoils from a single Glashow resonance shower as the event signature. In simulations using halite as a benchmark, these recoils form an elongated distribution concentrated near the shower axis. The recoil pattern provides a basis for experimental tests of whether preserved tracks can reveal individual Glashow resonance events in the geological record.</summary>
+<category term="astro-ph.HE"/>
+<category term="hep-ph"/>
+<summary type="text">High-energy neutrinos are attenuated by the Earth in proportion to their interaction cross section, making our planet a natural laboratory for probing neutrino-nucleon scattering. We present a measurement of the averaged neutrino/antineutrino-nucleon deep-inelastic scattering cross section from 750 GeV to 10 PeV using 10 years of IceCube data. Our result connects measurements at accelerators and high-energy neutrino observatories using a sample of both atmospheric and astrophysical neutrinos. By combining (statistically independent) track-like and shower-like event selections, we achieve sub-10% precision up to 200 TeV and leading constraints up to 10 PeV.</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.18245</id>
+<title>Boosted Dark Matter Across The Cosmic Ray Energy Spectrum</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.18245"/>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>David Alonso-González</name></author>
+<author><name>David Cerdeño</name></author>
+<author><name>Alejandro Ibarra et al.</name></author>
+<category term="hep-ph"/>
+<summary type="text">Cosmic rays can transfer part of their energy to dark matter (DM) particles, producing a boosted component that can be detected in experiments otherwise insensitive to light DM. In this work, we investigate the production of boosted DM across the cosmic ray energy spectrum, from Galactic cosmic rays at lower energies to ultra-high-energy cosmic rays (UHECRs) of extragalactic origin. In our calculation, we account for the loss of coherence in DM-nucleus scattering, both in the production of boosted DM and in its propagation through the Earth. We derive constraints on the spin-independent DM-proton scattering cross section from XENONnT and MiniBooNE, as well as projected sensitivities for XLZD and DUNE. We find that the sensitivity of the experiments considered is largely determined by the Galactic contribution, although the extragalactic contribution can be non-negligible in some instances.</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2612.17079</id>
@@ -223,27 +302,16 @@
 <summary type="text">Phenomenological analyses of the CONUS+ run~2 measurement of coherent elastic neutrino-nucleus scattering (CE$ν$NS) are presented, using a Gaussian likelihood with a covariance matrix that includes statistical, normalization, quenching, energy calibration, and correlated background-shape uncertainties. With a reactor-on exposure four times larger than that of run~1 and reduced systematic uncertainties, the run~2 data yield more precise determinations and more stringent constraints for all the scenarios considered. The weak mixing angle is determined as $\sin^{2}θ_{W} = 0.224^{+0.023}_{-0.022}$, in agreement with the CONUS+ collaboration and with the low-energy SM prediction. For the electron neutrino magnetic moment, 90\% C.L. limits of $μ_ν &lt; 2.28\times10^{-10}\,μ_{B}$ are obtained from CE$ν$NS alone and $μ_ν &lt; 7.8\times10^{-11}\,μ_{B}$ when elastic neutrino-electron scattering (E$ν$ES) is included. With CE$ν$NS and E$ν$ES, the millicharge is bounded to $-1.57\times10^{-12} &lt; Q_{ee}/e &lt; 1.71\times10^{-12}$, and the charge radius is constrained to $\langle r^{2}_{ν_{e}}\rangle \in [-54.06,\ -47.88] \cup [-4.99,\ 1.08]\times10^{-32}$~cm$^{2}$. The allowed regions for vector …</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2612.10290</id>
-<title>Exclusive charged-pion production in neutrino scattering as a probe of gluon GTMDs</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.10290"/>
-<updated>2026-12-07T00:00:00Z</updated>
-<author><name>Shuo Lin</name></author>
-<author><name>Duxin Zheng</name></author>
-<category term="hep-ph"/>
-<summary type="text">We investigate gluon generalized transverse-momentum-dependent distributions (GTMDs) in the hard exclusive charged-current process $νp\to \ell^-π^+p'$. Focusing on the gluon channel, we derive the weak-boson helicity amplitudes for both longitudinal and transverse polarizations within the framework of collinear twist-three factorization. The resulting amplitudes are expressed in terms of gluon GTMDs and their transverse-momentum moments. Of particular interest are $F^g_{1,4}$ and $G^g_{1,1}$, whose appropriate moments are related to gluon canonical orbital angular momentum and gluon spin-orbit correlations, respectively. We further obtain the azimuthal decomposition of the differential cross section for fixed proton helicities, including interference between different weak-boson helicity states. The GTMD combinations containing $F^g_{1,4}$ and $G^g_{1,1}$ enter both quadratically in the purely transverse contributions and linearly through longitudinal--transverse interference. Our results highlight the potential of exclusive neutrino pion production for probing gluon GTMDs through polarization and azimuthal observables.</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.10281</id>
-<title>Simulation of Single-Pion Production Reactions Using the ANL-Osaka DCC Model in the NEUT Neutrino Event Generator</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.10281"/>
-<updated>2026-12-07T00:00:00Z</updated>
-<author><name>Seisho Abe</name></author>
-<author><name>Yoshinari Hayato</name></author>
-<author><name>Toru Sato</name></author>
-<category term="hep-ex"/>
-<category term="hep-ph"/>
-<category term="hep-th"/>
-<summary type="text">Three key improvements have been implemented in the ANL-Osaka Dynamical Coupled-Channel (DCC) model for single-pion production (SPP) within the NEUT neutrino event generator. First, the invariant-mass upper limit is adjusted to $W=2.0\,\mathrm{GeV}$ to ensure a consistent transition to deep inelastic scattering. Second, the Adler frame effect is incorporated to enable a full simulation of pion and nucleon kinematics in SPP. Finally, binding energy effects are introduced to improve the description of interactions on nuclear targets. These updates significantly enhance the physical accuracy of SPP simulations in NEUT, offering a substantial advancement over the legacy Rein--Sehgal model for precision physics analyses.</summary>
+<id>https://arxiv.org/abs/2612.18947</id>
+<title>Evidence for the First GeV Gamma-ray Signal from a Thermonuclear Supernova</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.18947"/>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>Milena Crnogorčević</name></author>
+<author><name>Ariel Goobar</name></author>
+<author><name>Tim Linden</name></author>
+<category term="astro-ph.HE"/>
+<category term="astro-ph.SR"/>
+<summary type="text">Type Ia supernovae that interact with dense circumstellar material (SNe Ia-CSM) can drive fast shocks into dense gas. Such collisions could efficiently produce $γ$-rays. However, GeV emission has not yet been observed from a thermonuclear supernova. Using 154 days of Fermi-LAT data, we search for $γ$-rays from SN 2026sqf, the closest observed SN Ia-CSM (19 Mpc), in the starburst galaxy NGC 3310. We find a hard $γ$-ray excess at the supernova position that appears only after its discovery, with a local significance of $3.8σ$ above 1 GeV. Optimizing the time window and energy threshold, and correcting for the resulting trials factor, yields an estimated post-trial significance of $\approx3.7σ$. The photon arrival times within these 154 days are consistent with a constant source, but 17.9 years of pre-discovery data at the same position limit any constant emission above 5 GeV to less than 4% of the post-discovery flux. The same search applied to 42 non-overlapping pre-discovery intervals of equal length reaches at most half the observed test statistic obtained for SN 2026sqf. Assuming a hadronic origin for the excess, the $γ$-ray luminosity requires $\gtrsim5\%$ of the shock power to …</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2612.17194</id>
@@ -302,14 +370,27 @@
 <summary type="text">Mirror-matter theories extend the Standard Model with a hidden sector of particles and have been proposed to address open problems such as the nature of dark matter and the matter--antimatter asymmetry. In one phenomenological model, proposed also to explain the neutron-lifetime anomaly, ordinary and mirror neutrons mix with a mass-eigenstate splitting of a few $μ$eV. Detecting $n \leftrightarrow n'$ conversion through static-field resonance would then require fields of order $100\,\mathrm{T}$, far above the fields used in existing searches. We derive the Rabi resonance condition for the two-level $n$-$n'$ system driven by an oscillatory magnetic field and show that resonance occurs at GHz frequencies set by the mass splitting, so that millitesla-scale fields can produce substantial conversion. Building on existing ultracold-neutron (UCN) storage experiments and birdcage (BC) resonators, we propose an experiment in which the much larger lifetime anomalies can be measured as the driving frequency is scanned. For the geometry considered here, Monte Carlo simulations of neutron trajectories and $n$-$n'$ evolution predict a resonant reduction of over 100 seconds in the apparent …</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2612.10567</id>
-<title>From Detector Calibration to Discovery Calibration in Liquid-Xenon Astroparticle Experiments</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.10567"/>
-<updated>2026-12-07T00:00:00Z</updated>
-<author><name>Shengchao Li</name></author>
-<author><name>Juehang Qin</name></author>
-<category term="hep-ex"/>
-<summary type="text">Liquid-xenon time projection chambers now target light dark matter, solar $^8$B coherent neutrino scattering, and precision solar-neutrino measurements within the same detector. Their discovery reach increasingly depends on calibration that covers the signal region in the analysis observables and on propagating calibration uncertainties into the final inference. This Perspective examines three linked challenges: the sub-keV to few-keV nuclear-recoil response relevant to $^8$B neutrinos and light WIMPs; low-energy electronic-recoil response and radon-chain backgrounds relevant to pp neutrinos; and high-dimensional forward models connecting energy depositions to reconstructed observables. Recent neutron, internal-source, and radon-chain measurements illustrate how response, efficiency, and background constraints must be inferred jointly. We believe that with the increased number of science targets, it is crucial for calibration to target the science goals being pursued. We organize discovery calibration around three established tests: coverage of the signal region, propagation of calibration uncertainties to the physics parameter of interest, and validation beyond the fitted …</summary>
+<id>https://arxiv.org/abs/2612.18570</id>
+<title>Constraining the Inner Galactic Dark Matter Density Profile with the Cherenkov Telescope Array Observatory</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.18570"/>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>Jaume Zuriaga-Puig</name></author>
+<author><name>Viviana Gammaldi</name></author>
+<author><name>Judit Pérez-Romero et al.</name></author>
+<category term="astro-ph.HE"/>
+<category term="astro-ph.GA"/>
+<summary type="text">The Galactic Center (GC) is one of the preferred targets in the search for gamma-ray signals of thermal dark matter (DM) due to its proximity and high DM content. GC observations yield the strongest constraints for well-known DM models, such as Weakly Interacting Massive Particles (WIMPs) and a possible fit for a multi-TeV WIMP candidate. In this context, the forthcoming Cherenkov Telescope Array Observatory (CTAO) will improve the sensitivity to DM signals in the TeV regime, thanks to both its expected angular resolution and flux sensitivity. In this work, we focus on a wide range of cuspy and spiked DM density profile distributions, including state-of-the-art modeling of the GC astrophysical emission, to estimate the expected sensitivity of the CTAO to a DM annihilation signal within the inner $3.5^\circ$ of the GC. Based on the previous GC CTA Consortium paper (arXiv:2007.16129), we first update the detection prospects and projected upper limits on the annihilation cross-section, showing that the projected constraints are expected to rule out the thermal relic cross-section from $\sim 100$ GeV to $\sim 40$ TeV for NFW or Einasto profiles. Secondly, we present a novel approach …</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.17622</id>
+<title>Bayesian evidence and constraints on fermionic dark matter in ultramassive faint blue white dwarfs</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.17622"/>
+<updated>2026-12-10T00:00:00Z</updated>
+<author><name>E. H. Rodrigues</name></author>
+<author><name>I. A. Lacerda</name></author>
+<author><name>Geanderson A. Carvalho et al.</name></author>
+<category term="astro-ph.HE"/>
+<summary type="text">Faint blue white dwarfs (FBWDs) include ultramassive and unusually compact objects. Because an admixed dark matter (DM) component makes a white dwarf more compact and raises its surface gravity at fixed mass, we test whether six FBWDs are compatible with such a component. We adopt a general-relativistic two-fluid model composed of conventional baryonic matter and non-interacting fermionic DM particles with a mass of 1 GeV/$c^2$, coupled only through gravity. Using Bayesian inference, we confront this model with the Gaia-based masses and surface gravities of the six stars, constrain the DM mass fraction, and compare the two-fluid scenario against a purely baryonic model. The 95% upper limits on the DM mass fraction range from 1.88% to 7.92%. They arise mainly because each percent of DM lowers the maximum mass by about 0.044 $M_\odot$, so that larger fractions become increasingly incompatible with the observed masses of 1.24-1.38 $M_\odot$. The Bayes factors favor the purely baryonic model for all six stars, but only through the Occam penalty: both models fit the data equally well, so this preference depends on the prior range adopted for the DM fraction. Our findings should …</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2612.16827</id>
@@ -379,6 +460,18 @@
 <summary type="text">The QCD axion provides an elegant solution to the strong CP problem while simultaneously offering a well-motivated dark matter candidate. While the canonical QCD axion is a compelling experimental target, its strict mass-coupling relation heavily restricts its visible signatures at accelerator experiments. This review provides a survey of heavier axions and generic axion-like-particles (ALPs), exploring scenarios in which the axion mass is decoupled from its decay constant through additional confining dynamics, thereby opening new viable parameter space in the MeV-GeV range. Grounded in the Effective Field Theory (EFT) framework, we review the matching of ultraviolet flavor-changing and flavor-diagonal interactions onto the low-energy chiral Lagrangian. We survey the key observables across intensity-frontier facilities, including rare decays of pions, kaons, and B-mesons, radiative bottomonium transitions, continuum e^+e^- production, lepton-flavor-violating decays, and fixed-target experiments. We also discuss astrophysical constraints, with particular emphasis on core-collapse supernovae. This review highlights the synergy between complementary decay modes, astrophysical bounds …</summary>
 </entry>
 <entry>
+<id>https://arxiv.org/abs/2612.18775</id>
+<title>Observation of PeV-scale cosmic rays with the EUSO-SPB2 Cherenkov Telescope</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.18775"/>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>J. H. Adams</name></author>
+<author><name>D. Allard</name></author>
+<author><name>P. Alldredge et al.</name></author>
+<category term="astro-ph.HE"/>
+<category term="astro-ph.IM"/>
+<summary type="text">The science goals of the Extreme Universe Space Observatory on a Super Pressure Balloon 2 (EUSO-SPB2) are to search for upward-moving extensive air showers sourced from tau-neutrino interactions in the Earth and to demonstrate the detection of cosmic-ray extensive air showers (EAS) from a near-space environment. We focus here on the detection of beamed Cherenkov light from cosmic-ray EAS using the first silicon-photomultiplier (SiPM) Cherenkov camera flown on a scientific balloon. We demonstrate this new technique to measure EAS at the PeV energy scale using devices suitable for future space missions such as Terzina and the Probe of Extreme Multi-Messenger Astrophysics (POEMMA). EUSO-SPB2 was launched from Wanaka, New Zealand, in May 2023 and was terminated unexpectedly after less than 37 hours. Near the end of the flight, at 22 km altitude, the Cherenkov Telescope was pointed above the Earth's limb and accumulated about 33 min of live time. An end-to-end simulation of 9.17 x 10^6 throws of cosmic-ray EAS gave an estimated effective aperture of 0.52 +/- 0.03 km^2 sr at 100 PeV. The weighted mean of the published all-particle cosmic-ray spectra at this aperture yields an …</summary>
+</entry>
+<entry>
 <id>https://arxiv.org/abs/2612.16708</id>
 <title>Gravitational manoeuvre of dark matter: A universal modification of the Galactic velocity distribution</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.16708"/>
@@ -416,13 +509,53 @@
 <summary type="text">We present a mock analysis of the diffuse gamma-ray background (DGRB) using neural posterior estimation (NPE), a form of simulation-based inference. The aim is to separate the contribution of unresolved point sources, here dark matter annihilation in Milky Way subhalos, from Poisson-distributed emission, including when the two have similar spectra. To generate the simulated data used to train and test the networks, we introduce AEGIS, the Astrophysical Event Generator for Integration with Simulation-based inference. Using histograms of the photon counts in pixels, binned in energy, NPE recovers the input parameters, and its credible regions have coverage consistent with the expected levels. Energy information reduces the posterior widths by a factor of about 3 when the dark matter and background spectra differ, and by more than 20% when they are similar. In the latter case, a previous analysis using approximate Bayesian computation (ABC) found no improvement from adding energy information. When the dark matter mass is also inferred, NPE constrains the dark matter normalization and mass about 6 times more tightly than ABC did for a similar mock setup.</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2612.11665</id>
-<title>Intrinsic Rates of Gamma-Ray Bursts</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.11665"/>
-<updated>2026-12-07T00:00:00Z</updated>
-<author><name>Eric Burns</name></author>
-<category term="astro-ph.HE"/>
-<summary type="text">Gamma-ray bursts (GRBs) are the most luminous events in the universe. Study of these extreme events has advanced our understanding of gravity, particle acceleration, dense matter, stellar evolution, and the origin of heavy elements. We utilize a holistic approach to calculate the range of local on-axis rates of GRB subpopulations. Forward models are normalized to the Fermi-GBM flux distributions, and are kept only if they also match samples of redshifts, luminosities, and peak energies, and respect the rates of supernovae and neutron star mergers measured by other surveys. Above $5\times10^{49}$ erg s$^{-1}$ we find local volumetric rates of 0.045--0.56 Gpc$^{-3}$ yr$^{-1}$ for collapsars, 0.017--0.89 Gpc$^{-3}$ yr$^{-1}$ for merger-origin long GRBs, and 0.34--4.5 Gpc$^{-3}$ yr$^{-1}$ for short GRBs from neutron star mergers. The total rates, including low-luminosity events, are far less certain. For collapsars this is 1.9--290 Gpc$^{-3}$ yr$^{-1}$ above $5\times10^{46}$ erg s$^{-1}$, limited by the small sample of nearby faint bursts, and for short GRBs the upper end is set only by the gravitational-wave merger rate. We also provide rates of ultra-long GRBs and magnetar giant …</summary>
+<id>https://arxiv.org/abs/2612.18865</id>
+<title>Milli-lensing and Cold Dark Matter (TNG) Subhaloes. II. Application to the "Dragon Arc" transient images</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.18865"/>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>Evencio Mediavilla</name></author>
+<author><name>Felix M. Heinze</name></author>
+<author><name>Giulia Despali et al.</name></author>
+<category term="astro-ph.CO"/>
+<category term="astro-ph.GA"/>
+<summary type="text">The existence of subhaloes and their properties are crucial predictions of cosmological models. Gravitational milli-lensing can allow the detection and study of a population of subhaloes. Previous studies of the distribution of transient-image offsets relative to the critical curve in the Dragon Arc have reported inconsistencies with the hypothesis of micro- or milli-lensing by stars or Cold Dark Matter (CDM) subhaloes in the lens cluster, Abell 370. Those studies, however, are based on analytical subhalo density profiles of low lensing efficiency. We demonstrate that numerical density profiles inferred from cosmological simulations can be compact enough to produce observable effects in the Dragon Arc. Here we combine numerical IllustrisTNG subhalo mass profiles with high S/N probability distributions of magnification derived from microlensing magnification maps, to study the hypothesis of milli-lensing by subhaloes in the lens cluster. We find that CDM subhaloes spanning a range of compactness, stars in the cluster, or a mixed population of both can reproduce the overall skewness and width of the observed distribution of transient-image offsets from the critical curve. We …</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.18810</id>
+<title>A high-sensitivity Radon Monitoring Ensemble (RaMEn) for fabrication of next-generation dark matter detectors</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.18810"/>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>Zachary Kronlage</name></author>
+<author><name>Astrid Anker</name></author>
+<author><name>Brian Mong</name></author>
+<category term="physics.ins-det"/>
+<category term="hep-ex"/>
+<summary type="text">As dark matter detector sensitivity improves there is an increasing necessity to minimize unwanted radioactive backgrounds. A non-negligible source of radioactive background in these experiments comes from radon progeny plating out on detector surfaces, so detector components are often constructed in radon-reduced cleanrooms. Existing commercial instruments are primarily designed to measure radon in air for high-radon environments as regulated by the US-EPA. This work presents the Radon Monitoring Ensemble (RaMEn), a portable, inexpensive and ultra-sensitive instrument for monitoring airborne radon at low levels found in radon-suppressed cleanrooms. Ultimately, the RaMEn (with a designed sensitivity on the order of 0.1 Bq/$\text{m}^3$) is intended to serve as a piece in a pipeline of next-generation detector tools that will contribute to ongoing efforts to improve sensitivity in fundamental physics experiments.</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.18235</id>
+<title>Towards Viable QCD Axions in Free Fermionic Heterotic String Models</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.18235"/>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>Eman Basaad</name></author>
+<author><name>Luke A. Detraux</name></author>
+<author><name>Alon E. Faraggi</name></author>
+<category term="hep-th"/>
+<category term="hep-ph"/>
+<summary type="text">We investigate three classes of axions arising in Standard--like heterotic string models constructed within the free fermionic formulation and assess their viability as Peccei--Quinn axion candidates. The model--independent axion has a decay constant set by the string scale, typically several orders of magnitude above the phenomenologically preferred range. Our analysis of the FNY model shows that axions associated with anomalous gauge symmetries have decay constants determined by the high Fayet--Iliopoulos symmetry-breaking scale, while those arising from global symmetries may acquire substantial non-perturbative masses through hidden-sector gauge dynamics. Motivated by these limitations, we classify the allowed non-enhanced hidden-sector gauge groups and present a model with hidden gauge symmetry $SU(2)_H^4 \times U(1)^4$. In this model, we identify a candidate Peccei--Quinn symmetry with vanishing mixed anomalies involving the hidden non-Abelian gauge factors, potentially mitigating harmful, non-perturbative contributions to the axion potential from hidden-sector gauge dynamics. We further identify a gauge-neutral scalar charged under a residual global $U(1)$ symmetry …</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.17819</id>
+<title>Dark Matter Polytonality: Signatures of Fractional Self-Interacting Dark Matter on Halo Structure</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.17819"/>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>Shahed Shayan Arani</name></author>
+<author><name>Sandip Roy</name></author>
+<author><name>Ethan O. Nadler</name></author>
+<category term="astro-ph.CO"/>
+<category term="astro-ph.GA"/>
+<category term="hep-ph"/>
+<summary type="text">Many dark matter (DM) theories allow for non-gravitational interactions between DM particles. Such self-interacting dark matter (SIDM) models are a compelling alternative to collisionless, cold dark matter (CDM). SIDM models are typically characterized by a cross section per unit mass $σ/m$, which determines whether inner DM halos thermalize into constant-density cores or retain CDM-like cusps. However, theories of multi-component dark sectors motivate a more general formulation. Here, we propose that a fraction $f_{\rm SIDM}$ of the DM self-interacts appreciably on halo scales, while the remainder is collisionless; we refer to this scenario as fractional self-interacting dark matter (fSIDM). We study the case where the SIDM &amp; CDM species do not appreciably interact with each other and the SIDM component remains in the core-forming phase of gravothermal evolution. We derive the Jeans equation governing fSIDM systems, accounting for the adiabatic gravitational backreaction between the SIDM &amp; CDM components. We validate our predictions against novel two-species $N$-body simulations run with GIZMO, finding that halo density and velocity dispersion profiles agree at the $\lesssim …</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2612.17281</id>
@@ -682,73 +815,17 @@
 <summary type="text">A photon loop formed by strongly lensed images can link a cosmic axion string and acquire an achromatic polarization difference set by the electromagnetic anomaly of the axion. We show that a static differential offset exactly mimics this signal in a double, while a quad can test the restricted image patterns of a locally straight string. Even in a quad, a single anomalous image can mimic a string. We develop a broadband Stokes analysis and a survey test for a common rotation quantum. For CLASS B$1608+656$, conditional on a crossing, our forecast at $1008$~h on source gives $50\%$ detection efficiency at anomaly coefficient $1.18$ for an ordered 1-pc polarized region, rising to $23.3$ for a strongly tangled region of the same width. In the most sensitive of three $10^{5}$-h survey designs at anomaly coefficient $2.49$, $50\%$ power requires a benchmark string density of about $7700$ Hubble lengths per Hubble volume. The results quantify how polarized source structure and rare string crossings limit the reach of lens surveys.</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2612.11600</id>
-<title>Generating a synthetic population of gamma-ray pulsar wind nebulae and halos</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.11600"/>
-<updated>2026-12-07T00:00:00Z</updated>
-<author><name>L. M. de Sá</name></author>
-<author><name>G. Cozzolongo</name></author>
-<author><name>T. Wach et al.</name></author>
-<category term="astro-ph.HE"/>
-<summary type="text">Pulsar associations constitute the most numerous class of Galactic TeV sources, with pulsar wind nebulae (PWNe) and pulsar halos playing a crucial role in high-energy astrophysics and being major targets of next-generation Cherenkov observatories. Their formation and evolution is strongly connected to pulsar birth properties and spin-down mechanisms, and it remains unclear whether halos are a common feature of middle-aged pulsars, or a product of a particular subgroup. In order to provide a fast framework to study signatures of pulsar physics on pulsar association populations, we build a population synthesis pipeline to model pulsar wind nebula and halo evolution starting from a stellar population evolved with the code COMPAS. We adopt a dipole spin-down model with exponential field decay for pulsar evolution, and attach it to models for radius and 1-10 TeV luminosity evolution of pulsar wind nebulae and halos. We treat halos with a one-zone diffusion model for radial expansion, and compute the gamma-ray spectrum with GAMERA. We scale the population with the measured Galactic star formation rate and model selection with approximate HAWC and SWGO responses. By comparing population …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.11485</id>
-<title>Inferring Energy Evolution from Gamma-Ray Burst Afterglow Expansion: Geometrical Bounds and Observational Requirements</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.11485"/>
+<id>https://arxiv.org/abs/2612.17558</id>
+<title>A Performance-Portable, GPU-Accelerated Release of the GIZMO Code for Multi-Physics Astrophysical Simulations</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.17558"/>
 <updated>2026-12-10T00:00:00Z</updated>
-<author><name>Sachin Pandey</name></author>
-<author><name>Kuldeep Kumar Sharma</name></author>
-<category term="astro-ph.HE"/>
+<author><name>Philip F. Hopkins</name></author>
+<author><name>Michael Y. Grudic</name></author>
+<author><name>Ulrich P. Steinwandel et al.</name></author>
 <category term="astro-ph.IM"/>
-<summary type="text">Can a measurement of gamma-ray burst (GRB) afterglow expansion establish that the forward shock gains energy? In a decelerating, spherical ultrarelativistic similarity phase, with $ρ\propto R^{-k}$, $E \propto t^e$ and apparent edge $R_\perp \propto t^h$, established similarity scalings give the sharp conditional interval $4h-3 \leq e \leq 8h-5$ for $0 \leq k \leq 2$. Positive energy evolution is guaranteed only for $h&gt;3/4$; the sign is undetermined between $5/8$ and $3/4$. We quantify the measurement precision and brightness-to-edge calibration needed to use this result, and show how an independently constrained comparison phase can reduce density ambiguity. For illustrative image slopes 0.72 and 0.65 with standard errors 0.01, a two-phase positive lower limit requires a per-phase drift allowance below 0.0154 under common density and a non-losing comparison. This is a requirement, not an inferred physical drift bound. A targeted literature assessment of 12 GRBs establishes no eligible independent phase pair. Fluid and passive synchrotron transfer controls do not pass joint physical calibration: incomplete emitting-history coverage alone changes Gaussian conversion slopes by …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.11235</id>
-<title>The inelastic scattering of dark matter massive particles on the 178m2-Hf isomer followed by the population of 8- band excited states</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.11235"/>
-<updated>2026-12-07T00:00:00Z</updated>
-<author><name>Vladimir Kirischuk</name></author>
-<author><name>Sergei Drapey</name></author>
-<author><name>Mykola Strilchuk et al.</name></author>
-<category term="nucl-ex"/>
-<summary type="text">New results of the experimental search for dark matter using the 178m2-Hf isomer are presented. This time, to measure the gamma-spectra of the 178m2-Hf isomer target, an anti-Compton spectrometer was used in the gamma-gamma coincidence mode. The sensitivity of our experiment has happened to be insufficient to detect the existing, but very weak branch of the spontaneous decay of the 178m2-Hf isomer, which is accompanied by the population of 11 excided state of 8 band. At the same time, for the area of 343.3 keV peak, which corresponds to the transition that depopulates this state, we have obtained an estimate of 972+/-240 counts, i.e. approximately at the confidence level of 4 sigma. Therefore, detecting the enhancement of such spontaneous decay of the 178m2-Hf isomer may be a more promising approach to searching for dark matter. Further progress of such experimental and computational efforts is discussed.</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.10674</id>
-<title>Non-perturbative QCD inputs for axion phenomenology: status and perspectives</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.10674"/>
-<updated>2026-12-07T00:00:00Z</updated>
-<author><name>Claudio Bonanno</name></author>
-<category term="hep-lat"/>
-<category term="hep-ph"/>
-<summary type="text">I will review the status of non-perturbative QCD inputs for axion phenomenology. I will summarize existing lattice QCD results, and I will outline how they compare with available predictions coming from chiral effective theories and semiclassics. I will conclude delineating the main future directions that are currently being explored to further develop this field.</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.10633</id>
-<title>One person's background is another's signal: precision $\boldsymbolβ$-spectroscopy with the $^{14}$C events of Borexino and JUNO</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.10633"/>
-<updated>2026-12-07T00:00:00Z</updated>
-<author><name>Julia Gehrlein</name></author>
-<author><name>Iwan Morton-Blake</name></author>
-<author><name>João Paulo Pinheiro</name></author>
-<category term="hep-ex"/>
-<category term="hep-ph"/>
-<category term="nucl-ex"/>
-<summary type="text">Liquid-scintillator neutrino detectors record $β$ decays of intrinsic $^{14}$C at rates ranging from tens of Hz to kHz. These decays are an irreducible background to sub-MeV solar-neutrino measurements, yet they constitute the largest $^{14}$C sample ever collected: Borexino has ${\cal O}(10^{10})$ decays on tape, and JUNO will accumulate ${\cal O}(10^{12})$ events, compared with the ${\cal O}(10^{7})$ events recorded at dedicated $β$-spectrometers. Using published rates, exposures, and detector resolutions, we project the reach of these data sets. The $^{14}$C transition is particularly well suited to measuring weak magnetism and thereby testing the conserved vector current hypothesis of the Standard Model. We find that JUNO could determine the weak-magnetism contribution to the $β$-decay spectrum with $0.4\%$ precision, a factor of fifteen better than the current best measurement, provided that the low-energy spectrum is calibrated and released. With the shape factor fixed by the conserved-vector-current relation, the same spectrum can probe light new physics including a keV-scale sterile neutrino mixed with $ν_e$ and neutrinophilic pseudoscalar or vector mediators, each of …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.10025</id>
-<title>Dark Matter estimation as simple as possible</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.10025"/>
-<updated>2026-12-06T00:00:00Z</updated>
-<author><name>Eleonora Panini</name></author>
-<author><name>Guido Goldoni</name></author>
-<author><name>Eugenio Tufino et al.</name></author>
-<category term="physics.ed-ph"/>
 <category term="astro-ph.CO"/>
 <category term="astro-ph.GA"/>
-<summary type="text">Dark matter reconciles Newtonian physics with cosmological observations on astrophysical scales. Evaluating its contribution in the Universe involves, in principle, a few simple relations, following the early intuitions of Zwicky and Rubin. Yet, deriving the amount of dark matter and its spatial distribution directly from observational datasets is not straightforward for the non-specialist, involving data filtering, parameter fitting, model selection, and controlled approximations spread across a vast literature. Here we present and validate a minimal, self-contained framework to extract the fraction and profile of dark matter in large sets of both single galaxies and galaxy clusters, directly from the Spitzer Photometry and Accurate Rotation Curves (SPARC), Southern Abell Redshift Survey (SARS), and Coma datasets. The framework is of quantitative quality and tests favorably with more sophisticated evaluations. It is designed to support instructors and students in introductory courses on astrophysics and cosmology with a limited time allocation.</summary>
+<summary type="text">We present a major new GIZMO code release, rewritten in C++ for performance-portability across CPU+GPU exascale architectures preserving GIZMO's flexibility in numerics+physics. The code is parallelized at all levels using KOKKOS to dispatch to different backends, and optimized for extreme dynamic-range massively multiphysics problems. We redesigned gravity trees, domain decomposition, neighbor searches, and every physics operation around new data structures and multiple-dispatch models that select on-the-fly between schemes, thread/team structures, CPU/GPU, and other options based on workload+loop structure, to flexibly accommodate simulations with deep timestep hierarchies. We describe algorithmic accelerations designed for these problems giving speedup factors up to $\sim 10^{9}$. We demonstrate strong+weak scaling to thousands of GPUs, with large speedups relative to legacy GIZMO even on the same hardware in extremely imbalanced multi-physics problems with timestep ranges exceeding $10^{8}$. The new code is fully public and open-source, including every physics module. We describe User Interface improvements, a new one-click python test-problem and analysis suite with $\sim100$ …</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2612.16980</id>
@@ -816,34 +893,32 @@
 <summary type="text">We describe a data-driven methodology to accurately model the background from accidental coincidences of charge and light signals in dual-phase xenon time projection chambers. Events of this type form the dominant background in searches for rare, low-energy nuclear recoils (NRs), such as those from light dark matter or $^8$B solar neutrinos via coherent elastic neutrino-nucleus scattering (CE$ν$NS). Our approach accounts for the correlated time variation of isolated scintillation and electroluminescence signals, which are directly related to the rates of single photoelectrons and electrons in these detectors. This modeling technique was successfully applied to the recent 5.7 tonne-year science run of the LUX ZEPLIN (LZ) dark matter experiment and was critical in setting world-leading limits on dark matter-nucleon interactions for masses between 5 and 9 GeV/c$^2$, as well as in obtaining evidence of $^8$B CE$ν$NS at 4.5$σ$ statistical significance. The ability to accurately model accidental coincidence backgrounds is vital for achieving the lower energy thresholds targeted by current and future liquid xenon detectors.</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2612.10773</id>
-<title>High-energy cLFV scattering at $μ$TRISTAN: impact of heavy neutral leptons</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.10773"/>
-<updated>2026-12-07T00:00:00Z</updated>
-<author><name>E. Pinsard</name></author>
-<author><name>J. Kriewald</name></author>
-<author><name>A. M. Teixeira</name></author>
+<id>https://arxiv.org/abs/2612.19036</id>
+<title>The Three Fates of the Proton in Minimal Unified Theories</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.19036"/>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>Seth Koren</name></author>
+<author><name>Adam Martin</name></author>
+<author><name>Pablo Sesma</name></author>
 <category term="hep-ph"/>
-<summary type="text">We investigate the prospects of the proposed asymmetric collider $μ$TRISTAN to probe charged lepton flavour violating (cLFV) scatterings induced by heavy neutral leptons. Within the Inverse Seesaw (3,3), we compare the projected sensitivity of $μ$TRISTAN with low-energy cLFV searches, and with flavour violating $Z$ decays at FCC-ee. Our results show that $τ$-flavour violating scatterings can surpass the sensitivity of future high-intensity experiments and Tera-$Z$ facilities over significant regions of the Inverse Seesaw parameter space, highlighting the discovery potential of $μ$TRISTAN for New Physics.</summary>
+<summary type="text">We complete the classification of gauge-mediated proton decay in minimal unified theories by calculating the rate in electroweak-flavor unification. With solely the Standard Model fermions and three right-handed neutrinos, there are five such theories. The classic three unify one generation at a time. In $SU(5)$ and $\mathrm{Spin}(10)$, gauge boson exchange mediates proton decay, while in Pati-Salam the three generations protect the proton by the same discrete global symmetry as in the Standard Model. Unifying these very generations can either secure proton stability by gauge symmetry in color-flavor unification or precipitate its decay by tunneling in electroweak-flavor unification. Here the ordinary weak instanton responsible for $ΔB=3$ is made out of three unified instantons, each inducing $ΔB=1$. Both gauge boson exchange and instantons generate dimension-six operators, yet present searches probe scales twelve orders of magnitude apart, $10^{15}$ GeV in $SU(5)$ and a few TeV in our benchmark. Could we tell the difference? Gauge boson exchange necessarily induces mixed-chirality operators, whereas instantons can violate this selection rule and here generate purely chiral ones …</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2612.10394</id>
-<title>PhyTS: A Benchmark for Weak-Signal Recovery in Physics Time Series</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.10394"/>
-<updated>2026-12-07T00:00:00Z</updated>
-<author><name>PhyTS Collaboration</name></author>
-<author><name>Benedict Armstrong</name></author>
-<author><name>Jeroen Audenaert et al.</name></author>
-<category term="cs.LG"/>
-<category term="astro-ph.IM"/>
-<category term="gr-qc"/>
-<summary type="text">We introduce PhyTS, a benchmark suite of precision physics time series datasets for machine learning, spanning experiments in gravitational-wave detection, dark matter searches, neutrino mass determination, and stellar variability detection. Despite their diverse physics goals, these domains share a common challenge: recovering weak, structured signals and estimating underlying physical parameters from noise-dominated measurements. Unlike standard sequence modeling benchmarks such as audio and speech, these data exhibit non-Gaussian and non-stationary noise, long-range temporal correlations, detector-specific systematics, irregular sampling, and signals that are sparse, weak, or only partially modeled. As a result, they provide a challenging testbed for evaluating whether modern AI methods can support downstream scientific inference. We provide standardized tasks, data splits, and evaluation protocols for denoising, signal recovery, and parameter inference across physics domains, along with baseline results. By unifying diverse weak-signal inference problems under a common framework, this benchmark aims to enable reproducible evaluation and accelerate the development of more …</summary>
+<id>https://arxiv.org/abs/2612.17532</id>
+<title>Background-Induced Forces Are Non-Reciprocal</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.17532"/>
+<updated>2026-12-10T00:00:00Z</updated>
+<author><name>Xucheng Gan</name></author>
+<author><name>Hailin Xu</name></author>
+<category term="hep-ph"/>
+<category term="hep-th"/>
+<summary type="text">We resolve a long-standing tension between two theoretical descriptions of background-induced forces: scattering theory predicts non-reciprocal forces that appear to violate Newton's third law, whereas finite-density field theory yields reciprocal pair potentials consistent with Newton's third law. We prove that background-induced forces are non-reciprocal. The two bodies form an open system, and the force emerges from the causal response of the background, so Newton's third law need not hold within the pair. The imbalance between the forces the two bodies exert on each other equals the rate of momentum transfer from the background to the pair through coherent scattering, after subtracting the scattering force on each body in isolation. In the real-time formalism, for both quadratically coupled scalar and neutrino backgrounds, the time-ordered pair potential is the source--target symmetrization of this response: it retains the equal-and-opposite part of the two forces but discards the component responsible for a nonzero net force on the pair. For scalars, the exact two-sphere solution and real-time lattice simulations establish non-reciprocity in the non-perturbative regime.</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2612.17302</id>
 <title>Novel constraints on dark-matter decays using COMAP line intensity mapping</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.17302"/>
-<updated>2026-12-10T00:00:00Z</updated>
+<updated>2026-12-11T00:00:00Z</updated>
 <author><name>Delaney A. Dunne</name></author>
 <author><name>Finneas Moser</name></author>
 <author><name>Kieran A. Cleary et al.</name></author>
@@ -909,64 +984,68 @@
 <summary type="text">At multi-TeV lepton colliders, and in particular at a muon collider, collinear radiation off the beams must be resummed into parton distribution functions (PDFs) for photons, electroweak bosons, leptons, quarks and gluons. Because the electroweak interaction is chiral, these PDFs depend on helicity. We implement the helicity-resolved lepton PDF sets in modified LHAPDF format into MadGraph5_aMC@NLO, folding the appropriate PDF into each helicity configuration of the matrix element within a single, ordinary run controlled from run_card.dat, together with a calibrated treatment of the elastic $x\to1$ region. We also extend Pythia 8.3 to shower and hadronize events with a resolved lepton beam, constructing beam remnants with consistent momentum, flavour and colour. We validate the implementation at a 10~TeV muon collider on the complete set of neutral and singly charged diboson and Higgs-associated final states, comparing with the Effective Vector Boson Approximation (EVA) of MadGraph5_aMC@NLO. EVA exceeds the implemented helicity-resolved PDF sets' vector boson fusion rates by about 10--60\%, and misses the sea-lepton and neutrino-initiated contributions entirely. We further compute …</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2612.11885</id>
-<title>Black-hole spin-down via the Blandford-Znajek mechanism in binary neutron star merger</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.11885"/>
-<updated>2026-12-07T00:00:00Z</updated>
-<author><name>Kenta Kiuchi</name></author>
-<author><name>Joaquin Pelle</name></author>
-<author><name>Alexis Reboul-Salze et al.</name></author>
-<category term="astro-ph.HE"/>
+<id>https://arxiv.org/abs/2612.18703</id>
+<title>Primordial Black Holes in Dark Dimensions: From Quantum Evaporation to Gravitational-Wave Signatures</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.18703"/>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>Waqas Ahmed</name></author>
+<author><name>George K. Leontaris</name></author>
 <category term="gr-qc"/>
-<summary type="text">We report a black hole spin-down via the Blandford-Znajek mechanism in a fully general relativistic neutrino-radiation transfer magnetohydrodynamics simulation of a binary neutron star merger employing a grid spacing of $12.5~{\rm m}$. The seed magnetic field amplified by the Kelvin-Helmholtz instability at the merger grows to a large-scale field via the transverse cascade of the magnetorotational instability inside a massive accretion torus around a black hole formed at $\approx 25~{\rm ms}$ after the merger. The large-scale magnetic field drives a relativistic Poynting flux with the isotropic-equivalent luminosity of $\sim 10^{50}$--$10^{51}~{\rm erg/s}$, and the magnetic-field line penetrating the black-hole horizon spins down the black hole. The black-hole spin-down rate, the outgoing Poynting flux luminosity, and the outgoing angular momentum flux luminosity measured on the horizon are consistent with an analytical estimate within factors of $4$, $4$, and $2$, respectively.</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.11200</id>
-<title>Search for a new spin-dependent short-range interaction at the nanometer scale using Whispering Gallery States of neutrons</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.11200"/>
-<updated>2026-12-07T00:00:00Z</updated>
-<author><name>J. A. Pioquinto</name></author>
-<author><name>K. Schreiner</name></author>
-<author><name>S. Baeßler et al.</name></author>
-<category term="nucl-ex"/>
 <category term="hep-ph"/>
-<summary type="text">New fundamental interactions are postulated in many extensions of the Standard Model (SM) of particle physics. The axion and axion-like particles are particularly interesting additions to the SM as viable dark matter candidates. The exchange of these particles between fermions gives rise to a new spin-dependent short-range interaction (SRI). We recently searched for a new SRI of this kind with a precision measurement of interference patterns generated by neutron whispering gallery states (WGS) of two polarizations. We significantly improved constraints on the coupling of an SRI to nucleons $g_sg_p$ for interaction ranges $λ_5$ between 40 nm and 1 $μ$m. For example, we found $g_sg_p = -0.9\pm1.0\times10^{-13}$ for $λ_5=464$ nm, an improvement in sensitivity of over an order of magnitude from previous constraints.</summary>
+<category term="hep-th"/>
+<summary type="text">Primordial black holes (PBHs) provide a rare setting in which short-distance gravity, early-universe cosmology, and gravitational-wave astronomy can be examined within a common framework. In dark-dimension scenarios, the compactification scale, Kaluza--Klein (KK) spectrum, and effective gravitational cutoff are linked to the same higher-dimensional construction. We review PBHs in $D=4+n$ dimensions, emphasizing five- and six-dimensional realizations. We first summarize compactification relations, KK thresholds, and the thermodynamics of static and rotating higher-dimensional black holes, including astrophysical bounds on the compactification radius. We then examine how the memory-burden effect, a hypothesized and not yet established quantum correction to Hawking evaporation, could prolong PBH lifetimes, confronting this possibility with diffuse gamma-ray and early-universe energy-injection limits. We discuss PBH formation and abundance, distinguishing survival to the present epoch from an allowed all-dark-matter window, and identify the mass range over which a four-dimensional formation history and a higher-dimensional black-hole description can be used together. We review the …</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2612.10665</id>
-<title>Breaking Dark Energy Degeneracies with Fast Radio Bursts and Galaxy Clustering</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.10665"/>
-<updated>2026-12-07T00:00:00Z</updated>
-<author><name>Jincheng Wang</name></author>
-<author><name>Yang Liu</name></author>
-<author><name>Bao Wang et al.</name></author>
+<id>https://arxiv.org/abs/2612.18036</id>
+<title>It's only a paper MOND: Flat megaparsec-scale rotation curves as an artifact of photometric isolation</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.18036"/>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>Qinxun Li</name></author>
+<author><name>Kyle Dawson</name></author>
+<author><name>Martin Kilbinger et al.</name></author>
+<category term="astro-ph.CO"/>
+<category term="astro-ph.GA"/>
+<category term="gr-qc"/>
+<summary type="text">Flat rotation curves of galaxies at kpc scale have been interpreted as evidence for dark matter. An alternative phenomenology, Modified Newtonian Dynamics (MOND), predicts that the flatness extends to the Mpc scale, whose observational detection is claimed by a recent weak-lensing measurement, as a challenge to dark matter. Selecting isolated galaxies with spectroscopic redshifts, we find clear evidence that their rotation curves decline at $2.6σ$. The declining rotation curves are consistent with Navarro--Frenk--White halos and reject the flat model predicted by MOND at $6$--$7σ$. In dense environments, the two-halo contribution or the satellite contamination is responsible for flat or rising curves at large radii. The root reason for the MOND-like flat rotation curves is a failure to select isolated galaxies from photometric redshifts. We demonstrate this by injecting redshift errors into the spectroscopic sample.</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.17657</id>
+<title>Cosmological gravitational particle production in supergravity</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.17657"/>
+<updated>2026-12-10T00:00:00Z</updated>
+<author><name>Edward W. Kolb</name></author>
+<author><name>Andrew J. Long</name></author>
+<author><name>Evan McDonough et al.</name></author>
+<category term="hep-ph"/>
 <category term="astro-ph.CO"/>
 <category term="gr-qc"/>
-<summary type="text">Recent measurements from the Dark Energy Spectroscopic Instrument (DESI), combined with cosmic microwave background and Type Ia supernova observations, suggest dynamical dark energy, but its physical origin remains uncertain. The phenomenological $w_0w_a$CDM model with phantom-divide crossing and coupled quintessence (CQ), in which dark energy interacts with cold dark matter, can exhibit nearly degenerate expansion histories despite their distinct effects on the growth of cosmic structure. We show that the complementary information on baryonic and total matter clustering encoded in fast radio burst (FRB) dispersion and galaxy number densities offers a means of distinguishing these scenarios. Galaxy clustering measurements from the DESI Legacy Imaging Surveys strengthen the Bayesian preference for CQ, while FRB measurements from CHIME/FRB Catalog~2 provide little additional support. Future FRB surveys, however, could substantially enhance model discrimination. Assuming CQ as the fiducial cosmology, we forecast that approximately 200,000 FRBs could yield strong Bayesian evidence for CQ over $Λ$CDM using multipoles up to $\ell=400$. The preference for CQ over $w_0w_a$CDM approaches …</summary>
+<summary type="text">We develop the formalism for cosmological gravitational particle production (CGPP) in $\mathcal{N}=1$ supergravity with $N$ chiral multiplets, a general Kähler potential, and a general superpotential. We provide a general form of the mode equations for the spin-$0, 1/2$, and $3/2$ particles. We illustrate this calculation using three models of supergravity with a quadratic inflaton potential: in the first model the supersymmetry-breaking field is strongly stabilized, in the second it is weakly stabilized, and in the third the inflaton itself breaks supersymmetry. We are especially interested in the production of light spin-$\frac32$ gravitinos having $m &lt; H_\mathrm{inf}$. It has been shown that a spin-$\frac32$ Rarita-Schwinger field can have a sound speed $c_s = 0$ momentarily after inflation, and thus CGPP leads to a spectrum of longitudinally polarized particles that rises without bound (if back reaction is neglected). This ``catastrophic production'' occurs in certain theories of supergravity (with constrained and nilpotent chiral superfields) that decouple the longitudinal gravitino from the spin-$\frac12$ matter fermions, and it has been argued that the longitudinal …</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2612.10627</id>
-<title>Enhanced Background Rejection and Direction Reconstruction for LHAASO-WCDA Using Physics-Guided Deep Learning</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.10627"/>
-<updated>2026-12-07T00:00:00Z</updated>
-<author><name>Bingke Zhu</name></author>
-<author><name>Xiaoxiao Wang</name></author>
-<author><name>Shicong Hu et al.</name></author>
-<category term="astro-ph.HE"/>
-<category term="astro-ph.IM"/>
-<category term="cs.AI"/>
-<summary type="text">Very-high-energy gamma rays are important probes of the origin, acceleration and propagation of high-energy cosmic rays. Traditional gamma-ray/hadron separation and direction reconstruction methods for ground-based water Cherenkov detector arrays rely on hand-engineered features and empirical selections, limiting their use of hit-level shower information. We develop LHAASO-MoE, a physics-guided deep learning model that incorporates spatial hit relationships, region-specific shower features, and energy-reconstruction information. Using simulated LHAASO-WCDA data, we systematically evaluate its performance. LHAASO-MoE improves background rejection by about a factor of 2.5 and the angular resolution by factors of 1.6-2.0 relative to the traditional method, while maintaining stable performance for showers with cores inside and outside the array. To the best of our knowledge, this is the first demonstration that physics-guided AI can deliver such a substantial performance and sensitivity gain in the very-high-energy regime from about 100 GeV to tens of TeV. These improvements are expected to substantially enhance the survey sensitivity of LHAASO-WCDA, which is crucial for discovering …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.10409</id>
-<title>The History of Entropy: Primordial Black Hole Mischief?</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.10409"/>
-<updated>2026-12-07T00:00:00Z</updated>
-<author><name>Shahed Shayan Arani</name></author>
-<author><name>George M. Fuller</name></author>
-<author><name>Yong-Zhong Qian</name></author>
+<id>https://arxiv.org/abs/2612.17603</id>
+<title>SIG4: A Public SIDM Simulation Package Based on GADGET-4</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.17603"/>
+<updated>2026-12-10T00:00:00Z</updated>
+<author><name>Haoyu Sang</name></author>
+<author><name>Demao Kong</name></author>
+<author><name>Simeon Bird et al.</name></author>
 <category term="astro-ph.CO"/>
-<summary type="text">The origin and evolution of the entropy of our Universe is a mystery. We explore entropy history scenarios in which post-inflation entropy addition stems from a population of evaporating primordial black holes (PBHs) with initial masses in the range $\sim 5\times10^{5}$--$5\times10^{8}$ g. PBHs with these masses evaporate between the Electroweak (EW) transition and BBN. Our calculations show a degeneracy between the initial PBH mass-energy density fraction $β$ and an initial post-inflation entropy fraction $α$, and that for a range of parameters, a transient but protracted PBH mass-dominated regime is allowed. These PBH-dominated epochs source stochastic gravitational waves that may influence neutrino decoupling and BBN. We find that current limits from Planck ($ΔN_{\rm eff} \le 0.2$) constrain the initial entropy fraction to $α\gtrsim 2\times10^{-4}$ at $M_i = 5\times10^{5}$ g, relaxing to $α\gtrsim 5\times10^{-5}$ at $M_i = 5\times10^{8}$ g, and next-generation CMB experiments such as the Simons Observatory ($ΔN_{\rm eff} \le 0.045$) would tighten this lower bound on $α$ by about $30\%$. Nevertheless, our calculations show allowed ranges of parameters where the Quantum …</summary>
+<category term="astro-ph.GA"/>
+<category term="hep-ph"/>
+<summary type="text">We present SIG4, a new self-interacting dark matter (SIDM) simulation module implemented in Gadget-4. SIG4 adopts a modified cumulative-probability neighbor-sampling algorithm, a root-worker parallelization framework for multi-rank execution, and a stochastic scheme to account for multiple scattering events involving a single particle within one timestep. It supports both constant and velocity-dependent scattering cross sections. We validate SIG4 against analytical predictions and existing SIDM simulations. For velocity-dependent cross sections, SIG4 can be up to one order magnitude faster than an existing SIDM implementation based on Gadget-2. We find that halo evolution depends not only on the total scattering rate but also on the choice of scattering partners. We further investigate the impact of multiple scatterings on energy conservation and find that it depends on the multiple-scattering tolerance, particularly during deep core collapse. These results highlight the importance of neighbor selection and multiple-scattering treatment in N-body SIDM simulations. The SIG4 simulation package provides an efficient tool for studying SIDM across a broad range of models and halo mass …</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.17525</id>
+<title>Scalar-Induced Gravitational Waves Across a Kination-Radiation Transition</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.17525"/>
+<updated>2026-12-10T00:00:00Z</updated>
+<author><name>Subham Chakraborty</name></author>
+<author><name>Soubhik Kumar</name></author>
+<author><name>Hanwen Tai et al.</name></author>
+<category term="astro-ph.CO"/>
+<category term="gr-qc"/>
+<category term="hep-ph"/>
+<summary type="text">Scalar-induced gravitational waves (SIGW) are a promising probe of the early Universe, carrying information about primordial scalar perturbations on sub-parsec length scales and the equation of state (EOS) of the pre-Big Bang Nucleosynthesis era. For a constant, post-inflationary EOS the SIGW spectrum can be obtained analytically, but a non-trivially evolving EOS requires a full numerical solution of the relevant Boltzmann equations. We address this for the first time for a transition from kination to radiation domination era, resolving the transition dynamically rather than matching constant EOS solutions. We consider two concrete realizations: (i) kination driven by axion rotation, and (ii) a scalar field on an exponential potential approaching a scaling attractor. In both cases, we compute the SIGW spectrum in the Newtonian gauge and verify its qualitative form by analytical estimates. While we present SIGW spectra for a scale-invariant primordial scalar power spectrum, our methods can be straightforwardly adapted to an arbitrary scalar power spectrum.</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2612.17304</id>
@@ -1199,38 +1278,5 @@
 <category term="astro-ph.CO"/>
 <category term="astro-ph.GA"/>
 <summary type="text">We compare the cosmic web filament networks traced by dark matter (DM) and gas in CAMELS simulations across four galaxy formation models (ASTRID, IllustrisTNG, SIMBA, and Swift-EAGLE), together with matched $N$-body simulations. Using the Discrete Persistent Structures Extractor (DisPerSE) with common gridding, smoothing, mean normalisation, and persistence selection, we examine the response of filament length functions and halo-centred connectivity, multiplicity, and branching to systematic variations in cosmological parameters and the strength of stellar and active galactic nuclei (AGN) feedback. DM-derived networks change little between matched $N$-body and hydrodynamic simulations, with limited baryonic back-reaction on the filament length distribution and halo topology. In contrast, gas-derived networks contain fewer filaments, have length distributions shifted towards longer structures, and generally show lower connectivity and multiplicity than their DM-derived counterparts. Across the CAMELS parameter variations, the DM filament abundance increases systematically with $Ω_{\rm m}$ and decreases with $σ_8$ across all four galaxy formation models, while remaining …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.11510</id>
-<title>A fast X-ray transient consistent with the cocoon emission from a neutron star merger</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.11510"/>
-<updated>2026-12-07T00:00:00Z</updated>
-<author><name>Cui-Yuan Dai</name></author>
-<author><name>Yu-Han Yang</name></author>
-<author><name>Xiang-Yu Wang et al.</name></author>
-<category term="astro-ph.HE"/>
-<summary type="text">Neutron star mergers are established gravitational-wave sources and progenitors of short-duration gamma-ray bursts (GRBs). As the GRB jet propagates through the merger ejecta, it deposits energy into the surrounding material, inflating a hot cocoon. Unlike the narrowly collimated jet, cocoon cooling emission is visible over a much wider range of viewing angles, offering a promising early electromagnetic counterpart to gravitational-wave events, especially for off-axis observers. Here we report the detection of an unusually short ($\sim$20-second) soft X-ray transient by Einstein Probe (EP), EP251021b, accompanying a weak, untriggered GRB. The transient is well outside the stellar body of the putative host galaxy at $z\simeq0.196$, while no underlying galaxy is detected in deep imaging at the transient position. The large offset between the X-ray transient and the host galaxy supports a neutron star merger origin for the transient. The unusually short duration of the X-ray emission and the low energetics in the gamma-ray emission (an isotropic-equivalent energy of $E_{γ,\rm iso}\simeq3.8\times10^{49}$ erg) point to a cocoon origin for the X-ray transient. Our results demonstrate …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.11182</id>
-<title>CMB Secondary Measurements Rule Out Modified Cosmology for High-Redshift JWST Observations</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.11182"/>
-<updated>2026-12-07T00:00:00Z</updated>
-<author><name>Harsh Mehta</name></author>
-<author><name>Suvodip Mukherjee</name></author>
-<category term="astro-ph.CO"/>
-<category term="astro-ph.GA"/>
-<summary type="text">The enhanced abundance of high-redshift galaxies reported by the James Webb Space Telescope (JWST) has raised questions about whether these observations point to a modified cosmological power spectrum at small scales or can be explained by changes in galaxy formation. In this work, we investigate how small-scale CMB observations from the Atacama Cosmology Telescope (ACT) can help distinguish these possibilities by using CMB weak lensing and the small-scale patchy kinematic Sunyaev-Zel'dovich (kSZ) signal during reionization, which captures respectively the effect of enhanced small-scale dark matter structure and the small-scale ionized hydrogen fraction in the intergalactic medium which traces the UV luminosity from galaxies. We perform the first joint analysis combining CMB weak lensing and patchy-kSZ measurements to investigate the consistency of the enhanced galaxy abundance, as seen by JWST at high redshifts, by a modified cosmological matter power spectrum at small-scale marginalizing over various foregrounds. This joint analysis yields 95\% credible upper limits on the small-scale cosmological modification parameter ($b_{δz}$) $&lt;0.18$ for the optical depth obtained using …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.10020</id>
-<title>Measurement of the antiproton yields from $190\,\mathrm{GeV}/c$ proton collisions in a liquid $^4$He target with the AMBER experiment</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.10020"/>
-<updated>2026-12-06T00:00:00Z</updated>
-<author><name>The AMBER Collaboration</name></author>
-<author><name>F. Afzal</name></author>
-<author><name>J. Agarwala et al.</name></author>
-<category term="hep-ex"/>
-<summary type="text">We report a measurement of the double-differential prompt antiproton yields in $\mathrm{p}-^4\mathrm{He}$ collisions at a beam momentum of $190\,\mathrm{GeV}/c$ ($\sqrt{s}=18.9\,\mathrm{GeV}$), performed with the AMBER spectrometer at the CERN SPS M2 beam line. The measurement covers antiprotons with laboratory momenta between $13$ and $60\,\mathrm{GeV}/c$ and transverse momenta between $0$ and $2.5\,\mathrm{GeV}/c$. Beam protons are tagged with differential Cherenkov counters (CEDARs), while final-state hadrons are identified with a RICH detector using a data-driven particle identification response matrix. The spectra are corrected for acceptance, contamination, trigger effects, and inelastic-event normalization using a GEANT4-based simulation of the full experimental setup and PYTHIA 8, Epos-LHC, and QGSJETII-04 as inelastic interaction models. The results provide new input for calculations of the secondary cosmic-ray antiproton flux and constrain hadron interaction models used in indirect dark matter searches.</summary>
 </entry>
 </feed>
