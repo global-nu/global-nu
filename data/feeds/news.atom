@@ -5,111 +5,111 @@
 <subtitle>Summaries written automatically with AI from fetched sources; each links to its source.</subtitle>
 <link rel="alternate" type="text/html" href="https://global-nu.org/news.html"/>
 <link rel="self" type="application/atom+xml" href="https://global-nu.org/data/feeds/news.atom"/>
-<updated>2026-12-15T06:46:36+00:00</updated>
+<updated>2026-12-15T11:48:03+00:00</updated>
 <author><name>global-nu.org, Bari group</name></author>
 <entry>
-<id>https://global-nu.org/news/5bd0ab8ee7e644c6</id>
-<title>IceCube and the Nobel Prize</title>
+<id>https://global-nu.org/news/b0fd69ba3746c544</id>
+<title>IceCube Nobel recognition</title>
 <link rel="alternate" href="https://icecube.wisc.edu/news/awards/2026/12/francis-halzen-honored-during-nobel-week-2026/"/>
-<updated>2026-12-15T06:46:36+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The 2026 Nobel Prize in Physics was awarded "for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin". Francis Halzen, IceCube principal investigator and professor of physics at the University of Wisconsin–Madison, was among those honoured during Nobel Week in Stockholm.</summary>
+<updated>2026-12-15T11:48:03+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Francis Halzen, IceCube principal investigator, was among the 2026 laureates honoured in Stockholm this week. The Physics prize citation reads "for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin".</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/86653b3d79a5dd3d</id>
-<title>IceCube cross-section measurement</title>
+<id>https://global-nu.org/news/8f47bd7b62b95a92</id>
+<title>IceCube cross section</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.18558"/>
-<updated>2026-12-15T06:46:36+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The collaboration measured the averaged neutrino/antineutrino-nucleon deep-inelastic scattering cross section from 750 GeV to 10 PeV using 10 years of data. The method uses the attenuation of high-energy neutrinos in the Earth, with atmospheric and astrophysical neutrinos in the sample. Combining track-like and shower-like selections gives sub-10% precision up to 200 TeV and leading constraints up to 10 PeV.</summary>
+<updated>2026-12-15T11:48:03+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. IceCube measured the averaged neutrino/antineutrino-nucleon deep-inelastic scattering cross section from 750 GeV to 10 PeV, using 10 years of data. The measurement uses the attenuation of high-energy neutrinos in the Earth. Combining track-like and shower-like selections gives sub-10% precision up to 200 TeV and leading constraints up to 10 PeV.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/ba3cae25c42437db</id>
+<id>https://global-nu.org/news/6c375e713c9e91b0</id>
 <title>KM3NeT searches</title>
 <link rel="alternate" href="https://physicsworld.com/a/underwater-neutrino-detector-sets-new-limits-on-einsteins-special-relativity/"/>
-<updated>2026-12-15T06:46:36+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. A Physics World report on the collaboration's Lorentz-invariance analysis says it finds no violation and sets new limits on special relativity. Separately, KM3NeT/ARCA published a stacking search for high-energy neutrino point sources, combining signals from ultra-luminous infrared galaxies and blazars. The record for the stacking paper does not state its result.</summary>
+<updated>2026-12-15T11:48:03+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. A Physics World report says the KM3NeT collaboration finds no violation of Lorentz invariance so far, and sets new limits. Separately, KM3NeT/ARCA published a stacking search for high-energy neutrino emission from ultra-luminous infrared galaxies and blazars, in which signals from many astronomical objects are combined.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/df20f55b6f263a66</id>
+<id>https://global-nu.org/news/1b2ccf20cc524f8c</id>
 <title>DUNE at SURF</title>
 <link rel="alternate" href="https://www.bhpioneer.com/local_news/dune-activity-significantly-increasing-at-surf/article_70e2a468-9dff-4f7d-a83d-0578a9eedef9.html"/>
-<updated>2026-12-15T06:46:36+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Fermilab reports that DUNE activity at the Sanford Underground Research Facility is increasing. Government leaders and residents attended a progress report at the Sanford Lab at Homestake Visitor Center, where Fermilab leaders discussed the project, future hiring and the outfitting of the caverns with infrastructure. Colorado State University, a founding member of DUNE, also marked a construction milestone.</summary>
+<updated>2026-12-15T11:48:03+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Fermilab reports that DUNE activity at the Sanford Underground Research Facility is increasing. Fermilab leaders discussed the project, future hiring and the infrastructure needed to outfit the caverns at a progress meeting with government leaders and residents. Colorado State University also marked a construction milestone of the project.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/e9fc55475cccbfbe</id>
+<id>https://global-nu.org/news/611111a2b9fb6363</id>
 <title>Lake Vermilion detectors</title>
 <link rel="alternate" href="https://www.timberjay.com/stories/seven-neutrino-detectors-deployed,52465"/>
-<updated>2026-12-15T06:46:36+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Fermilab deployed seven of ten neutrino detectors in Lake Vermilion before stopping work for the season. The detectors are taking data to study the behaviour of accelerator-sourced neutrinos in open water.</summary>
+<updated>2026-12-15T11:48:03+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Fermilab deployed seven of the ten neutrino detectors planned for Lake Vermilion before stopping work for the season. The detectors are taking data to study the behaviour of accelerator-sourced neutrinos in open water.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/2f2e2c44cbb17f74</id>
-<title>JUNO in the global fit</title>
+<id>https://global-nu.org/news/f9537957ccdbeea3</id>
+<title>JUNO in global fits</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.18488"/>
-<updated>2026-12-15T06:46:36+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. A three-flavour global fit by Beccaria, Forero, Martínez-Miravé and collaborators, updated to December 2026, includes new reactor results from SNO+ and JUNO. JUNO now gives most of the fit's sensitivity to Δm²21 and θ12. On the detector side, a Nuclear Science and Techniques paper describes a measurement system able to detect 226Ra in water down to 3.9 μBq/m³ and an optimised 100 t/h ultrapure-water production process for JUNO.</summary>
+<updated>2026-12-15T11:48:03+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. A global fit of oscillation data updated to December 2026 includes new reactor results from SNO+ and JUNO. In that fit JUNO now provides most of the sensitivity to Δm²₂₁ and θ₁₂. Separately, a paper in Nuclear Science and Techniques describes the production of ultrapure water for JUNO with low ²²⁶Ra content.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/408f68182597343e</id>
-<title>KATRIN data reanalysis</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.15661"/>
-<updated>2026-12-15T06:46:36+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Alvarez, Carullo and De Bortoli propose a Bayesian framework for KATRIN data that parametrises the physical neutrino mass, mν ≥ 0, directly. It dispenses with the prescription that extends the spectrum to negative m²ν in the standard analysis. This is an outside reanalysis proposal, not a collaboration result.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/c2fe6630e8a24020</id>
-<title>Long-baseline status review</title>
+<id>https://global-nu.org/news/6f2dbcfba8d669b7</id>
+<title>Long-baseline status</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.18576"/>
-<updated>2026-12-15T06:46:36+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. A review by Stephen Dolan states that accelerator-based long-baseline experiments constrain most PMNS parameters at the few-percent level. It names the CP-violating phase δCP and the neutrino mass ordering as the principal unknowns. It covers T2K and NOvA, their complementarity with reactor and atmospheric experiments, and the prospects of Hyper-Kamiokande and DUNE.</summary>
+<updated>2026-12-15T11:48:03+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. A review of long-baseline experiments states that accelerator experiments constrain most PMNS parameters at the few-percent level. The CP-violating phase δ_CP and the mass ordering remain the principal unknowns. The review covers T2K and NOvA results and the prospects of Hyper-Kamiokande and DUNE.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/5d462a87825065e3</id>
-<title>VERITAS follow-up of an alert</title>
+<id>https://global-nu.org/news/7841f3b4be70fbb0</id>
+<title>VERITAS follow-up</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.15630"/>
-<updated>2026-12-15T06:46:36+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. VERITAS observed the region of IceCube-240105A and the nearby flaring blazar PKS 0446+11 for 5.6 hours on 6, 11 and 12 January 2024. It saw no significant gamma-ray excess in the direction of the blazar and reports flux upper limits.</summary>
+<updated>2026-12-15T11:48:03+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. VERITAS observed the region of the neutrino event IceCube-240105A and the flaring blazar PKS 0446+11 for 5.6 hours in January 2024. It saw no significant gamma-ray excess and reports flux upper limits.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/75b9d326deb80d3c</id>
-<title>The paper studies neutrino emissivity from Δ-direct-Urca processes in neutron stars, which can occur alongside</title>
+<id>https://global-nu.org/news/24967e4e9a3f22ee</id>
+<title>KATRIN data analysis</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.15661"/>
+<updated>2026-12-15T11:48:03+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. A paper by Alvarez, Carullo and De Bortoli proposes a Bayesian framework for KATRIN mass data. It parametrizes the physical neutrino mass m_ν ≥ 0 directly, without the prescription that the standard analysis uses to extend the spectrum to negative m_ν². It also lets selected components of the spectral model vary jointly with the mass.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/3f5512ff896e5b20</id>
+<title>The paper computes the neutrino emissivity of Δ-direct-Urca processes in neutron stars, where Δ isobars appear</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3211621"/>
-<updated>2026-12-15T06:46:36+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The paper studies neutrino emissivity from Δ-direct-Urca processes in neutron stars, which can occur alongside the nucleonic Urca processes if Δ isobars are present. The record states that the specific contribution of this process to neutrino emissivity had not been explicitly considered before. It matters for neutron-star cooling, where Urca processes are the dominant mechanisms.</summary>
+<updated>2026-12-15T11:48:03+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The paper computes the neutrino emissivity of Δ-direct-Urca processes in neutron stars, where Δ isobars appear alongside nucleons and hyperons. The record says the contribution of this process to neutrino emissivity had not been explicitly evaluated before. It bears on neutron-star cooling, which is driven by neutrino emission.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/9bee06add6f08a2b</id>
-<title>Otsuka proves a no-go theorem for observing a Majorana phase in open two-flavour oscillations: every completel</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3217753"/>
-<updated>2026-12-15T06:46:36+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Otsuka proves a no-go theorem for observing a Majorana phase in open two-flavour oscillations: every completely positive trace-preserving evolution covariant under rotations of the mass-coherence plane is exactly phase blind. A rate anisotropy in the Pauli-GKSL class provides an environmental phase reference, and the paper gives the finite-time dependence on the phase in that case.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/e4a9e2cd76dc4346</id>
-<title>The authors revisit the 7Li recoil peak measured by Smolsky et al</title>
+<id>https://global-nu.org/news/930683042353acf7</id>
+<title>The authors revisit the measured ⁷Li recoil peak after K-electron capture decay of ⁷Be, from Smolsky et al</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3232939"/>
-<updated>2026-12-15T06:46:36+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The authors revisit the 7Li recoil peak measured by Smolsky et al. after K-electron capture of 7Be. They use its measured width (FWHM = 6.7 eV, σE = 2.9 eV) to determine the spatial extent of the neutrino wave packet, which depends on its production mechanism and decoherence.</summary>
+<updated>2026-12-15T11:48:03+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The authors revisit the measured ⁷Li recoil peak after K-electron capture decay of ⁷Be, from Smolsky et al. in Nature. They use the measured width to determine the spatial extent of the neutrino wave packet, which depends on its production mechanism and on decoherence.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/ca7879c8a3633758</id>
-<title>The paper calculates charged-current (anti)neutrino scattering cross sections on 129Xe and 131Xe, including me</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3234898"/>
-<updated>2026-12-15T06:46:36+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The paper calculates charged-current (anti)neutrino scattering cross sections on 129Xe and 131Xe, including meson-exchange contributions, with the microscopic quasiparticle-phonon model. No directly measured cross sections exist for these nuclei, and they are relevant for liquid-xenon detectors used in dark matter searches and neutrino physics.</summary>
+<id>https://global-nu.org/news/0a2718fedd7ac1fd</id>
+<title>The paper proves a no-go theorem: every completely positive trace-preserving evolution covariant under rotatio</title>
+<link rel="alternate" href="https://inspirehep.net/literature/3217753"/>
+<updated>2026-12-15T11:48:03+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The paper proves a no-go theorem: every completely positive trace-preserving evolution covariant under rotations of the mass-coherence plane is blind to a Majorana phase in two-flavour oscillations. A rate anisotropy in the environment can supply a phase reference. It sets conditions under which decoherence could reveal a Majorana phase.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/9df7f4052ed5f9a9</id>
-<title>The authors use low-energy solar neutrino-electron scattering data from PandaX-4T and XENONnT to constrain ano</title>
+<id>https://global-nu.org/news/d42ecd99223c1dc0</id>
+<title>The authors derive exclusion limits on anomaly-free U(1)_X dark photon models from solar neutrino-electron sca</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3211628"/>
-<updated>2026-12-15T06:46:36+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The authors use low-energy solar neutrino-electron scattering data from PandaX-4T and XENONnT to constrain anomaly-free U(1)X dark photon models with kinetic and mass mixing. They derive exclusion limits for six benchmark models and model-independent limits for the pure kinetic and pure mass mixing cases. The record states that the limits depend on the leptonic charge assignments of each model.</summary>
+<updated>2026-12-15T11:48:03+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The authors derive exclusion limits on anomaly-free U(1)_X dark photon models from solar neutrino-electron scattering data in PandaX-4T and XENONnT. They consider six benchmark models with kinetic and mass mixing, and find that the strength of the limits correlates with the leptonic charge assignments. It shows what ton-scale dark matter detectors can say about new neutrino interactions.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/3deecab27c252ab4</id>
-<title>Lopes considers a gauged U(1) Lμ−Lτ model with an ultralight vector boson</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3208620"/>
-<updated>2026-12-15T06:46:36+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Lopes considers a gauged U(1) Lμ−Lτ model with an ultralight vector boson. Through kinetic mixing with the photon it produces a matter potential in the Sun that modifies MSW oscillations. The analysis uses solar neutrino measurements from Borexino, SNO and Super-Kamiokande and discusses prospects for JUNO and XLZD.</summary>
+<id>https://global-nu.org/news/fe8c3dbb06c8e91c</id>
+<title>The paper studies neutrino masses and mixing angles in the Plan B Model, a U(1)_{3B₃-L_e-2L_μ} extension of th</title>
+<link rel="alternate" href="https://inspirehep.net/literature/3198492"/>
+<updated>2026-12-15T11:48:03+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The paper studies neutrino masses and mixing angles in the Plan B Model, a U(1)_{3B₃-L_e-2L_μ} extension of the Standard Model with right-handed neutrinos. The record says the model implies a Froggatt-Nielsen mechanism for neutrino masses and mixing. The model was proposed to improve global fits to b→sℓ⁺ℓ⁻ observables, so this ties its flavour structure to neutrino data.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/1c6b6ee5df9d5945</id>
+<title>The paper proposes one empirical nuisance parameter, f_mig, that transfers events between proton-tagged (Np) a</title>
+<link rel="alternate" href="https://inspirehep.net/literature/3203956"/>
+<updated>2026-12-15T11:48:03+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The paper proposes one empirical nuisance parameter, f_mig, that transfers events between proton-tagged (Np) and proton-less (0p) topologies in Genie-based neutrino-argon analyses. It is applied as a per-event reweight with no event regeneration, and the record presents it as a methodological diagnostic constrained with MicroBooNE. It addresses a gap in the standard Genie Reweight library for liquid-argon oscillation analyses.</summary>
 </entry>
 </feed>
