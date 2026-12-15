@@ -131,16 +131,6 @@
 <summary type="text">We introduce dark matter absorption on celestial bodies as a novel probe for dark matter detection. Dark matter particles from the Galactic halo, while transiting through the solar interior, can be absorbed by solar electrons via $χ+ e \to ν+ e$, producing a mono-energetic neutrino with energy set by the dark matter mass - a sharp spectral signature pointing directly at the Sun and detectable at terrestrial neutrino observatories. We search for this neutrino line with Super-Kamiokande and IceCube data and find no statistically significant excess from the solar direction, placing significant constraints on the dark matter absorption cross section across the MeV - GeV mass range. This absorption mechanism is notably distinct from the canonical solar capture-annihilation paradigm in two key respects: it produces a signal even for non-annihilating dark matter, and remains efficient well below the $\sim 4$ GeV evaporation threshold that renders conventional solar searches insensitive to sub-GeV candidates. We further demonstrate that future observations of cold neutron stars with next-generation telescopes provide strong and complementary sensitivity to this absorption mechanism …</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2612.14500</id>
-<title>Gravitational Mass Spectrometry of Dark Matter via Atmospheric Neutrino Tomography of Earth's Core</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.14500"/>
-<updated>2026-12-09T00:00:00Z</updated>
-<author><name>Bipin Singh Koranga</name></author>
-<author><name>Vivek Kumar Nautiyal</name></author>
-<category term="hep-ph"/>
-<summary type="text">Quantifying the particle mass of dark matter (DM) that primarily interacts with the neutrino sector presents a significant experimental obstacle, since astrophysical and cosmological investigations only limit cumulative scattering rates, while colliders or nuclear-recoil experiments are oblivious to neutrinophilic dark sectors. We formulate the general theorem of gravitational thermodynamics: any celestial entity in hydrostatic equilibrium functions as a Boltzmann-weighted gravitational mass spectrometer, trapping asymmetric dark matter within an isothermal Gaussian core, where the scale height $\rth\propto\sqrt{T_c/(ρ_c\mchi)}$ is exclusively determined by the dark matter particle mass $\mchi$. When linked to active neutrinos through a light mediator, this core-bound group produces a localized matter potential that creates a mass-dependent zenith-angle interference horizon $\thedge\approx\arcsin(\rth/\Rearth)$ for multi-GeV atmospheric neutrinos passing through the geocenter. Employing continuous geophysical Earth models, an anomaly-free $U(1)_{L_μ-L_τ}$ benchmark aligned with early-Universe cosmology, and topology-resolved detector simulations that account for non-Gaussian …</summary>
-</entry>
-<entry>
 <id>https://arxiv.org/abs/2612.21824</id>
 <title>Cosmological, Leptogenesis, and Collider Phases of the Neutrinophilic Two-Higgs-Doublet Model</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.21824"/>
@@ -171,6 +161,28 @@
 <category term="hep-ph"/>
 <category term="astro-ph.HE"/>
 <summary type="text">Slow neutrino flavor instabilities require energy-dependent flavor splittings, provided by neutrino masses through $ω_E=Δm^2/2E$ and by the nonlocal refractive shift $δ_E$ from the finite $W$-boson mass. We identify another such CP-even contribution from forward scattering through virtual beta processes $ν_\ell n\to\ell^-p\toν_\ell n$ and $\overlineν_\ell p\to\ell^+n\to\overlineν_\ell p$. This contribution, traditionally neglected due to its loop suppression relative to $δ_E$, is enhanced by the large baryon density and the high energy of the virtual states, yielding $ν_e$-$ν_τ$ splittings that can exceed both $ω_E$ and $δ_E$ near a supernova neutrinosphere. It represents the previously neglected energy-dependent part of the $WW$ box contribution, whose energy-independent part dominates the familiar CP-odd $ν_μ$-$ν_τ$ radiative splitting.</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.22528</id>
+<title>Closure-Free Bounds on Fast Neutrino Flavor Growth over Three-Dimensional Wavevectors: Applications to Neutron-Star Mergers</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.22528"/>
+<updated>2026-12-14T00:00:00Z</updated>
+<author><name>M. Sujan Islam</name></author>
+<author><name>M. Morsalin Hasan</name></author>
+<author><name>Sabbir Ahamed et al.</name></author>
+<category term="astro-ph.HE"/>
+<summary type="text">Neutron-star merger transport simulations commonly provide neutrino number densities and fluxes, but fast flavor growth depends on unresolved angular distributions. We derive sharp closure-free growth bounds from these moments and quantify the effects of species-specific constraints. In the local, collisionless linear fast limit, we use a mean--fluctuation decomposition and constructive angular completions, together with realizable pressure and finite-support formulations for prescribed wavevectors. We prove that the grouped growth supremum over all compatible angular measures and real three-dimensional wavevectors equals the spectral norm of a real $4\times4$ matrix times the density-weighted self-interaction scale. The maximum fractional reduction relative to the elementary combined geometric--Schur ceiling is $29.29%$. Identical heavy-flavor angular measures yield an exact electron-sector supremum. Finite-cap searches reach at least $99%$ of the grouped supremum in all 120 original synthetic cases and 110 of 120 boundary stress cases. In a survey of 75,279 merger states, all 24,627 available archived Emu evolution rates lie below the grouped ceiling. Independent-species …</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.22228</id>
+<title>Neutrino decay in cosmology: full solution and constraints</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.22228"/>
+<updated>2026-12-14T00:00:00Z</updated>
+<author><name>Steen Hannestad</name></author>
+<author><name>Thomas Tram</name></author>
+<category term="astro-ph.CO"/>
+<category term="hep-ph"/>
+<summary type="text">We study the decay of a massive active neutrino into a massless active neutrino and a massless scalar, $ν_H \leftrightarrow ν_\ell + \varphi$, including the inverse decay and the full quantum statistics of all three particles. We solve the momentum-dependent Boltzmann equations at the background and the linear perturbation level in the Einstein-Boltzmann solver CLASS++, and use the solution to build two cheaper descriptions: one with a few momentum moments of the daughters, and a relaxation-time approximation calibrated on the measured isotropisation rate. Both reproduce the CMB spectra of the full solution to about 0.1%. The measured rate has terms of order $γ^{-3}$ and $γ^{-5}$ in the Lorentz factor of the parent. The first is important far from detailed balance, and the second dominates close to it, at the decay rates that affect the CMB. We then confront the model with data, and in order to compute posteriors and profile likelihoods we have used the likelihood emulator CLiENT. With Planck, DESI and Pantheon+ we find $τ_0 &gt; 3.8\times 10^6$s at 95% for the rest-frame lifetime of a 0.05eV neutrino, with a prior flat in the decay rate. This corresponds to $g &lt; 2.1\times 10^{-10}$ …</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2612.18856</id>
@@ -266,38 +278,6 @@
 <category term="nucl-th"/>
 <category term="hep-ph"/>
 <summary type="text">We study hot isentropic hybrid stars with a color-superconducting quark core and a hyperonic hadronic mantle. Quark matter is described by a nonlocal chiral quark model with scalar, vector and diquark interactions, and hadronic matter by the DD2 density dependent relativistic mean-field model extended with hyperons and the $φ$ meson. A scan of quark couplings and bag pressure in cold matter shows that the transition chemical potential controls the quark-core size, while the quark couplings set the maximum mass. We select two sets with the same quark phase and $M_{\max}\simeq 2.06\, M_\odot$ that deconfine before (set A) and after (set B) the hyperon onset, and study them at $s/n_B=1-5$, with trapped neutrinos ($Y_l=0.4$) and in neutrino-free matter. The mixed phase joining the isentropes has ends at different temperatures: matter heats up as it deconfines at low entropy and cools down at high entropy. At finite entropy the sets become similar: trapped neutrinos lower the transition density and suppress hyperons, whereas temperature populates them, giving about 10\% or more hyperons at the transition for $s/n_B\gtrsim 3$. In neutrino-free matter at low entropy, hyperons delay the …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.15108</id>
-<title>Superheavy Dark Matter Decaying through Clockwork-Suppressed Portal - Probing "$ν$-Nightmare Dark Matter" with KM3-230213A?</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.15108"/>
-<updated>2026-12-09T00:00:00Z</updated>
-<author><name>O. Deligny</name></author>
-<category term="hep-ph"/>
-<summary type="text">We present a model of superheavy dark matter in which the feeble coupling responsible for its lifetime emerges from the clockwork mechanism. The dark matter particle is a fermion $χ$ of mass $M_χ\sim10^9$~GeV, identified with the chiral mode of a clockwork chain that is exponentially localised at one end, the mass being generated by a Majorana term at that end, whereas the decay products are located at the opposite end. Its effective coupling is consequently suppressed exponentially with the length of the chain, starting from fundamental parameters of order one. A $Z_2$ symmetry, the locality of the interactions and an approximate lepton-number symmetry forbid the faster decay channels, and no hierarchy problem is generated for the Higgs mass. The dominant decay channel produces a right-handed neutrino and a light pseudo-Goldstone scalar, with no Standard Model particles in the final state, and hence no electroweak or QCD cascade and no gamma ray. Active neutrinos appear only through the oscillation of the pseudo-Dirac right-handed neutrinos over cosmological distances. The model therefore provides a testable framework for a neutrino-only, extragalactic and isotropic signal with a …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.14546</id>
-<title>Non-Abelian Vector Dark Matter via an Axion Portal</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.14546"/>
-<updated>2026-12-09T00:00:00Z</updated>
-<author><name>Fatemeh Afzalzadeh</name></author>
-<author><name>Sepehr Hassanabadi</name></author>
-<author><name>Sara Khatibi</name></author>
-<category term="hep-ph"/>
-<summary type="text">We investigate a multi-component dark matter framework featuring a non-Abelian $SU(2)_R$ hidden sector that communicates with the Standard Model (SM) via an axion-like particle (ALP) portal. In this construction, the massive $SU(2)_R$ gauge bosons are mass-degenerate and serve as viable dark matter candidates. Because ALP interactions with SM fermion fields are loop-induced and suppressed by the symmetry-breaking scale $f_a$, the model naturally evades stringent direct detection limits. Assuming thermal equilibrium in the early universe, we evaluate dark matter production via the thermal freeze-out mechanism and demonstrate that the observed relic abundance can be successfully reproduced across a wide range of dark matter and ALP masses. Finally, we confront the viable parameter space with a comprehensive set of constraints from indirect detection, terrestrial collider searches, beam-dump experiments, and astrophysical cooling bounds, identifying promising near-resonant and unexcluded windows.</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.14439</id>
-<title>Regarding the Nature of Neutrinos and Quantum Magic</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.14439"/>
-<updated>2026-12-09T00:00:00Z</updated>
-<author><name>Hieu The Pham</name></author>
-<author><name>Martin Spinrath</name></author>
-<category term="hep-ph"/>
-<category term="hep-th"/>
-<category term="nucl-th"/>
-<summary type="text">The question if neutrinos are Dirac or Majorana fermions is an open issue. Recently, there have been hints that Nature might prefer parameters which are computationally less complex which can be measured in terms of a quantity called magic. In this paper we discuss the question if the production of Dirac or Majorana neutrinos in a simplified setup motivated by the early Universe leads to more magic. For realistic parameters Dirac neutrinos are associated with much less magic.</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2612.18947</id>
@@ -449,19 +429,6 @@
 <summary type="text">Reactor antineutrino-electron scattering measures the weak mixing angle at a momentum transfer of a few MeV, but in a detector tens of meters from a reactor core the backgrounds exceed the signal by orders of magnitude. Earlier studies projected sensitivities for an assumed background rejection; we instead determine the detector performance that a given precision requires. We consider a hydrogen-rich organic scintillator 24 m from a 2.8 GW$_{\rm th}$ core under about 20 m.w.e. An uncertainty of 0.006 on $\sin^2θ_W$, the precision of all neutrino data combined, then requires, at 10 t$\cdot$yr, an electron selection that passes no more than a few times $10^{-4}$ of $γ$ rays. Under our background model, the same selection must reject positrons from cosmogenic $^{11}$C and from untagged inverse beta decay events more strongly than ortho-positronium tagging can. With a $γ$ selection at this limit, the background must also be as stable between reactor-on and reactor-off periods as the 0.4% hardware stability demonstrated by TEXONO, and, for these requirements to hold, the calibrations of the signal and its normalization must be known to about 0.5%. These requirements lie beyond any …</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2612.14311</id>
-<title>Probing Charged Lepton Flavor Violating Interactions via $μ^+\to e^+γγ$ and $\mathrm{M}\toγγ$</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.14311"/>
-<updated>2026-12-09T00:00:00Z</updated>
-<author><name>Siyuan Chen</name></author>
-<author><name>Shihan Zhao</name></author>
-<author><name>Yinyuan Huang et al.</name></author>
-<category term="hep-ex"/>
-<category term="hep-ph"/>
-<category term="physics.ins-det"/>
-<summary type="text">The neutrinoless diphoton decay $μ^+\to e^+γγ$ and muonium annihilation $\mathrm{M}\toγγ$ probe charged lepton flavor violation involving two photons. We present the detector concept and expected sensitivity of the proposed experiment. Based on Geant4 simulations, McMule background calculations, and profile likelihood analyses, one year of data taking at a muon rate of $10^7\,μ^+/\mathrm{s}$ would reach expected upper limits of $9.4\times10^{-14}$ on $\mathcal{B}(μ^+\to e^+γγ)$ and $7.3\times10^{-13}$ on $\mathcal{B}(\mathrm{M}\toγγ)$ at $90\%$ confidence level. This experiment would improve the Crystal Box limit on $\mathcal{B}(μ^+\to e^+γγ)$ by nearly three orders of magnitude and conduct the first dedicated search for $\mathrm{M}\toγγ$. Such direct searches do not rely on the loop-level relation to $μ^+\to e^+γ$. Moreover, since $\mathrm{M}\toγγ$ is strongly suppressed for local dimension-7 Rayleigh operators, any observed signal would point to physics beyond this framework.</summary>
-</entry>
-<entry>
 <id>https://arxiv.org/abs/2612.21071</id>
 <title>Probing very-light axion-like particles using the X-ray transparency of galaxy clusters with $NewAthena$/X-IFU</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.21071"/>
@@ -522,6 +489,38 @@
 <category term="astro-ph.CO"/>
 <category term="hep-ph"/>
 <summary type="text">A $\sim$20 GeV gamma-ray excess recently reported at high latitudes in the Fermi-LAT survey has been claimed to trace the morphology of dark matter (DM) annihilation, representing a possible discovery of $\sim$TeV particle DM. We confirm the existence of this excess and find that while it appears robust to a variety of systematic tests - most importantly the choice of diffuse background model for Milky Way continuum emission - it does not have a spatial morphology consistent with that expected from DM annihilation. We show that the excess has features strongly correlated with the Fermi bubbles: it extends north and south of the Galactic center, but not along the plane, and is much brighter in the south, with the asymmetry largely tracking the bubbles' southern cocoon. This conclusion is reached by analyzing the data in subregions and also by deforming the morphology of the DM annihilation template using a Fourier-Bessel expansion and Gaussian process models; we test against hundreds of diffuse models, including a custom model we develop that realizes performance similar to the Fermi-LAT Collaboration's data-driven Galactic diffuse model while preserving sensitivity to large-scale …</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.22651</id>
+<title>Direct Detection of Light Dark Matter via Nitrogen-Vacancy Spin Transitions</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.22651"/>
+<updated>2026-12-14T00:00:00Z</updated>
+<author><name>Kai Ma</name></author>
+<category term="hep-ph"/>
+<category term="cond-mat.mtrl-sci"/>
+<category term="quant-ph"/>
+<summary type="text">We propose a mechanism for the direct detection of light dark matter (DM) based on localized spin transitions in negatively charged nitrogen-vacancy (${\rm NV}^{-}$) centers in diamond. The intrinsic zero-field spin splitting of $11.9\,μ{\rm eV}$ extends the kinematic mass reach of elastic scattering down to a few eV. For a $100\,{\rm g}$ diamond target with an ${\rm NV}^{-}$ concentration of $10$ ppm and a one-year exposure, assuming negligible backgrounds and a detection efficiency of $100\%$, the projected $90\%$ C.L. sensitivity to the spin-dependent DM--electron cross section reaches $2.1\times10^{-42}\,{\rm cm^2}$ at $m_χ\simeq22\,{\rm eV}$. Inelastic scattering provides access to theoretically motivated $μ{\rm eV}$-scale dark-sector mass splittings, while exothermic and absorptive scattering extend the kinematic mass reach well below the eV scale. Although the low-mass projections are subject to astrophysical constraints, the projected sensitivity to absorptive scattering is up to four orders of magnitude stronger than the existing CDEX-10 constraint in the mass range $130\,{\rm eV}\lesssim m_χ\lesssim600\,{\rm eV}$.</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.22567</id>
+<title>The Georgi-Machacek model in a left-right gauge theory</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.22567"/>
+<updated>2026-12-14T00:00:00Z</updated>
+<author><name>Xiaokang Du</name></author>
+<author><name>Zhuang Li</name></author>
+<author><name>Yusi Pan et al.</name></author>
+<category term="hep-ph"/>
+<summary type="text">We propose to discuss a realization of the Georgi-Machacek (GM) type extension of the left-right (LR) symmetric model, in which the aligned vacuum expectation values of a real $SU(2)_L \times SU(2)_R$ bitriplet can reach tens of GeV without spoiling $ρ\approx 1$ at tree level. In the presence of the bitriplet and a light self-dual bidoublet, a tree-level custodial-preserving part of the left-right symmetric scalar potential can be constructed, which can give an aligned local minimum for both of them. We calculate the one-loop threshold correction from heavy gauge bosons to the difference between the triplet mass-squared parameters. The bitriplet current allows $W_R^\pm$ to decay into $H_5^{\pm\pm}H_5^\mp$. In the $W^\pm W^\pm W^\mp Z$ final state, the same-sign $WW$ and $WZ$ invariant masses peak near the quintuplet mass. For the benchmark inputs, the cross section for this cascade summed over both $W_R$ charges is 31.9 fb at a 100 TeV proton collider. Mu3e Phase I and nEXO can test the lepton benchmark through $μ\to 3e$ and ${}^{136}\mathrm{Xe}$ neutrinoless double beta decay, respectively.</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.22566</id>
+<title>Discrepancy between boron-to-carbon ratio and the spectra of primary cosmic rays</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.22566"/>
+<updated>2026-12-14T00:00:00Z</updated>
+<author><name>Ankit Hariram Yadav</name></author>
+<author><name>Satyendra Thoudam</name></author>
+<category term="astro-ph.HE"/>
+<summary type="text">New space-based measurements of cosmic rays up to energies of $\sim\,10^5$ GeV/nucleon by the AMS-02, CALET and DAMPE experiments have revealed puzzling features in the energy spectra and secondary-to-primary flux ratios of cosmic rays. Within a standard diffusion model of cosmic-ray propagation in the Galaxy, we show that propagation parameters determined from the observed boron-to-carbon ratio fail to reproduce the measured spectra above $\sim\,10^3$ GeV/nucleon, in contrast to general predictions. This result follows from a comprehensive analysis of multiple cosmic-ray species from protons to iron combined with the boron-to-carbon ratio within a Bayesian framework using Markov Chain Monte Carlo technique. We demonstrate that introducing a rigidity dependent hardening in the source spectrum does not resolve the discrepancy consistently across all species. We find that the inclusion of a nearby cosmic-ray component, in addition to the source hardening, offers a plausible solution to this issue while simultaneously explaining all the observed spectral features up to $\sim\,2\times 10^5$ GeV/nucleon.</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2612.21720</id>
@@ -809,19 +808,6 @@
 <summary type="text">The halo occupation distribution (HOD) has been widely used as a framework for understanding the co-evolution of active galactic nuclei (AGN) and their host dark matter halos, but collapsing the accretion state of a halo's black hole population into a single occupation number above a luminosity threshold discards physically important information about duty cycles and fueling modes. We use a new definition of the conditional luminosity function (CLF) of AGN, a generalization of the AGN HOD, and measure it directly from the IllustrisTNG simulation over $0.1 \le z \le 3$. We show that a two-component model consisting of a Schechter function plus a constrained lognormal term provides a good description of the CLF across the halo mass and redshift range, with the lognormal component required to capture a bright-end excess. Using a joint Markov Chain Monte Carlo analysis of the global AGN luminosity function and real-space two-point correlation function, we investigate which components of the CLF can be identified from these complementary observables. With a simple analytic prescription for redshift evolution, the model reproduces the non-monotonic halo-mass dependence of the AGN …</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2612.14868</id>
-<title>First evidence for a light axion-like particle in the CMB</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.14868"/>
-<updated>2026-12-09T00:00:00Z</updated>
-<author><name>Amogh Srivastav</name></author>
-<author><name>Rishi Khatri</name></author>
-<author><name>Subhabrata Majumdar</name></author>
-<category term="astro-ph.CO"/>
-<category term="hep-ph"/>
-<category term="hep-th"/>
-<summary type="text">We report the first-ever evidence for a light axion-like particle (ALP) in the cosmic microwave background (CMB) data. The spectral shape of the resonant conversion of CMB photons to ALPs is almost indistinguishable from the CMB temperature anisotropies in Planck data. Standard component separation algorithms cannot remove the ALP distortion, which manifests as an anomalous decrement in CMB temperature maps. Resonant conversion of the CMB photons to ALPs explains all qualitative features of the recently reported $3-4σ$ temperature decrement signal, including its profile as a function of the impact parameter and its behaviour as a function of the filament density. The ALP mass determines the shape of the temperature profile, while the amplitude of the signal depends on the product of the photon-ALP coupling $g_{aγ}$ and the root-mean-square magnetic field at resonance $B_{\rm rms}$. The values of the ALP parameters that best explain all observed features fall in the range $2.8 \times10^{-14}\lesssim m_a\lesssim 3.5\times 10^{-14}$ eV and $2.7\times 10^{-10}\lesssim g_{aγ}B_{\rm rms}\lesssim 4.2 \times10^{-10}\,{\rm GeV^{-1}\, nG}$.</summary>
-</entry>
-<entry>
 <id>https://arxiv.org/abs/2612.21163</id>
 <title>Dark matter search over a 1 GHz band with a continuously tuned high-Q superconducting cavity</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.21163"/>
@@ -898,6 +884,39 @@
 <author><name>David Alonso et al.</name></author>
 <category term="astro-ph.CO"/>
 <summary type="text">We present an analysis of weak lensing observables using the two-loop Effective Field Theory of Large Scale Structure (EFTofLSS), using previously created emulators for the individual integral loop contributions, evaluated independently of their counterterm coefficients. We couple these loop emulators to a new, cosmology-dependent symbolic emulator for the EFT breakdown scale $k_{\rm fail}$, within a fully differentiable, JAX-based inference pipeline. Validated against mock nonlinear matter power spectra, the recovered counterterms show mild sensitivity to the assumed dark-energy dynamics $Λ$CDM versus $w_0w_a$CDM) and shift systematically under baryonic feedback, indicating a partial degeneracy between the two effects. Applied to cosmic microwave background (CMB) lensing from Planck, Atacama Cosmology Telescope, and South Pole Telescope combined with Planck $TT$, $TE$, $EE$, and to DES Year 3 cosmic shear, we measure the amplitude of the EFT counterterms, with constraints largely driven by the cosmic shear data. The corresponding constraints on $S_8$ are $0.8129^{+0.0162}_{-0.0148}$ for CMB TTTEEE+Lensing, $0.7546^{+0.0342}_{-0.0368}$ for DES, and $0.8270^{+0.0090}_{-0.0091}$ for …</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.22776</id>
+<title>Towards a new probe of solar coronal fields via the daily cosmic-ray shadow</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.22776"/>
+<updated>2026-12-14T00:00:00Z</updated>
+<author><name>Dylan M. H. Leung</name></author>
+<author><name>John F. Beacom</name></author>
+<author><name>Jung-Tsung Li et al.</name></author>
+<category term="astro-ph.HE"/>
+<category term="astro-ph.SR"/>
+<summary type="text">Solar coronal magnetic fields, which shape the magnetic environment of the solar system, are not adequately understood. These fields also shape the solar cosmic-ray shadow, a deficit of Galactic cosmic rays caused by physical absorption and magnetic deflection. We develop the first detailed theoretical framework to predict the daily time dependence of the solar shadow, especially its morphology, which is irregular when not averaged over long time periods. Through a series of cosmic-ray backtracing simulations of increasing complexity, we show how different coronal magnetic structures affect the shadow morphology. We also show that these effects occur primarily within a narrow radial zone of the low corona, approximately 1.05--1.35$R_\odot$ for 1--100 TeV cosmic rays, with low-coronal loops playing an important role. Building on this, we develop a fast analytical forward calculation that adequately approximates our full calculation. Overall, our results show that the solar shadow could be a powerful new probe of coronal magnetic fields. Excitingly, the Large High Altitude Air Shower Observatory (LHAASO) has demonstrated the statistics needed to measure the daily solar shadow …</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.22709</id>
+<title>Probing High-Frequency Gravitational Waves in Large Underground Experiments</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.22709"/>
+<updated>2026-12-14T00:00:00Z</updated>
+<author><name>Hongliang Tian</name></author>
+<author><name>Yuanlin Gong</name></author>
+<author><name>Lei Wu et al.</name></author>
+<category term="hep-ph"/>
+<category term="hep-ex"/>
+<summary type="text">We propose to search for High-Frequency Gravitational Waves (HFGWs) in large underground detectors via inverse graviton photoproduction, $g+X\toγ+X$, using the electromagnetic energy deposited by the outgoing photon $γ$. We calculate the tree-level cross sections $σ$ for atomic targets $X$, including all channels from graviton -matter and -photon couplings. Above the atomic screening scale, $t$-channel photon exchange gives rise to a $1/q^2$ enhancement of $dσ/dq^2$ at small momentum transfers, favoring forward scattering when the incident energy is sufficiently high. In the energy ranges probed here, the small target recoil allows the outgoing photon to carry nearly all of the incident graviton energy. Using published data from large underground experiments, such as PandaX-4T, XENONnT, LZ, Borexino, and Super-Kamiokande~IV, We derive leading laboratory limits spanning keV to MeV scale. Below $2\times10^{20}\,\mathrm{Hz}$, liquid-xenon experiments constrain the characteristic strain $h_c$ to as low as $2.00\times10^{-27}$, while the larger neutrino-detector exposures yield limits reaching $2.81\times10^{-31}$. These results extend the laboratory reach of CAST and complement …</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.22344</id>
+<title>Coupled Nucleon Transport and Normalization-Dependent Multimessenger Emission in Compact Seyfert Coronae</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.22344"/>
+<updated>2026-12-14T00:00:00Z</updated>
+<author><name>Peng-Fei Yin</name></author>
+<category term="astro-ph.HE"/>
+<summary type="text">Photomeson interactions in compact coronae of Seyfert galaxies can efficiently convert accelerated protons into neutrons, which may escape before returning to the charged population. We investigate how neutron escape affects neutrino and cascade photon emission from NGC 1068 by comparing coupled nucleon transport with the continuous-energy-loss (CEL) approximation. In both calculations, we solve for the particle distributions and the electromagnetic cascade self-consistently. Separate controlled tests with a fixed photon field identify neutron escape as the main cause of charged nucleon depletion near the spectral peak in the fiducial model. At fixed seed injection, the full transport calculation yields 1.5-15 TeV neutrino and 0.1-100 MeV cascade photon energy fluxes of 0.11 and 0.09 times the CEL predictions, respectively. Matching the pressure of the charged nucleons to the CEL value requires an enhancement factor of 10.8 in the seed injection rate and brings the flux ratios to 1.2 and 0.9. Matching the charged pressure also generally improves agreement with CEL across the other coronal models and Seyfert galaxies considered, although the residual differences depend on the …</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2612.20102</id>
@@ -977,17 +996,6 @@
 <category term="astro-ph.CO"/>
 <category term="gr-qc"/>
 <summary type="text">Can the running of the Einstein--Hilbert couplings generate both an inflationary plateau and the observed amplitude $A_s$ of primordial curvature perturbations? We integrate the coupled gravitational renormalization-group (RG) flow with and without matter and implement the curvature scale prescription $k^2=ξR$ at the action level, where $k$ is the RG cutoff, $R$ the Ricci scalar, and $ξ&gt;0$ a dimensionless parameter. The resulting scalaron drives inflation through the end of accelerated expansion. At 60 Einstein-frame e-folds, the pure-gravity trajectory gives a viable scalar spectral index and tensor fraction for some $ξ$, but among the values tested in $0.1\leqξ\leq15.3$, its smallest formal scalar power is $A_s\simeq18$. Standard Model matter reverses the sign of the infrared slope of the dimensionless cosmological coupling. This sign reversal generates a positive contribution to the induced $R^2$ coefficient proportional to $ξ^2$ and suppresses the scalar power accordingly. In the large-$ξ$ matter regime, the scalar spectral index $n_s\simeq0.9673$ and tensor-to-scalar ratio $r\simeq0.00307$ are insensitive to moderate variations in $ξ$ at fixed e-fold number. The scalar …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.14266</id>
-<title>Separating mean-field and correlated spectral-function contributions with realistic correlated nucleon kinematics in the NuWro and NEUT event generators</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.14266"/>
-<updated>2026-12-09T00:00:00Z</updated>
-<author><name>Rwik Dharmapal Banerjee</name></author>
-<author><name>Jake McKean</name></author>
-<category term="hep-ph"/>
-<category term="nucl-th"/>
-<summary type="text">We present spectral functions (SFs) of $^{12}$C, $^{16}$O, and $^{40}$Ar in which the mean-field (MF) and correlated (CORR) contributions are calculated and stored separately. We implement these SFs in the NuWro and NEUT Monte Carlo event generators. The MF component is obtained from relativistic mean-field calculations and resolved shell by shell. The CORR component follows the convolution model, allowing the CORR partner nucleon to be sampled conditionally on the struck nucleon's momentum and removal energy, rather than imposing strict back-to-back kinematics. The SFs are benchmarked against inclusive $(e,e')$ scattering data, providing a description comparable to that of previously available SFs. We then compare against exclusive CC$1\mu2p0π$ measurements from MicroBooNE and a monoenergetic missing-energy measurement from JSNS$^{2}$. In MicroBooNE, realistic partner sampling increases the selected cross section by 7% in NuWro and 2% in NEUT, although these effects are smaller than the differences between the generators. In contrast, the JSNS$^{2}$ comparison reveals consistent effects of the partner treatment in both generators, particularly around the two-nucleon threshold …</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2612.21851</id>
@@ -1081,6 +1089,17 @@
 <category term="astro-ph.CO"/>
 <category term="astro-ph.GA"/>
 <summary type="text">A large family of well-motivated models of dark matter and inflationary physics predicts an enhancement of small-scale power relative to the standard Cold Dark Matter (CDM) paradigm. Such scenarios affect the formation and dynamics of small-scale gas structures in the intergalactic medium (IGM) which can be directly probed at high-redshift using the Lyman-$α$ (Ly$α$) forest of high-redshift quasars. These are also sensitive to the hydrodynamical response of the IGM to photo-heating by cosmic reionization at $z &gt; 5$, which erases (pressure-smooths) kpc-scale structures over a timescale of several hundreds of Myr. Capturing these structures, their dynamics, and their effect on the post-reionization IGM likely requires a spatial resolution of a few co-moving kpc or better, higher than typical Ly$α$ forest simulations. This work investigates the interplay between reionization pressure smoothing and enhanced dark matter small-scale structure, focusing on the spatial resolution required to capture these effects. We find that, for the case of a $k^3$ adiabatic enhancement near the boundary of current upper limits from Milky Way satellite galaxies, the highest spatial resolution we can …</summary>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.18714</id>
+<title>No Stream in Gaia DR4: Evidence that Ursa Major III/UNIONS 1 Is a Galaxy</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.18714"/>
+<updated>2026-12-11T00:00:00Z</updated>
+<author><name>Vedant Chandra</name></author>
+<author><name>Neal Dalal</name></author>
+<category term="astro-ph.GA"/>
+<category term="astro-ph.CO"/>
+<summary type="text">Ursa Major III/UNIONS 1 (UMaIII/U1) is the most extreme ultra-faint satellite system known around the Milky Way. It remains uncertain whether this system is a star cluster or the nearest, tiniest dark-matter-dominated dwarf galaxy. N-body simulations predict that for a star cluster to survive over the $\gtrsim 10$ Gyr stellar age of the system, UMaIII/U1 is the stripped remnant of a much more massive cluster that lost most of its stars. These stripped stars should be detectable as a tidal stream around the remnant. We perform a search for this stream in Gaia DR4, sampling over the phase-space uncertainties of the system across several models of the Milky Way's gravitational potential. No significant excess of stars is found along any plausible stream track, excluding at $95\%$ confidence the least-massive surviving star cluster models by a factor of five in stream stellar mass. These results imply that either the system arrived on its present orbit within the past 3 Gyr - implausible given its inner-halo orbit - or that it is a dwarf galaxy tidally protected by dark matter. The dwarf galaxy nature of UMaIII/U1 would place some of the tightest constraints on the particle physics of …</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2612.18703</id>
@@ -1239,36 +1258,5 @@
 <category term="astro-ph.CO"/>
 <category term="astro-ph.GA"/>
 <summary type="text">MOND (Modified Newtonian Dynamics, or Milgromian Dynamics) posits that the mass discrepancies observed in galaxies and systems of galaxies are driven by new physics at low accelerations, below a new constant $a_0\simeq10^{-10}$ m s$^{-2}$, which appears in astronomical data with various different roles. The new physics may be modified gravity, modified inertia, or hybrid models where dark matter particles acquire MOND-like properties. MOND made a number of surprising, successful, a-priori predictions, such as the tight relations between the visible mass distribution and the observed dynamics of the diverse galaxy population at $z \simeq 0$, as well as the fast and early formation of galaxies and galaxy clusters at high $z$. This white paper reviews the successes, challenges, and prospects of the MOND research program. We discuss empirical tests of MOND across all relevant astrophysical systems, from small (Solar System, binary stars, globular clusters) through intermediate (galaxies, galaxy groups, galaxy clusters) to large (cosmology and the cosmic web) scales. We also discuss the theoretical progress in building relativistic MOND theories, some of which are able to reproduce the …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.15266</id>
-<title>Benchmarks for charged Higgs boson searches in the Type-I 2HDM+a model</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.15266"/>
-<updated>2026-12-09T00:00:00Z</updated>
-<author><name>Sofia Zioga</name></author>
-<category term="hep-ph"/>
-<category term="hep-ex"/>
-<summary type="text">The 2HDM+a model is one of the main models used in the searches for dark matter at the LHC. Existing benchmarks have already been ruled out to a large extent by Run 2 searches. In this talk, we show that new signatures emerge when we lift the restrictions imposed by the current benchmarks. We analyse the decay patterns of the charged Higgs bosons in benchmarks with a Type-I Yukawa sector and a non-degenerate BSM Higgs sector, demonstrating that they lead to new experimental signatures, including cascade decays, that remain unexplored.</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.14995</id>
-<title>ALP-Meson Mixing and Diphoton Couplings from ALP-Gluon and ALP-Quark Interactions</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.14995"/>
-<updated>2026-12-09T00:00:00Z</updated>
-<author><name>Jin Hao</name></author>
-<author><name>Jin-Bao Wang</name></author>
-<author><name>Zhi-Hui Guo</name></author>
-<category term="hep-ph"/>
-<summary type="text">The diphoton decay provides an important probe of axion-like particles (ALPs), whose two-photon couplings receive important hadronic contributions from mixing with the neutral pseudoscalar mesons $π^0$, $η$, and $η'$. In this work, retaining the ALP bare mass and allowing for the ALP-gluon and flavor-diagonal ALP derivative couplings to light-quark axial currents, we revisit ALP--$π^0$--$η$--$η'$ mixing in $U(3)$ chiral perturbation theory and compute the ALP mass shift and the two-photon amplitudes of all the four states up to next-to-leading order, including terms linear in strong isospin breaking. We explicitly verify that the ALP mass correction and the full $a\toγγ$ amplitude are independent of the choice of axial quark-field rotation. In the QCD-axion limit, the contributions from the axion-quark couplings vanish up to $\mathcal{O}(1/f_a^2)$ in the axion mass squared and up to $\mathcal{O}(1/f_a)$ in the two-photon coupling, with $f_a$ the axion decay constant. The axion diphoton coupling from the model-independent axion-gluon interaction perfectly agrees with recent lattice QCD determinations. In the ALP case, different ALP-quark couplings yield similar mass corrections and …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.14456</id>
-<title>Non-Invertible CP Symmetries in the Two-Higgs-Doublet Model</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.14456"/>
-<updated>2026-12-09T00:00:00Z</updated>
-<author><name>Hajime Otsuka</name></author>
-<category term="hep-ph"/>
-<category term="hep-th"/>
-<summary type="text">We classify the quantum realizations of generalized CP in the renormalizable two-Higgs-doublet model using finite topological walls coupled to hypercharge flux. We first determine whether a given CP symmetry of the scalar potential and Yukawa interactions survives as an ordinary quantum symmetry. If the transformation has no ordinary realization, we give necessary and sufficient conditions for a finite wall to realize CP as a non-invertible symmetry. In particular, we demonstrate that at the hypercharge angle $θ_Y=π/4$, a lepton-specific (Type-X) model has two non-invertible CP symmetries. One exchanges the two Higgs vacua, whereas the other remains unbroken in each vacuum and forbids an electron electric dipole moment. The Witten effect induces an electric charge on a given magnetic probe in each vacuum. We find that $θ_Y$ and the phases of the fermion mass determinants fix the sum of these two charges modulo the elementary charge $e$. At the minimum purely electromagnetic flux $6π/e$, the opposite charges required by ordinary CP are absent from both vacua.</summary>
 </entry>
 </feed>
