@@ -83,23 +83,33 @@ def main() -> None:
                 print(f"  ok   {rel['group']:<9} {rel['year']} {ordering.upper()}  "
                       f"{rel['reported_splitting']} → Δm² = {want:.4f} (1e-3 eV²)")
 
-    # A converted inverted-ordering value must not come out on the wrong side
-    # of the normal-ordering one for the same release: |Δm²|(IO) < |Δm²|(NO)
-    # in every published global fit, and a sign slip would flip that.
+    # The δm²/2 shift must go the right way in each ordering, which follows
+    # from the definitions and not from any fit: |Δm²| < |Δm²₃₁| in NO and
+    # |Δm²| > |Δm²₃₁| in IO; |Δm²| < |Δm²₃ℓ| in both (Δm²₃ℓ is Δm²₃₂ in IO).
+    # A sign slip flips it. (An earlier check required |Δm²|(IO) < |Δm²|(NO);
+    # that is empirical and fails for Valencia 2026, arXiv:2612.18488.)
     for rel in doc["releases"]:
         if rel["group"] == "bari":
             continue
-        no, io = our_Dm2(rel, "no"), our_Dm2(rel, "io")
-        if no and io and not (io["best"] < no["best"]):
-            bad.append(f"{rel['group']} {rel['year']}: |Δm²| IO {io['best']:.4f} "
-                       f"is not below NO {no['best']:.4f} — check the sign of the shift")
+        kind = rel.get("reported_splitting")
+        for ordering in ("no", "io"):
+            got = our_Dm2(rel, ordering)
+            rep = ((rel.get("values") or {}).get(kind) or {}).get(ordering)
+            if not got or not rep:
+                continue
+            above = kind == "abs_Dm2_31" and ordering == "io"
+            ok = got["best"] > abs(rep["best"]) if above else got["best"] < abs(rep["best"])
+            if not ok:
+                bad.append(f"{rel['group']} {rel['year']} {ordering.upper()}: |Δm²| "
+                           f"{got['best']:.4f} on the wrong side of reported "
+                           f"{rep['best']:.4f} — check the sign of the shift")
 
     if bad:
         print("\n  ! conversion problems:")
         for b in bad:
             print("      " + b)
         sys.exit(1)
-    print(f"\nall {checked} conversions agree with the identity, and IO stays below NO")
+    print(f"\nall {checked} conversions agree with the identity, with the shift on the right side")
 
     _check_quantified_scale()
 

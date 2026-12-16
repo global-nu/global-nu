@@ -548,6 +548,36 @@ releases:
         "no": {best: 2.55, s3: [2.47, 2.63]}
         "io": {best: 2.45, s3: [2.37, 2.53]}
 
+  - group: valencia
+    year: 2026
+    arxiv: "2612.18488"
+    journal: "arXiv:2612.18488 [hep-ph], preprint"
+    title: "Global fit analysis of neutrino oscillations in the JUNO era"
+    convention: "|Dm2_31| quoted for both orderings"
+    reported_splitting: abs_Dm2_31
+    table: "Table I"
+    note: >-
+      Preprint posted 11 December 2026, data as of December 2026, with JUNO,
+      SNO+ and the final Daya Bay and RENO reactor data. The 2sigma range of
+      sin2_th23 in inverted ordering is two disjoint intervals; only the
+      3sigma ranges, which are single intervals, are recorded here, as for the
+      other Valencia releases.
+    values:
+      dm2:       {"any": {best: 7.42, s3: [7.22, 7.63]}}
+      sin2_th12: {"any": {best: 3.033, s3: [2.866, 3.208]}}
+      sin2_th13:
+        "no": {best: 2.212, s3: [2.046, 2.376]}
+        "io": {best: 2.231, s3: [2.063, 2.388]}
+      sin2_th23:
+        "no": {best: 5.46, s3: [4.40, 5.87]}
+        "io": {best: 5.57, s3: [4.40, 5.89]}
+      delta_pi:
+        "no": {best: 1.08, s3: [0.74, 1.96]}
+        "io": {best: 1.54, s3: [1.17, 1.87]}
+      abs_Dm2_31:
+        "no": {best: 2.506, s3: [2.461, 2.553]}
+        "io": {best: 2.440, s3: [2.379, 2.484]}
+
 # Papers considered for this register and not included, with the reason. Kept
 # here so a physicist who knows one of these papers finds the answer in the
 # file rather than wondering whether it was simply missed.
