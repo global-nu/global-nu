@@ -5,90 +5,97 @@
 <subtitle>Summaries written automatically with AI from fetched sources; each links to its source.</subtitle>
 <link rel="alternate" type="text/html" href="https://global-nu.org/news.html"/>
 <link rel="self" type="application/atom+xml" href="https://global-nu.org/data/feeds/news.atom"/>
-<updated>2026-12-16T11:32:37+00:00</updated>
+<updated>2026-12-17T06:46:24+00:00</updated>
 <author><name>global-nu.org, Bari group</name></author>
 <entry>
-<id>https://global-nu.org/news/1fd51b22b9e02851</id>
+<id>https://global-nu.org/news/9173fbe6d7539c15</id>
 <title>DUNE construction</title>
 <link rel="alternate" href="https://www.colorado.edu/physics/2026/12/14/cu-physicists-help-build-next-big-particle-physics-experiment-construction-begins-dune"/>
-<updated>2026-12-16T11:32:37+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Construction is underway at the DUNE far site. A research team at the University of Colorado is working on a prototype of the near detector, which will be housed at Fermilab.</summary>
+<updated>2026-12-17T06:46:24+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Construction is underway at the DUNE far site. At Fermilab, a research team at the University of Colorado is working on a prototype of the near detector, which will be housed at the laboratory.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/e9725d0fe4de3b2e</id>
+<id>https://global-nu.org/news/280526f883c5d13c</id>
 <title>IceCube-Gen2 funding</title>
 <link rel="alternate" href="https://icecube.wisc.edu/news/awards/2026/12/the-u-s-national-science-foundation-award-propels-the-next-generation-of-icecube/"/>
-<updated>2026-12-16T11:32:37+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The U.S. National Science Foundation awarded IceCube a $17.5 million Mid-scale Research Infrastructure-1 award. It supports the design and development of IceCube-Gen2, the proposed extension of IceCube.</summary>
+<updated>2026-12-17T06:46:24+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The U.S. National Science Foundation awarded the IceCube Neutrino Observatory a $17.5 million Mid-scale Research Infrastructure-1 award last week. The award supports the design and development of IceCube-Gen2, the proposed extension of IceCube.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/67eea71195758dbc</id>
-<title>Halzen and the Nobel Prize</title>
+<id>https://global-nu.org/news/73977edcf1e4a26d</id>
+<title>IceCube Nobel Week</title>
 <link rel="alternate" href="https://icecube.wisc.edu/news/awards/2026/12/francis-halzen-honored-during-nobel-week-2026/"/>
-<updated>2026-12-16T11:32:37+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Francis Halzen, IceCube principal investigator, was among the 2026 Nobel laureates honoured in Stockholm during Nobel Week. The Physics prize was awarded for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin.</summary>
+<updated>2026-12-17T06:46:24+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. IceCube principal investigator Francis Halzen was among the 2026 Nobel laureates honoured in Stockholm this week. The Physics prize was awarded for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/6f945b0681fde1ed</id>
-<title>Lake Vermilion detectors</title>
-<link rel="alternate" href="https://www.timberjay.com/stories/seven-neutrino-detectors-deployed,52465"/>
-<updated>2026-12-16T11:32:37+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Fermilab deployed seven of the ten neutrino detectors in Lake Vermilion before ending the work for the season. The detectors are now gathering data to study the behaviour of accelerator-sourced neutrinos in open water.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/89e8cca65fbe738d</id>
-<title>KM3NeT Lorentz invariance</title>
+<id>https://global-nu.org/news/40cadc9f9899a0a4</id>
+<title>KM3NeT Lorentz tests</title>
 <link rel="alternate" href="https://physicsworld.com/a/underwater-neutrino-detector-sets-new-limits-on-einsteins-special-relativity/"/>
-<updated>2026-12-16T11:32:37+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Physics World reports that the KM3NeT collaboration found no violation of Lorentz invariance, setting new limits on special relativity with an underwater neutrino detector.</summary>
+<updated>2026-12-17T06:46:24+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The KM3NeT collaboration set new limits on violations of special relativity with its underwater neutrino detector. According to Physics World, it found no violation of Lorentz invariance.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/b6c09f74f39eb086</id>
-<title>JUNO water purification</title>
+<id>https://global-nu.org/news/5fa2d7e86aba9572</id>
+<title>Fermilab open-water detectors</title>
+<link rel="alternate" href="https://www.timberjay.com/stories/seven-neutrino-detectors-deployed,52465"/>
+<updated>2026-12-17T06:46:24+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Fermilab deployed seven of ten neutrino detectors in Lake Vermilion before stopping work for the season. The detectors are now taking data to study the behaviour of accelerator-sourced neutrinos in open water.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/75cedbd0a2bfc9bd</id>
+<title>JUNO ultrapure water</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3230793"/>
-<updated>2026-12-16T11:32:37+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. A published paper describes ultrapure water production for JUNO's 20 kton liquid-scintillator detector. JUNO requires a 226Ra concentration below 50 μBq/m3 in the water because it contacts the scintillator directly during filling. The paper reports a measurement system sensitive down to 3.9 μBq/m3 and an optimised 100 t/h production process.</summary>
+<updated>2026-12-17T06:46:24+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. JUNO is a 20 kton liquid-scintillator detector designed primarily to determine the neutrino mass ordering. Because the scintillator is in direct contact with ultrapure water during filling, the water must have a 226Ra concentration below 50 μBq/m3. A recent paper describes a measurement system sensitive down to 3.9 μBq/m3 and an optimised 100 t/h water production process.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/b0b0515f00e0d5f0</id>
-<title>The paper derives neutrino emissivity from Δ-direct-Urca processes in neutron stars containing Δ isobars</title>
+<id>https://global-nu.org/news/f18c11a972f02135</id>
+<title>IceCube at the Pole</title>
+<link rel="alternate" href="https://icecube.wisc.edu/news/life-at-the-pole/2026/12/week-48-at-the-pole-6/"/>
+<updated>2026-12-17T06:46:24+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The IceCube weekly reports from the South Pole describe a busy station. Flights arrived with cargo and more people, and a new winterover was in their first week there.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/6b7c831a58bb2e81</id>
+<title>The paper computes neutrino emissivity from Δ-direct-Urca processes in neutron-star matter, where Δ isobars ma</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3211621"/>
-<updated>2026-12-16T11:32:37+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The paper derives neutrino emissivity from Δ-direct-Urca processes in neutron stars containing Δ isobars. It addresses a contribution to neutron-star cooling that, according to the abstract, had not been explicitly considered before.</summary>
+<updated>2026-12-17T06:46:24+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The paper computes neutrino emissivity from Δ-direct-Urca processes in neutron-star matter, where Δ isobars may appear alongside nucleons and hyperons. The abstract states that the contribution of this process to neutrino emissivity had not been explicitly determined before. This matters for neutron-star cooling, which depends on which Urca processes dominate.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/d0a50d5a948e147e</id>
-<title>The authors compute charged-current (anti)neutrino cross sections on 129Xe and 131Xe, including meson-exchange</title>
+<id>https://global-nu.org/news/cf5be2610c6e159e</id>
+<title>The authors compute charged-current (anti)neutrino scattering cross sections off 129Xe and 131Xe, including me</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3234898"/>
-<updated>2026-12-16T11:32:37+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The authors compute charged-current (anti)neutrino cross sections on 129Xe and 131Xe, including meson-exchange contributions, using the microscopic quasiparticle-phonon model. These cross sections are needed for liquid-xenon detectors, where no directly measured values exist.</summary>
+<updated>2026-12-17T06:46:24+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The authors compute charged-current (anti)neutrino scattering cross sections off 129Xe and 131Xe, including meson-exchange contributions, using the microscopic quasiparticle-phonon model. No directly measured cross sections exist for these nuclei, so calculated ones are needed for liquid-xenon detectors used in dark matter and neutrino searches.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/19232fdf9aadb88e</id>
-<title>The paper proves a no-go theorem: open two-flavour oscillation evolution covariant under rotations of the mass</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3217753"/>
-<updated>2026-12-16T11:32:37+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The paper proves a no-go theorem: open two-flavour oscillation evolution covariant under rotations of the mass-coherence plane is exactly blind to a Majorana phase. A rate anisotropy in the decoherence can act as a phase reference, which defines when a Majorana phase could in principle be seen.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/03723385c9814531</id>
-<title>The authors use solar neutrino-electron scattering data from PandaX-4T and XENONnT to set exclusion limits on </title>
-<link rel="alternate" href="https://inspirehep.net/literature/3211628"/>
-<updated>2026-12-16T11:32:37+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The authors use solar neutrino-electron scattering data from PandaX-4T and XENONnT to set exclusion limits on anomaly-free dark photon models. The strength of the limits is correlated with the leptonic charge assignments of the benchmark models.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/2de49ad232c55e09</id>
-<title>The paper uses solar neutrino measurements from Borexino, SNO and Super-Kamiokande to constrain an ultralight </title>
-<link rel="alternate" href="https://inspirehep.net/literature/3208620"/>
-<updated>2026-12-16T11:32:37+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The paper uses solar neutrino measurements from Borexino, SNO and Super-Kamiokande to constrain an ultralight vector boson of the gauged L_mu - L_tau model, which modifies MSW oscillations through a matter potential in the Sun. It also discusses prospects for JUNO and XLZD.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/f08bb758706623d4</id>
-<title>The paper revisits the 7Be electron-capture measurement of the 7Li recoil peak and uses its measured width to </title>
+<id>https://global-nu.org/news/229cc0cf222cb089</id>
+<title>The authors revisit the measured width of the 7Li recoil peak after K-electron capture of 7Be, reported by Smo</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3232939"/>
-<updated>2026-12-16T11:32:37+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The paper revisits the 7Be electron-capture measurement of the 7Li recoil peak and uses its measured width to infer the spatial extent of the neutrino wave packet. It links the wave-packet size to the production mechanism and the decoherence timescale.</summary>
+<updated>2026-12-17T06:46:24+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The authors revisit the measured width of the 7Li recoil peak after K-electron capture of 7Be, reported by Smolsky et al., to determine the spatial extent of the neutrino wave packet. The size follows from the production mechanism and the subsequent decoherence. The paper relates a laboratory measurement to a quantity that is usually only treated theoretically.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/f9acc008e4b22e55</id>
+<title>The paper proves a no-go theorem: any completely positive trace-preserving evolution of two-flavour oscillatio</title>
+<link rel="alternate" href="https://inspirehep.net/literature/3217753"/>
+<updated>2026-12-17T06:46:24+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The paper proves a no-go theorem: any completely positive trace-preserving evolution of two-flavour oscillations that is covariant under rotations of the mass-coherence plane is blind to a Majorana phase. It also shows how a rate anisotropy in the environment can supply a phase reference. This defines when decoherence could make a Majorana phase observable in oscillations.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/e62065e5ca9feb80</id>
+<title>Motivated by recent cosmological bounds on the sum of neutrino masses that reach or fall below the minimum imp</title>
+<link rel="alternate" href="https://inspirehep.net/literature/3212605"/>
+<updated>2026-12-17T06:46:24+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Motivated by recent cosmological bounds on the sum of neutrino masses that reach or fall below the minimum implied by the normal ordering, the authors test a mass-varying-neutrino cosmology. A pseudo-Nambu-Goldstone boson drives late-time acceleration and sets the neutrino masses. They use CMB, BAO and type Ia supernova data to reconstruct the neutrino-mass evolution and ask whether the apparent tension with oscillation data can be alleviated.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/4961ab5e482ed0b2</id>
+<title>The paper uses the gauged U(1) Lμ-Lτ symmetry with an ultralight vector boson</title>
+<link rel="alternate" href="https://inspirehep.net/literature/3208620"/>
+<updated>2026-12-17T06:46:24+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The paper uses the gauged U(1) Lμ-Lτ symmetry with an ultralight vector boson. Through kinetic mixing, this boson produces an effective matter potential in the Sun that modifies MSW oscillations. The authors use solar neutrino measurements from Borexino, SNO and Super-Kamiokande and discuss prospects for JUNO and XLZD.</summary>
 </entry>
 </feed>
