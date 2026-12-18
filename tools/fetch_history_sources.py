@@ -52,6 +52,7 @@ SOURCES = [
     ("valencia", 2018, "1806.11051"),
     ("valencia", 2020, "2006.11237"),
     ("valencia", 2026, "2612.18488"),
+    ("nufit", 2026, "2612.27390"),
 ]
 
 UA = "global-nu-site/0.1 (https://global-nu.org; antonio.marrone@ba.infn.it)"

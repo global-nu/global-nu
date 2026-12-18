@@ -481,6 +481,37 @@ releases:
         "no": {best: 2.511, s3: [2.450, 2.576]}
         "io": {best: -2.483, s3: [-2.547, -2.421]}
 
+  # NuFIT 7.0 gives two variants in its Table 2: "with ATM-IC23" (their own
+  # analysis of IceCube atmospheric data) and "with ATM-tables" (adding the
+  # chi2 tables of IceCube, Super-Kamiokande and ORCA). The second includes
+  # Super-K atmospheric data, so it is the one taken, as for 6.0 and 6.1.
+  # Every parameter, Δm²21 and sin²θ12 included, differs between NO and IO.
+  - group: nufit
+    year: 2026
+    arxiv: "2612.27390"
+    journal: "arXiv:2612.27390 [hep-ph], preprint"
+    title: "NuFit 7.0: global analysis of three-flavor neutrino oscillations: robustness or fragility of the mass ordering determination"
+    convention: "Dm2_3l = Dm2_31 > 0 (NO), Dm2_32 < 0 (IO)"
+    reported_splitting: Dm2_3l
+    variant: "with ATM-tables (IceCube, Super-K and ORCA atmospheric tables)"
+    table: "Table 2, lower block"
+    values:
+      dm2:
+        "no": {best: 7.449, s3: [7.239, 7.662]}
+        "io": {best: 7.437, s3: [7.227, 7.653]}
+      sin2_th12:
+        "no": {best: 3.038, s3: [2.874, 3.210]}
+        "io": {best: 3.034, s3: [2.871, 3.208]}
+      sin2_th13:
+        "no": {best: 2.237, s3: [2.065, 2.398]}
+        "io": {best: 2.244, s3: [2.086, 2.405]}
+      sin2_th23:
+        "no": {best: 4.80, s3: [4.42, 5.79]}
+        "io": {best: 5.48, s3: [4.46, 5.81]}
+      Dm2_3l:
+        "no": {best: 2.506, s3: [2.462, 2.551]}
+        "io": {best: -2.505, s3: [-2.555, -2.435]}
+
   # --------------------------------------------------------------- Valencia --
   # Valencia quotes |Dm2_31| for BOTH orderings — not Dm2_32 for IO as NuFit
   # does. The conversion to our Dm2 therefore carries the opposite sign in the
