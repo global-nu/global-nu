@@ -1444,10 +1444,9 @@ Dchi2_joint_IO = Dchi2_IO + max(0, +offset)</code></pre>
     &mdash; each file states it in its header.</p>
 </div></details></div></section>
 <section id="s-notation-and-how-to-translate-it"><div class="wrap">
-  <details class="rp-d"><summary><h2>Notation, and how to translate it</h2><span class="rp-d-s">How the mass splittings are defined, a converter, and the comparison with other analyses.</span></summary><div class="rp-d-b">
-  <p class="lede">Different global analyses use different mass-squared variables.
-    Getting the translation wrong is the single easiest way to misread a
-    comparison, so we state ours explicitly.</p>
+  <details class="rp-d"><summary><h2>Notation, and how to translate it</h2><span class="rp-d-s">How the mass splittings are defined, how to translate them, and a converter.</span></summary><div class="rp-d-b">
+  <p class="lede">Different global analyses use different mass-squared variables, so we
+    state ours explicitly, with the exact translation to the others.</p>
 
   <h3>What we use</h3>
   <div class="warn">
@@ -1463,9 +1462,8 @@ Dchi2_joint_IO = Dchi2_IO + max(0, +offset)</code></pre>
     with different precisions, so wherever a single value appears on this page
     the ordering is named beside it. Our LaTeX tables carry
     the same sign. Where a symbol appears <strong>between bars</strong> it is a
-    magnitude on purpose: that is what the comparison with NuFIT and Valencia
-    needs, since those groups quote |&Delta;m&sup2;&#8323;&#8322;| and
-    |&Delta;m&sup2;&#8323;&#8321;|.</p>
+    magnitude on purpose, as in the data files given in
+    |&Delta;m&sup2;&#8323;&#8321;| and |&Delta;m&sup2;&#8323;&#8322;|.</p>
 
   <h3>Translating to &Delta;m&sup2;&#8323;&#8321; and &Delta;m&sup2;&#8323;&#8322;</h3>
   <div class="warn">
@@ -1482,10 +1480,6 @@ IO, on magnitudes:   |Δm²₃₂| = |Δm²| + δm²/2       |Δm²₃₁| = |Δ
     one &Delta;m&sup2; and both &Delta;m&sup2;&#8323;<sub>&ell;</sub> are
     negative, so taking magnitudes exchanges the two roles and the plus sign
     passes to the &laquo;32&raquo;.</p>
-  <p class="lede"><strong>NuFIT</strong> quotes &Delta;m&sup2;&#8323;&#8321; for
-    NO and &Delta;m&sup2;&#8323;&#8322; for IO; the <strong>Valencia</strong> fit
-    quotes |&Delta;m&sup2;&#8323;&#8321;| for <em>both</em>. The comparison table
-    below is labelled accordingly.</p>
 
   <h3 id="convert">From &Delta;m&sup2; to &Delta;m&sup2;<sub>31</sub> and &Delta;m&sup2;<sub>32</sub>: a worked example and a calculator</h3>
   <p class="lede">Our tables also give the atmospheric splitting as &Delta;m&sup2;<sub>31</sub> and
@@ -1582,69 +1576,6 @@ IO, on magnitudes:   |Δm²₃₂| = |Δm²| + δm²/2       |Δm²₃₁| = |Δ
     the scanned range.
     &oplus; separates disjoint allowed intervals.</p>
 
-  <h3>Comparison with other global analyses</h3>
-  <div class="tw"><table>
-    <thead><tr><th>Parameter</th><th>Ord.</th><th class="num">This work</th>
-      <th class="num">NuFIT 6.1</th><th class="num">Valencia</th></tr></thead>
-    <tbody>
-<tr><td>&delta;m&sup2; [10<sup>&minus;5</sup> eV&sup2;]</td><td>NO</td><td class='num'>7.465<sup>+0.072</sup><sub>&minus;0.080</sub><br><span style='opacity:.65;font-size:.85em'>7.239&ndash;7.681</span></td><td class='num'>7.53<sup>+0.10</sup><sub>&minus;0.10</sub><br><span style='opacity:.65;font-size:.85em'>7.24&ndash;7.82</span></td><td class='num'>7.55<sup>+0.22</sup><sub>&minus;0.20</sub><br><span style='opacity:.65;font-size:.85em'>6.98&ndash;8.19</span></td></tr>
-<tr><td></td><td>IO</td><td class='num'>7.439<sup>+0.077</sup><sub>&minus;0.075</sub><br><span style='opacity:.65;font-size:.85em'>7.218&ndash;7.662</span></td><td class='num'>7.53<sup>+0.10</sup><sub>&minus;0.10</sub><br><span style='opacity:.65;font-size:.85em'>7.24&ndash;7.82</span></td><td class='num'>7.55<sup>+0.22</sup><sub>&minus;0.20</sub><br><span style='opacity:.65;font-size:.85em'>6.98&ndash;8.19</span></td></tr>
-<tr><td>sin&sup2;&theta;<sub>12</sub></td><td>NO</td><td class='num'>0.3047<sup>+0.0056</sup><sub>&minus;0.0054</sub><br><span style='opacity:.65;font-size:.85em'>0.2888&ndash;0.3217</span></td><td class='num'>0.3081<sup>+0.0075</sup><sub>&minus;0.0060</sub><br><span style='opacity:.65;font-size:.85em'>0.2893&ndash;0.3295</span></td><td class='num'>0.304<sup>+0.016</sup><sub>&minus;0.016</sub><br><span style='opacity:.65;font-size:.85em'>0.257&ndash;0.355</span></td></tr>
-<tr><td></td><td>IO</td><td class='num'>0.3036<sup>+0.0056</sup><sub>&minus;0.0055</sub><br><span style='opacity:.65;font-size:.85em'>0.2876&ndash;0.3208</span></td><td class='num'>0.3080<sup>+0.0076</sup><sub>&minus;0.0059</sub><br><span style='opacity:.65;font-size:.85em'>0.2892&ndash;0.3295</span></td><td class='num'>0.304<sup>+0.016</sup><sub>&minus;0.016</sub><br><span style='opacity:.65;font-size:.85em'>0.257&ndash;0.355</span></td></tr>
-<tr><td>&Delta;m&sup2;<sub>31</sub> / |&Delta;m&sup2;<sub>32</sub>| [10<sup>&minus;3</sup>]</td><td>NO</td><td class='num'>2.5094<sup>+0.0133</sup><sub>&minus;0.0135</sub><br><span style='opacity:.65;font-size:.85em'>2.4689&ndash;2.5548</span></td><td class='num'>2.5102<sup>+0.0226</sup><sub>&minus;0.0189</sub><br><span style='opacity:.65;font-size:.85em'>2.4500&ndash;2.5764</span></td><td class='num'>2.51<sup>+0.02</sup><sub>&minus;0.03</sub><br><span style='opacity:.65;font-size:.85em'>2.43&ndash;2.58</span></td></tr>
-<tr><td></td><td>IO</td><td class='num'>2.5182<sup>+0.0156</sup><sub>&minus;0.0162</sub><br><span style='opacity:.65;font-size:.85em'>2.4663&ndash;2.5667</span></td><td class='num'>2.4848<sup>+0.0188</sup><sub>&minus;0.0222</sub><br><span style='opacity:.65;font-size:.85em'>2.4211&ndash;2.5466</span></td><td class='num'>2.49<sup>+0.03</sup><sub>&minus;0.02</sub><br><span style='opacity:.65;font-size:.85em'>2.42&ndash;2.57</span></td></tr>
-<tr><td>sin&sup2;&theta;<sub>13</sub></td><td>NO</td><td class='num'>0.02218<sup>+0.00055</sup><sub>&minus;0.00055</sub><br><span style='opacity:.65;font-size:.85em'>0.02049&ndash;0.02384</span></td><td class='num'>0.02250<sup>+0.00053</sup><sub>&minus;0.00061</sub><br><span style='opacity:.65;font-size:.85em'>0.02064&ndash;0.02418</span></td><td class='num'>0.0220<sup>+0.0005</sup><sub>&minus;0.0006</sub><br><span style='opacity:.65;font-size:.85em'>0.0203&ndash;0.0238</span></td></tr>
-<tr><td></td><td>IO</td><td class='num'>0.02228<sup>+0.00055</sup><sub>&minus;0.00055</sub><br><span style='opacity:.65;font-size:.85em'>0.02063&ndash;0.02393</span></td><td class='num'>0.02261<sup>+0.00059</sup><sub>&minus;0.00054</sub><br><span style='opacity:.65;font-size:.85em'>0.02093&ndash;0.02441</span></td><td class='num'>0.0220<sup>+0.0007</sup><sub>&minus;0.0004</sub><br><span style='opacity:.65;font-size:.85em'>0.0204&ndash;0.0238</span></td></tr>
-<tr><td>sin&sup2;&theta;<sub>23</sub></td><td>NO</td><td class='num'>0.4908<sup>+0.0475</sup><sub>&minus;0.0205</sub><br><span style='opacity:.65;font-size:.85em'>0.4439&ndash;0.5735</span></td><td class='num'>0.4701<sup>+0.0170</sup><sub>&minus;0.0137</sub><br><span style='opacity:.65;font-size:.85em'>0.4350&ndash;0.5844</span></td><td class='num'>0.564<sup>+0.015</sup><sub>&minus;0.021</sub><br><span style='opacity:.65;font-size:.85em'>0.423&ndash;0.604</span></td></tr>
-<tr><td></td><td>IO</td><td class='num'>0.5446<sup>+0.0145</sup><sub>&minus;0.0258</sub><br><span style='opacity:.65;font-size:.85em'>0.4408&ndash;0.5819</span></td><td class='num'>0.5499<sup>+0.0132</sup><sub>&minus;0.0156</sub><br><span style='opacity:.65;font-size:.85em'>0.4391&ndash;0.5839</span></td><td class='num'>0.564<sup>+0.015</sup><sub>&minus;0.018</sub><br><span style='opacity:.65;font-size:.85em'>0.427&ndash;0.603</span></td></tr>
-<tr><td>&delta;/&pi;</td><td>NO</td><td class='num'>1.19<sup>+0.16</sup><sub>&minus;0.13</sub><br><span style='opacity:.65;font-size:.85em'>0.79&ndash;1.95</span></td><td class='num'>1.17<sup>+0.15</sup><sub>&minus;0.19</sub><br><span style='opacity:.65;font-size:.85em'>0.70&ndash;2.03</span></td><td class='num'>1.12<sup>+0.16</sup><sub>&minus;0.12</sub><br><span style='opacity:.65;font-size:.85em'>0.76&ndash;2.00</span></td></tr>
-<tr><td></td><td>IO</td><td class='num'>1.52<sup>+0.12</sup><sub>&minus;0.12</sub><br><span style='opacity:.65;font-size:.85em'>1.16&ndash;1.84</span></td><td class='num'>1.53<sup>+0.12</sup><sub>&minus;0.14</sub><br><span style='opacity:.65;font-size:.85em'>1.12&ndash;1.86</span></td><td class='num'>1.50<sup>+0.13</sup><sub>&minus;0.14</sub><br><span style='opacity:.65;font-size:.85em'>1.11&ndash;1.87</span></td></tr>
-    </tbody>
-  </table></div>
-  <p class="lede" style="font-size:14px">Upper line: best fit with 1&sigma;
-    errors. Lower line, in grey: the 3&sigma; range.</p>
-
-  <figure style="margin:26px 0 0">
-    <img width="772" height="425" src="release-2026a/figures/confronto_gruppi.svg" style="width:100%;height:auto"
-         alt="Three global analyses compared with ours. Five observables are
-              shown as a ratio to our best fit; the CP phase is shown as a
-              difference, in units of pi. Each point carries its 1 sigma
-              error bar.">
-  </figure>
-  <div class="cf">
-    <div class="cf-c"><div class="cf-t">How to read it</div><ul>
-      <li><b>One axis for six quantities.</b> Each observable is referred to our own best fit:
-        the vertical line is us.</li>
-      <li><b>Bars are 1&sigma;</b>, for every analysis.</li>
-      <li><b>&delta;<sub>CP</sub> is a difference, not a ratio:</b> it is a phase, so its zero
-        is a convention and a percentage would mean nothing.</li>
-    </ul></div>
-    <div class="cf-c"><div class="cf-t">What not to over-read</div><ul>
-      <li><b>sin&sup2;&theta;<sub>23</sub> in normal ordering:</b> the offset is a choice of
-        octant, not a tension; our 3&sigma; range covers both octants.</li>
-      <li><b>Different data, different treatments:</b> the three analyses do not use the same
-        data sets, nor treat them in the same way.</li>
-      <li><b>So differences beyond the bars</b> are expected, and are not by themselves
-        discrepancies.</li>
-    </ul></div>
-  </div>
-  
-
-  <div class="warn">
-    <b>References and caveats.</b>
-    <p style="margin:9px 0 0">&bull; <b>NuFIT.</b> NuFIT 6.1 (2025), <a href="https://www.nu-fit.org/?q=node/309" rel="noopener noreferrer" target="_blank">www.nu-fit.org</a>, to be cited with JHEP 12 (2024) 216 [<a href="https://arxiv.org/abs/2410.05380" rel="noopener noreferrer" target="_blank">arXiv:2410.05380</a>]. Values <strong>derived by us</strong> from the official &chi;<sup>2</sup> tables with the same procedure as our own (PCHIP on the &chi;<sup>2</sup>, crossings at &Delta;&chi;<sup>2</sup> = 1, 4, 9), not transcribed.
-    <br><b>Source file:</b> <code>v61.release-TByes-NO.txt</code> and
-    <code>v61.release-TByes-IO.txt</code>, the &chi;<sup>2</sup> tables of the
-    NuFIT 6.1 analysis <em>including</em> the tabulated Super-Kamiokande and
-    IceCube atmospheric data, like our data set c (NuFIT also distributes the
-    analysis without them).</p>
-    <p style="margin:9px 0 0">&bull; <b>Valencia.</b> M. T&oacute;rtola, <em>Global fits to neutrino oscillation parameters</em>, Neutrino 2024, Milano, slide 12 (&laquo;Valencia Global Fit, Pre-Nu2024&raquo;, SSM HZ MB22m, with SK atmospheric). <a href="https://zenodo.org/records/12704823" rel="noopener noreferrer" target="_blank">zenodo.org/records/12704823</a><br><b>Converted for IO.</b> Valencia quotes |&Delta;m&sup2;<sub>31</sub>| in <em>both</em> orderings, while we and NuFIT quote |&Delta;m&sup2;<sub>32</sub>| for IO &mdash; a difference of &delta;m&sup2;, three times the error. Their IO entry is therefore shown converted, |&Delta;m&sup2;<sub>32</sub>| = |&Delta;m&sup2;<sub>31</sub>| + &delta;m&sup2;, with the errors combined <em>assuming independence</em>: their covariance is not published. The NO entry needs no conversion.</p>
-    <p style="margin:9px 0 0">&bull; <b>The three analyses do not use identical
-    data sets</b>, nor identical treatments of the same data. Differences
-    exceeding the quoted errors are expected and are not evidence of a
-    discrepancy. Read the table as a comparison of published results, each with
-    its own source stated above, not as a consistency test.</p>
-  </div>
 </div></details></div></section>
 
 
@@ -1744,8 +1675,8 @@ IO, on magnitudes:   |Δm²₃₂| = |Δm²| + δm²/2       |Δm²₃₁| = |Δ
 
 <script src="assets/js/site.js?v=34a44baf" defer></script>
 <script src="assets/js/figure.js?v=778f8d08" defer></script>
-<script src="data/relpage/relpage.js?v=4f637d6e" defer></script>
-<script src="assets/js/release-layout.js?v=eaf15c31" defer></script>
+<script src="data/relpage/relpage.js?v=0c6e8ce1" defer></script>
+<script src="assets/js/release-layout.js?v=0472c795" defer></script>
 <script data-goatcounter="https://global-nu.goatcounter.com/count" async src="assets/vendor/goatcounter/count.js?v=185aa0b9"></script>
 
 </body>

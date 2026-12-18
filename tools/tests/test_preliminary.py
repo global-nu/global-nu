@@ -115,7 +115,10 @@ def main() -> None:
         check("no page calls an older release 'current release'",
               not any('<span class="tag">current release</span>' in pages[u] for u in shows))
         check("home precision chart has the release's point", f"{rid}: 1σ accuracy" in pages["index.html"])
-        check("results comparison is with NuFIT 6.1", "NuFIT 6.1</th>" in pages["results.html"])
+        # Antonio, 2026-12-15 (release page) and 2026-12-18 (this preliminary
+        # page): no comparison with other global analyses.
+        check("results: no comparison with other global analyses",
+              not re.search(r"NuFIT|Valencia|confronto_gruppi", pages["results.html"]))
 
         res = pages["results.html"]
         for marker in ('<section id="chi2-6d-sezione"', "Run it in the browser", "Quick start",

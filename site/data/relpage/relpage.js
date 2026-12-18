@@ -103,7 +103,7 @@ document.getElementById('gal2').innerHTML = F2.map(([k,t])=>
     [/run it/i, "Notebook in the browser", "Redraw every figure, nothing to install", "run", 2],
     [/quick start/i, "Quick start", "Three lines of Python to read a file", "code", 2],
     [/how to read/i, "How to read the tables", "Baselines, offsets, degrees of freedom", "read", 2],
-    [/notation/i, "Notation & comparison", "|Δm²|, Δm²₃₁, Δm²₃₂: converter; NuFIT and Valencia", "nota", 0],
+    [/notation/i, "Notation & conversions", "|Δm²|, Δm²₃₁, Δm²₃₂: definitions and converter", "nota", 0],
     [/what.s new/i, "What’s new & how to cite", "New data, BibTeX, contact", "news", 2]];
   var GRUPPI = ["Results", "Figures & data", "Use & cite"];
   /* un dato VERO, letto dalla pagina stessa: se non si trova, nessuna etichetta */

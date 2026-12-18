@@ -77,7 +77,7 @@
     [/best fits/i, "Best fits and ranges", 0], [/four paths/i, "Four paths", 0],
     [/synopsis/i, "Synopsis figures", 1], [/two-dimensional/i, "2D planes", 1],
     [/6d/i, "6D explorer", 1], [/get the data|data files/i, "Get the data", 1],
-    [/how to read/i, "How to read the tables", 2], [/notation/i, "Notation and comparison", 2],
+    [/how to read/i, "How to read the tables", 2], [/notation/i, "Notation and conversions", 2],
     [/run it/i, "Run in the browser", 2], [/quick start/i, "Quick start", 2],
     [/what.s new/i, "What\u2019s new and how to cite", 2]];
   var GROUPS = ["Results", "Figures and data", "Reference and tools"];
