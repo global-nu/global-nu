@@ -1,0 +1,84 @@
+# Bari Group 2026.a -- best fit; 1 sigma errors; 1/2/3 sigma ranges (1 d.o.f.: Delta chi2 = 1; 4; 9 from the minimum of the same ordering).
+# absDm2 = |Dm2| = |Dm2_31 + Dm2_32|/2; absDm2_31 = |Dm2_31|, absDm2_32 = |Dm2_32| (exact profiles; absDm2_31 = absDm2 + s dm2_21/200, absDm2_32 = absDm2 - s dm2_21/200 with s = +1 NO, -1 IO); all three are magnitudes, the splittings being negative in IO; delta_over_pi in units of pi; ' U ' joins disjoint intervals; offset = chi2_min(IO) - chi2_min(NO).
+# Python: pandas.read_csv('bari2026_summary.csv', comment='#')
+data_set,label,composition,ordering,offset_IO_minus_NO,parameter,unit,best_fit,err_minus,err_plus,range_1sigma,range_2sigma,range_3sigma,note
+SolRea,SolRea,Solar + LBrea + SBrea,NO,+0.0013,sin2_th12,,0.3119,0.0110,0.0108,"[0.300941, 0.322747]","[0.290241, 0.334044]","[0.279888, 0.345952]",
+SolRea,SolRea,Solar + LBrea + SBrea,NO,+0.0013,dm2_21,1e-5 eV^2,7.744,0.152,0.163,"[7.5919, 7.90701]","[7.43129, 8.06417]","[7.27483, 8.21919]",
+SolRea,SolRea,Solar + LBrea + SBrea,NO,+0.0013,sin2_th13,,0.02213,0.00057,0.00057,"[0.0215537, 0.0226931]","[0.0209795, 0.023267]","[0.0204053, 0.0238367]",
+SolRea,SolRea,Solar + LBrea + SBrea,NO,+0.0013,absDm2,1e-3 eV^2,2.5091,0.0537,0.0536,"[2.45537, 2.56271]","[2.40115, 2.61616]","[2.34625, 2.66913]",
+SolRea,SolRea,Solar + LBrea + SBrea,NO,+0.0013,sin2_th23,,,,,,,,not constrained by this data set
+SolRea,SolRea,Solar + LBrea + SBrea,NO,+0.0013,delta_over_pi,pi,,,,,,,not constrained by this data set
+SolRea,SolRea,Solar + LBrea + SBrea,NO,+0.0013,absDm2_31,1e-3 eV^2,2.5478,0.0536,0.0537,"[2.49427, 2.60153]","[2.43979, 2.65483]","[2.385, 2.7079]",
+SolRea,SolRea,Solar + LBrea + SBrea,NO,+0.0013,absDm2_32,1e-3 eV^2,2.4704,0.0535,0.0536,"[2.41685, 2.52396]","[2.36237, 2.57738]","[2.30754, 2.63049]",
+SolRea,SolRea,Solar + LBrea + SBrea,IO,+0.0013,sin2_th12,,0.3119,0.0110,0.0108,"[0.300941, 0.322747]","[0.29024, 0.334043]","[0.279888, 0.345951]",
+SolRea,SolRea,Solar + LBrea + SBrea,IO,+0.0013,dm2_21,1e-5 eV^2,7.744,0.152,0.163,"[7.5919, 7.90701]","[7.43129, 8.06417]","[7.27483, 8.21919]",
+SolRea,SolRea,Solar + LBrea + SBrea,IO,+0.0013,sin2_th13,,0.02212,0.00057,0.00057,"[0.0215531, 0.0226924]","[0.0209795, 0.0232665]","[0.0204054, 0.0238366]",
+SolRea,SolRea,Solar + LBrea + SBrea,IO,+0.0013,absDm2,1e-3 eV^2,2.5383,0.0540,0.0532,"[2.48434, 2.59152]","[2.43002, 2.64521]","[2.37509, 2.695]",open at the edge of the scanned range
+SolRea,SolRea,Solar + LBrea + SBrea,IO,+0.0013,sin2_th23,,,,,,,,not constrained by this data set
+SolRea,SolRea,Solar + LBrea + SBrea,IO,+0.0013,delta_over_pi,pi,,,,,,,not constrained by this data set
+SolRea,SolRea,Solar + LBrea + SBrea,IO,+0.0013,absDm2_31,1e-3 eV^2,2.4995,0.0537,0.0533,"[2.4458, 2.55286]","[2.39119, 2.60648]","[2.33643, 2.65084]",open at the edge of the scanned range
+SolRea,SolRea,Solar + LBrea + SBrea,IO,+0.0013,absDm2_32,1e-3 eV^2,2.5770,0.0539,0.0534,"[2.52318, 2.6304]","[2.4687, 2.68393]","[2.41387, 2.72084]",open at the edge of the scanned range
+SolRea_JUNO,SolRea + JUNO,SolRea + JUNO,NO,-0.4758,sin2_th12,,0.3049,0.0055,0.0057,"[0.299417, 0.31053]","[0.294068, 0.316209]","[0.288909, 0.321967]",
+SolRea_JUNO,SolRea + JUNO,SolRea + JUNO,NO,-0.4758,dm2_21,1e-5 eV^2,7.466,0.079,0.072,"[7.38646, 7.53833]","[7.31309, 7.60964]","[7.23921, 7.682]",
+SolRea_JUNO,SolRea + JUNO,SolRea + JUNO,NO,-0.4758,sin2_th13,,0.02219,0.00057,0.00056,"[0.0216189, 0.0227483]","[0.0210501, 0.0233174]","[0.0204793, 0.0238768]",
+SolRea_JUNO,SolRea + JUNO,SolRea + JUNO,NO,-0.4758,absDm2,1e-3 eV^2,2.4750,0.0164,0.0187,"[2.45867, 2.49374]","[2.44222, 2.51757]","[2.42366, 2.5414]",
+SolRea_JUNO,SolRea + JUNO,SolRea + JUNO,NO,-0.4758,sin2_th23,,,,,,,,not constrained by this data set
+SolRea_JUNO,SolRea + JUNO,SolRea + JUNO,NO,-0.4758,delta_over_pi,pi,,,,,,,not constrained by this data set
+SolRea_JUNO,SolRea + JUNO,SolRea + JUNO,NO,-0.4758,absDm2_31,1e-3 eV^2,2.5123,0.0164,0.0187,"[2.49596, 2.53105]","[2.47947, 2.55497]","[2.46088, 2.57883]",
+SolRea_JUNO,SolRea + JUNO,SolRea + JUNO,NO,-0.4758,absDm2_32,1e-3 eV^2,2.4377,0.0163,0.0187,"[2.42134, 2.45636]","[2.40494, 2.48019]","[2.38642, 2.50401]",
+SolRea_JUNO,SolRea + JUNO,SolRea + JUNO,IO,-0.4758,sin2_th12,,0.3054,0.0055,0.0056,"[0.299907, 0.310986]","[0.294524, 0.316662]","[0.289335, 0.322423]",
+SolRea_JUNO,SolRea + JUNO,SolRea + JUNO,IO,-0.4758,dm2_21,1e-5 eV^2,7.470,0.076,0.074,"[7.39418, 7.54477]","[7.32048, 7.61553]","[7.2466, 7.68762]",
+SolRea_JUNO,SolRea + JUNO,SolRea + JUNO,IO,-0.4758,sin2_th13,,0.02214,0.00056,0.00056,"[0.0215795, 0.0227053]","[0.0210099, 0.0232695]","[0.0204418, 0.0238307]",
+SolRea_JUNO,SolRea + JUNO,SolRea + JUNO,IO,-0.4758,absDm2,1e-3 eV^2,2.5276,0.0173,0.0156,"[2.51028, 2.54318]","[2.48895, 2.55875]","[2.46675, 2.57664]",
+SolRea_JUNO,SolRea + JUNO,SolRea + JUNO,IO,-0.4758,sin2_th23,,,,,,,,not constrained by this data set
+SolRea_JUNO,SolRea + JUNO,SolRea + JUNO,IO,-0.4758,delta_over_pi,pi,,,,,,,not constrained by this data set
+SolRea_JUNO,SolRea + JUNO,SolRea + JUNO,IO,-0.4758,absDm2_31,1e-3 eV^2,2.4903,0.0173,0.0155,"[2.47296, 2.50573]","[2.45172, 2.52133]","[2.42956, 2.53921]",
+SolRea_JUNO,SolRea + JUNO,SolRea + JUNO,IO,-0.4758,absDm2_32,1e-3 eV^2,2.5650,0.0174,0.0155,"[2.54757, 2.58052]","[2.52614, 2.59615]","[2.50391, 2.6141]",
+SolRea_JUNO_ACdis,SolRea + JUNO + ACdis,SolRea + JUNO + ACdis,NO,+3.9665,sin2_th12,,0.3050,0.0055,0.0056,"[0.299575, 0.310684]","[0.294206, 0.316345]","[0.289036, 0.322097]",
+SolRea_JUNO_ACdis,SolRea + JUNO + ACdis,SolRea + JUNO + ACdis,NO,+3.9665,dm2_21,1e-5 eV^2,7.466,0.079,0.073,"[7.38754, 7.53917]","[7.3141, 7.61043]","[7.24018, 7.6828]",
+SolRea_JUNO_ACdis,SolRea + JUNO + ACdis,SolRea + JUNO + ACdis,NO,+3.9665,sin2_th13,,0.02218,0.00057,0.00056,"[0.0216125, 0.0227409]","[0.0210446, 0.0233105]","[0.0204739, 0.0238701]",
+SolRea_JUNO_ACdis,SolRea + JUNO + ACdis,SolRea + JUNO + ACdis,NO,+3.9665,absDm2,1e-3 eV^2,2.4783,0.0166,0.0163,"[2.46173, 2.49459]","[2.44598, 2.5133]","[2.43042, 2.5323]",
+SolRea_JUNO_ACdis,SolRea + JUNO + ACdis,SolRea + JUNO + ACdis,NO,+3.9665,sin2_th23,,0.4849,0.0227,0.0778,"[0.462233, 0.562744]","[0.446578, 0.578906]","[0.433797, 0.591883]",
+SolRea_JUNO_ACdis,SolRea + JUNO + ACdis,SolRea + JUNO + ACdis,NO,+3.9665,delta_over_pi,pi,,,,,,,not constrained by this data set
+SolRea_JUNO_ACdis,SolRea + JUNO + ACdis,SolRea + JUNO + ACdis,NO,+3.9665,absDm2_31,1e-3 eV^2,2.5156,0.0166,0.0163,"[2.49901, 2.53196]","[2.48324, 2.55069]","[2.46765, 2.56971]",
+SolRea_JUNO_ACdis,SolRea + JUNO + ACdis,SolRea + JUNO + ACdis,NO,+3.9665,absDm2_32,1e-3 eV^2,2.4410,0.0166,0.0163,"[2.42435, 2.45729]","[2.4087, 2.47592]","[2.39317, 2.4949]",
+SolRea_JUNO_ACdis,SolRea + JUNO + ACdis,SolRea + JUNO + ACdis,IO,+3.9665,sin2_th12,,0.3046,0.0056,0.0057,"[0.299087, 0.310333]","[0.293713, 0.316037]","[0.288532, 0.321814]",
+SolRea_JUNO_ACdis,SolRea + JUNO + ACdis,SolRea + JUNO + ACdis,IO,+3.9665,dm2_21,1e-5 eV^2,7.458,0.078,0.075,"[7.37944, 7.533]","[7.30617, 7.60478]","[7.23204, 7.67723]",
+SolRea_JUNO_ACdis,SolRea + JUNO + ACdis,SolRea + JUNO + ACdis,IO,+3.9665,sin2_th13,,0.02218,0.00057,0.00056,"[0.0216121, 0.02274]","[0.0210443, 0.023308]","[0.0204743, 0.0238673]",
+SolRea_JUNO_ACdis,SolRea + JUNO + ACdis,SolRea + JUNO + ACdis,IO,+3.9665,absDm2,1e-3 eV^2,2.5073,0.0186,0.0167,"[2.48868, 2.52396]","[2.47072, 2.53889]","[2.45228, 2.55296]",
+SolRea_JUNO_ACdis,SolRea + JUNO + ACdis,SolRea + JUNO + ACdis,IO,+3.9665,sin2_th23,,0.5610,0.0191,0.0142,"[0.446334, 0.475243] U [0.541961, 0.575181]","[0.433087, 0.587248]","[0.421872, 0.598097]",disjoint intervals
+SolRea_JUNO_ACdis,SolRea + JUNO + ACdis,SolRea + JUNO + ACdis,IO,+3.9665,delta_over_pi,pi,,,,,,,not constrained by this data set
+SolRea_JUNO_ACdis,SolRea + JUNO + ACdis,SolRea + JUNO + ACdis,IO,+3.9665,absDm2_31,1e-3 eV^2,2.4700,0.0185,0.0167,"[2.4515, 2.48669]","[2.43352, 2.5015]","[2.41509, 2.51557]",
+SolRea_JUNO_ACdis,SolRea + JUNO + ACdis,SolRea + JUNO + ACdis,IO,+3.9665,absDm2_32,1e-3 eV^2,2.5445,0.0187,0.0168,"[2.52586, 2.56133]","[2.50789, 2.57628]","[2.48943, 2.59038]",
+SolRea_JUNO_AC,SolRea + JUNO + AC,SolRea + JUNO + ACdis + ACapp,NO,+3.9916,sin2_th12,,0.3050,0.0055,0.0056,"[0.299536, 0.310624]","[0.29419, 0.316281]","[0.289035, 0.322024]",
+SolRea_JUNO_AC,SolRea + JUNO + AC,SolRea + JUNO + ACdis + ACapp,NO,+3.9916,dm2_21,1e-5 eV^2,7.466,0.079,0.073,"[7.38715, 7.53885]","[7.31382, 7.61012]","[7.23997, 7.68245]",
+SolRea_JUNO_AC,SolRea + JUNO + AC,SolRea + JUNO + ACdis + ACapp,NO,+3.9916,sin2_th13,,0.02219,0.00055,0.00055,"[0.0216401, 0.0227443]","[0.0210807, 0.0233006]","[0.0205, 0.0238517]",
+SolRea_JUNO_AC,SolRea + JUNO + AC,SolRea + JUNO + ACdis + ACapp,NO,+3.9916,absDm2,1e-3 eV^2,2.4773,0.0142,0.0155,"[2.46311, 2.49287]","[2.44928, 2.51079]","[2.43498, 2.52955]",
+SolRea_JUNO_AC,SolRea + JUNO + AC,SolRea + JUNO + ACdis + ACapp,NO,+3.9916,sin2_th23,,0.4850,0.0206,0.0586,"[0.464407, 0.543603]","[0.449362, 0.567723]","[0.436613, 0.582674]",
+SolRea_JUNO_AC,SolRea + JUNO + AC,SolRea + JUNO + ACdis + ACapp,NO,+3.9916,delta_over_pi,pi,1.167,0.132,0.144,"[1.03519, 1.31106]","[0.885833, 1.67034]","[0.735741, 2.09143]",modulo 2 (wraps through 0)
+SolRea_JUNO_AC,SolRea + JUNO + AC,SolRea + JUNO + ACdis + ACapp,NO,+3.9916,absDm2_31,1e-3 eV^2,2.5147,0.0142,0.0156,"[2.50044, 2.53026]","[2.48657, 2.54818]","[2.47222, 2.56697]",
+SolRea_JUNO_AC,SolRea + JUNO + AC,SolRea + JUNO + ACdis + ACapp,NO,+3.9916,absDm2_32,1e-3 eV^2,2.4400,0.0142,0.0155,"[2.42576, 2.45552]","[2.41197, 2.47342]","[2.3977, 2.49215]",
+SolRea_JUNO_AC,SolRea + JUNO + AC,SolRea + JUNO + ACdis + ACapp,IO,+3.9916,sin2_th12,,0.3044,0.0056,0.0057,"[0.29885, 0.310119]","[0.293481, 0.315834]","[0.288305, 0.321632]",
+SolRea_JUNO_AC,SolRea + JUNO + AC,SolRea + JUNO + ACdis + ACapp,IO,+3.9916,dm2_21,1e-5 eV^2,7.453,0.077,0.077,"[7.37574, 7.52953]","[7.30251, 7.60171]","[7.22841, 7.6743]",
+SolRea_JUNO_AC,SolRea + JUNO + AC,SolRea + JUNO + ACdis + ACapp,IO,+3.9916,sin2_th13,,0.02223,0.00055,0.00054,"[0.0216823, 0.0227766]","[0.0211308, 0.0233302]","[0.0205797, 0.0238754]",
+SolRea_JUNO_AC,SolRea + JUNO + AC,SolRea + JUNO + ACdis + ACapp,IO,+3.9916,absDm2,1e-3 eV^2,2.5020,0.0186,0.0179,"[2.48341, 2.51988]","[2.46602, 2.5354]","[2.44856, 2.54975]",
+SolRea_JUNO_AC,SolRea + JUNO + AC,SolRea + JUNO + ACdis + ACapp,IO,+3.9916,sin2_th23,,0.5614,0.0176,0.0141,"[0.543741, 0.575492]","[0.449964, 0.587319]","[0.431818, 0.598041]",
+SolRea_JUNO_AC,SolRea + JUNO + AC,SolRea + JUNO + ACdis + ACapp,IO,+3.9916,delta_over_pi,pi,1.565,0.135,0.122,"[1.43045, 1.68746]","[1.29065, 1.79789]","[1.15669, 1.90222]",
+SolRea_JUNO_AC,SolRea + JUNO + AC,SolRea + JUNO + ACdis + ACapp,IO,+3.9916,absDm2_31,1e-3 eV^2,2.4647,0.0185,0.0178,"[2.44625, 2.48254]","[2.42882, 2.49804]","[2.41137, 2.51236]",
+SolRea_JUNO_AC,SolRea + JUNO + AC,SolRea + JUNO + ACdis + ACapp,IO,+3.9916,absDm2_32,1e-3 eV^2,2.5393,0.0186,0.0179,"[2.52066, 2.55717]","[2.50319, 2.57282]","[2.48572, 2.58717]",
+ALL,All data,SolRea + JUNO + ACdis + ACapp + Atmos,NO,+15.3390,sin2_th12,,0.3047,0.0054,0.0056,"[0.299306, 0.310365]","[0.293982, 0.316014]","[0.288846, 0.321744]",
+ALL,All data,SolRea + JUNO + ACdis + ACapp + Atmos,NO,+15.3390,dm2_21,1e-5 eV^2,7.465,0.080,0.072,"[7.38566, 7.5376]","[7.31241, 7.60892]","[7.2386, 7.68122]",
+ALL,All data,SolRea + JUNO + ACdis + ACapp + Atmos,NO,+15.3390,sin2_th13,,0.02218,0.00055,0.00055,"[0.0216219, 0.0227294]","[0.02106, 0.0232841]","[0.0204895, 0.0238364]",
+ALL,All data,SolRea + JUNO + ACdis + ACapp + Atmos,NO,+15.3390,absDm2,1e-3 eV^2,2.4720,0.0135,0.0132,"[2.45856, 2.48526]","[2.4454, 2.50065]","[2.43173, 2.51741]",
+ALL,All data,SolRea + JUNO + ACdis + ACapp + Atmos,NO,+15.3390,sin2_th23,,0.4908,0.0205,0.0475,"[0.470312, 0.538298]","[0.455737, 0.559389]","[0.443861, 0.573494]",
+ALL,All data,SolRea + JUNO + ACdis + ACapp + Atmos,NO,+15.3390,delta_over_pi,pi,1.186,0.134,0.157,"[1.05169, 1.34332]","[0.920501, 1.64655]","[0.790381, 1.95107]",
+ALL,All data,SolRea + JUNO + ACdis + ACapp + Atmos,NO,+15.3390,absDm2_31,1e-3 eV^2,2.5094,0.0135,0.0133,"[2.49582, 2.52262]","[2.48265, 2.53804]","[2.46895, 2.55481]",
+ALL,All data,SolRea + JUNO + ACdis + ACapp + Atmos,NO,+15.3390,absDm2_32,1e-3 eV^2,2.4347,0.0135,0.0133,"[2.42122, 2.44794]","[2.4081, 2.4633]","[2.39446, 2.48003]",
+ALL,All data,SolRea + JUNO + ACdis + ACapp + Atmos,IO,+15.3390,sin2_th12,,0.3036,0.0055,0.0056,"[0.298144, 0.309235]","[0.292816, 0.314989]","[0.287646, 0.320778]",
+ALL,All data,SolRea + JUNO + ACdis + ACapp + Atmos,IO,+15.3390,dm2_21,1e-5 eV^2,7.439,0.075,0.077,"[7.36434, 7.51589]","[7.292, 7.58919]","[7.21768, 7.66213]",
+ALL,All data,SolRea + JUNO + ACdis + ACapp + Atmos,IO,+15.3390,sin2_th13,,0.02228,0.00055,0.00055,"[0.0217345, 0.0228308]","[0.0211817, 0.0233846]","[0.0206289, 0.0239318]",
+ALL,All data,SolRea + JUNO + ACdis + ACapp + Atmos,IO,+15.3390,absDm2,1e-3 eV^2,2.4810,0.0162,0.0155,"[2.4648, 2.49655]","[2.44869, 2.51339]","[2.42909, 2.5293]",
+ALL,All data,SolRea + JUNO + ACdis + ACapp + Atmos,IO,+15.3390,sin2_th23,,0.5446,0.0258,0.0145,"[0.518782, 0.559154]","[0.454582, 0.571566]","[0.440765, 0.581856]",
+ALL,All data,SolRea + JUNO + ACdis + ACapp + Atmos,IO,+15.3390,delta_over_pi,pi,1.517,0.118,0.115,"[1.39887, 1.6319]","[1.27654, 1.73733]","[1.1566, 1.83758]",
+ALL,All data,SolRea + JUNO + ACdis + ACapp + Atmos,IO,+15.3390,absDm2_31,1e-3 eV^2,2.4438,0.0162,0.0155,"[2.42764, 2.45931]","[2.41151, 2.47608]","[2.39186, 2.49196]",
+ALL,All data,SolRea + JUNO + ACdis + ACapp + Atmos,IO,+15.3390,absDm2_32,1e-3 eV^2,2.5182,0.0162,0.0156,"[2.50198, 2.53378]","[2.48586, 2.55072]","[2.4663, 2.56668]",
