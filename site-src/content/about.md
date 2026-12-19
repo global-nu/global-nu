@@ -128,7 +128,7 @@ there is transcribed from a published table by hand.</p>
 
 ## Contact
 
-Dipartimento Interateneo di Fisica “Michelangelo Merlin”, Via Amendola 173,
+Dipartimento Interuniversitario di Fisica “Michelangelo Merlin”, Via Amendola 173,
 <!-- Postcode 70126, confirmed by Antonio on 2026-08-14. A pre-launch audit
      could not source it: UniBa serves crawlers a stub, INFN Bari publishes a
      different street (Via Orabona 4, 70125), and OpenStreetMap returns 70121
