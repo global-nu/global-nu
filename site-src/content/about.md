@@ -41,7 +41,7 @@ href="https://home.ba.infn.it/~marrone/">Antonio Marrone</a></strong> (Universit
 
 Antonio Palazzo (Università di Bari and INFN Bari) was a member of the group
 and collaborated on its earlier global analyses, up to the 2026 update of the
-(1, 2) sector; he is not part of the group at present.
+(1, 2) sector.
 
 The most recent release, Bari Release 2026.a, @@arxiv-2026a@@, is a full
 release by the four members listed above. The update before it,
