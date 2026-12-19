@@ -82,7 +82,11 @@ terms, credited beside each one. See [LICENSE](LICENSE).
 
 ## The group
 
-Capozzi, Lisi, Marcone, Marrone, Palazzo.
+Capozzi, Lisi, Marcone, Marrone.
+
+Palazzo was a member of the group and collaborated on its earlier global
+analyses, up to the 2026 update of the (1, 2) sector; he is not part of it at
+present.
 
 That is the group, which is not the same list as any one paper's authors: a
 release may be written with collaborators from outside Bari — the 2025 full

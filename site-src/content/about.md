@@ -36,19 +36,24 @@ The global analyses published here are the work of the Bari group:
 
 <p class="group-list"><strong>Francesco Capozzi</strong> (L’Aquila and INFN
 LNGS), <strong>Eligio Lisi</strong> (INFN Bari), <strong>Francesco
-Marcone</strong> (Università di Bari and INFN Bari), <strong><a
-href="https://home.ba.infn.it/~marrone/">Antonio Marrone</a></strong> (Università di Bari and INFN Bari) and <strong>Antonio
-Palazzo</strong> (Università di Bari and INFN Bari).</p>
+Marcone</strong> (Università di Bari and INFN Bari) and <strong><a
+href="https://home.ba.infn.it/~marrone/">Antonio Marrone</a></strong> (Università di Bari and INFN Bari).</p>
 
-The most recent release,
+Antonio Palazzo (Università di Bari and INFN Bari) was a member of the group
+and collaborated on its earlier global analyses, up to the 2026 update of the
+(1, 2) sector; he is not part of the group at present.
+
+The most recent release, Bari Release 2026.a, @@arxiv-2026a@@, is a full
+release by the four members listed above. The update before it,
 <a href="https://doi.org/10.1103/cxqw-1bty">Phys. Rev. D 114, 016026
-(2026)</a>, is by those five and revises the (1, 2) sector alone. The most
-recent <em>full</em> release,
+(2026)</a>, revises the (1, 2) sector alone and is by those four with Antonio
+Palazzo. The previous full release,
 <a href="https://doi.org/10.1103/PhysRevD.111.093006">Phys. Rev. D 111, 093006
-(2025)</a>, was written in collaboration with the cosmologists <strong>William
-Giarè</strong> (Sheffield) and <strong>Alessandro Melchiorri</strong> (Roma “La
-Sapienza” and INFN Roma I). What to cite is always the author list of the paper
-the numbers come from; the list above is the group.
+(2025)</a>, was written with Antonio Palazzo and the cosmologists
+<strong>William Giarè</strong> (Sheffield) and <strong>Alessandro
+Melchiorri</strong> (Roma “La Sapienza” and INFN Roma I). What to cite is
+always the author list of the paper the numbers come from; the list above is
+the group.
 
 The series of analyses goes back to the early 2000s; the
 [parameter history](history.html) page traces it release by release.
@@ -67,8 +72,12 @@ with the correlations intact. That combination is what this site publishes.
 
 <div class="callout" id="cite">
 <h4>How to cite</h4>
-<p>If you use the numbers or the files from the 2025 release, please cite the
-paper:</p>
+<p>If you use the numbers or the files of Bari Release 2026.a, please cite
+its paper, @@arxiv-2026a@@. Until the paper is announced the entry is
+provisional:</p>
+<pre style="overflow-x:auto;font-family:var(--mono);font-size:.78rem;line-height:1.5;margin:.6rem 0 0"><code>@@bibtex-2026a@@</code></pre>
+<p>For the numbers of an earlier release, cite the paper they come from; for
+the 2025 full release:</p>
 <pre style="overflow-x:auto;font-family:var(--mono);font-size:.78rem;line-height:1.5;margin:.6rem 0 0"><code>@article{Capozzi:2025wyn,
   author  = {Capozzi, Francesco and Giar\`e, William
              and Lisi, Eligio and Marrone, Antonio
@@ -88,7 +97,7 @@ paper:</p>
 <p class="small" style="margin-top:.7rem">The INSPIRE record carries the
 authoritative key and an always-current BibTeX entry:
 <a href="https://inspirehep.net/literature?q=arxiv:2503.07752">look it up on
-INSPIRE</a>.</p>
+INSPIRE</a> (2025 release).</p>
 </div>
 
 <div class="callout" style="margin-top:1.3rem">

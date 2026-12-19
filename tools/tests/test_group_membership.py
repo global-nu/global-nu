@@ -40,11 +40,17 @@ GROUP = {
     "Lisi": "INFN Bari",
     "Marcone": "Università di Bari and INFN Bari",
     "Marrone": "Università di Bari and INFN Bari",
-    "Palazzo": "Università di Bari and INFN Bari",
 }
 
 # Named on papers, never in the group list.
 COLLABORATORS = ("Giarè", "Melchiorri")
+
+# Former members: named as such on the About page and in the README, never in
+# the list. Antonio Palazzo left the group list on 2026-12-19 at Antonio
+# Marrone's request ("attualmente non c'è e lo è stato in passato"); the
+# wording follows the acknowledgement of the 2026.a paper, "We thank
+# A. Palazzo for previous collaboration on global neutrino data analyses".
+FORMER = ("Palazzo",)
 
 problems: list[str] = []
 checks = 0
@@ -92,6 +98,13 @@ if m:
               outsider in about.replace(block, ""),
               "a collaborator dropped from the page altogether, rather than moved")
 
+    for former in FORMER:
+        check(f"{former} is not inside the group list", former not in block, block[:300])
+        check(f"{former} is named on the page as a former member",
+              re.search(re.escape(former) + r"[^.]{0,80}was a member of the group",
+                        about.replace(block, ""), re.S) is not None,
+              "a former member dropped from the page, or not said to be one")
+
 # The claim that had gone stale: the 2025 paper was called "the most recent
 # release" after a 2026 paper had appeared.
 check("the About page does not call the 2025 paper the most recent release",
@@ -104,7 +117,7 @@ m = re.search(r"## The group\s*\n+(.+)", readme)
 check("the README has a group section", bool(m))
 if m:
     line = m.group(1).strip()
-    check("the README names the same five, in the same order",
+    check("the README names the same members, in the same order",
           [s.strip(" .") for s in line.split(",")] == list(GROUP),
           f"found {line!r}")
 
@@ -112,6 +125,11 @@ for outsider in COLLABORATORS:
     check(f"the README does not present {outsider} as a member",
           not re.search(r"## The group\s*\n+[^\n]*" + re.escape(outsider), readme),
           "a collaborator on the membership line")
+
+for former in FORMER:
+    check(f"the README names {former} as a former member, not in the list",
+          re.search(r"## The group\s*\n+[^\n]*" + re.escape(former), readme) is None
+          and re.search(re.escape(former) + r" was a member of the group", readme) is not None)
 
 check("the README states the rule, so the next edit knows it",
       "Bari affiliation" in readme)
