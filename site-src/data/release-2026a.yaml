@@ -25,9 +25,9 @@ releases:
     label: "Bari Release 2026.a"
     badge: "2026.a full release"
     kind: full
-    date: "2026-12-21"
+    date: "2026-12-19"                # the day it went public
     arxiv: null                       # e.g. "2612.01234" once announced
-    arxiv_expected: "21 December 2026"
+    arxiv_expected: "December 2026"
     title: "Global analysis of neutrino oscillations and mass ordering in the light of JUNO"
     authors: ["F. Capozzi", "E. Lisi", "F. Marcone", "A. Marrone"]
     authors_bibtex: "Capozzi, Francesco and Lisi, Eligio and Marcone, Francesco and Marrone, Antonio"

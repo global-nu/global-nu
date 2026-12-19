@@ -3,7 +3,7 @@
 Stato al 19 dicembre 2026. La release 2026.a è pubblica su global-nu.org come
 release completa: pagina dei risultati (`results.html`), file in
 `site-src/release-2026a/`, tabelle 6D come asset della release GitHub
-`bari-2026a`. Manca solo il numero arXiv dell'articolo, atteso il 21 dicembre
+`bari-2026a`. Manca solo il numero arXiv dell'articolo, atteso a fine dicembre
 2026: finché non c'è, la release non entra nel registro storico
 (`site-src/data/history.yaml`), perché `tools/tests/test_history_numbers.py`
 cerca ogni valore nel PDF dell'articolo, e il PDF si trova dal numero arXiv.
@@ -17,7 +17,7 @@ quelli della sua Table II (tutti i dati), trascritti in
 ## Dove sta il numero arXiv
 
 In un solo posto: il campo `arxiv:` di `site-src/data/release-2026a.yaml`
-(oggi `null`, con `arxiv_expected: "21 December 2026"`). Da lì lo prendono la
+(oggi `null`, con `arxiv_expected: "December 2026"`). Da lì lo prendono la
 riga "to appear on arXiv" delle pagine (token `@@arxiv-2026a@@`), il BibTeX
 provvisorio (`@@bibtex-2026a@@`, da `tools/make_release.py: bibtex_of`), il
 CSV/JSON e il feed.

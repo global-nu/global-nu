@@ -1,7 +1,7 @@
 {
  "release_id": "bari-2026a",
  "version": "2026.a",
- "date": "2026-12-21",
+ "date": "2026-12-19",
  "kind": "full",
  "draft": false,
  "paper": {
@@ -53,8 +53,8 @@
  "files": [
   {
    "path": "citation.bib",
-   "bytes": 414,
-   "sha256": "6f99f13163634b3516f61354350cd3474106285a4990b6f0fe13680536428285"
+   "bytes": 411,
+   "sha256": "b1c089ce9ea35a3cad6ccc8b471be627585bb2fb5fe18de1751638362ad04d79"
   },
   {
    "path": "parameters.csv",
@@ -93,8 +93,8 @@
   },
   {
    "path": "release-notes.md",
-   "bytes": 583,
-   "sha256": "e5295a01cf7c3c75b5b1458787f321de59a3b736e51acb67cdc9ac553917621c"
+   "bytes": 577,
+   "sha256": "7604a7ccca8f8f6f2ea82068530967e6628bb602b4f1311b9fe31e5fe8e31c8c"
   },
   {
    "path": "schema.json",

@@ -178,7 +178,7 @@ def reference() -> None:
     if REL.get("arxiv"):
         check("results.html cites the arXiv number", f"arXiv:{REL['arxiv']}" in res)
     else:
-        check("results.html: the paper is 'to appear on arXiv (21 December 2026)'",
+        check("results.html: the paper is 'to appear on arXiv (December 2026)'",
               f"to appear on arXiv ({REL['arxiv_expected']})" in res)
         bib = re.search(r"<pre><code>(%[^<]*?@article\{BariRelease2026a,.*?)</code></pre>", res, re.S)
         check("results.html: a provisional @article, marked as such, with no eprint",

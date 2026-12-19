@@ -235,8 +235,10 @@ def esc(s: str) -> str:
 def rel_link(rel: dict) -> str:
     if rel.get("doi"):
         return f'<a href="https://doi.org/{rel["doi"]}">{esc(rel["journal"])}</a>'
-    if rel.get("arxiv") or rel.get("arxiv_expected"):
+    if rel.get("arxiv"):
         return arxiv_html(rel)
+    if rel.get("arxiv_expected"):
+        return f"the paper, {arxiv_html(rel)}"
     return esc(rel.get("date_note") or rel["label"])
 
 
@@ -911,7 +913,8 @@ def write_package(D: dict, rel: dict, root: Path) -> None:
 
 def release_notes(D: dict, rel: dict) -> str:
     lines = [f"# {rel['label']}", "",
-             f"Kind: {rel['kind']} release. Date: {rel['date']} ({rel.get('date_note', '')}).", "",
+             f"Kind: {rel['kind']} release. Date: {rel['date']}"
+             + (f" ({rel['date_note']})." if rel.get("date_note") else "."), "",
              f"Source of the numbers: {rel['table']}.", "",
              f"Mass ordering: {rel['ordering_preference']}; Δχ²(IO−NO) = {rel['chi2_io_minus_no']}.", ""]
     if rel.get("title"):

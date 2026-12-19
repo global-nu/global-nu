@@ -1,8 +1,8 @@
 # Bari Release 2026.a
 
-Paper: F. Capozzi, E. Lisi, F. Marcone, A. Marrone, "Global analysis of neutrino oscillations and mass ordering in the light of JUNO", to appear on arXiv (21 December 2026).
+Paper: F. Capozzi, E. Lisi, F. Marcone, A. Marrone, "Global analysis of neutrino oscillations and mass ordering in the light of JUNO", to appear on arXiv (December 2026).
 
-Kind: full release. Date: 2026-12-21 ().
+Kind: full release. Date: 2026-12-19.
 
 Source of the numbers: Table II.
 
