@@ -7,7 +7,7 @@ const F2=[["s23_s13","sin&sup2;&theta;<sub>23</sub> &ndash; sin&sup2;&theta;<sub
           ["s12_dm2sol","sin&sup2;&theta;<sub>12</sub> &ndash; &delta;m&sup2;"]];
 const card=(src,tit,pdf)=>`<figure><a href="${src}" target="_blank" rel="noopener">
   <img src="${src}" width="2524" height="1670" alt="${tit.replace(/<[^>]*>/g,'')}" loading="lazy"></a>
-  <figcaption><b>${tit}</b></figcaption></figure>`;
+  <figcaption><b>${tit}</b><a href="${pdf}">PDF</a></figcaption></figure>`;
 document.getElementById('gal2').innerHTML = F2.map(([k,t])=>
   card(`release-2026a/figures/2D/bari2026_2D_${k}.png`,t,`release-2026a/figures/2D/bari2026_2D_${k}.pdf`)).join('');
 
@@ -39,7 +39,6 @@ document.getElementById('gal2').innerHTML = F2.map(([k,t])=>
   const NOTEBOOK_IN_REPO = "Bari_Group_Results/notebook/bari2026_figures.ipynb";
 
   const el = document.getElementById('online');
-  if (!el) return;
   const host = location.hostname;
   const servita = location.protocol === 'http:' || location.protocol === 'https:';
   const pubblica = servita && host && host !== 'localhost' && host !== '127.0.0.1';
