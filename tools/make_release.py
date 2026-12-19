@@ -4,8 +4,9 @@
     ./.venv/bin/python3 tools/make_release.py            # public build inputs
     ./.venv/bin/python3 tools/make_release.py --drafts   # draft build inputs
 
-One source, site-src/data/releases.yaml (plus, with --drafts, the unpublished
-overlay drafts/data/releases.yaml), and from it:
+One source, site-src/data/releases.yaml plus site-src/data/release-2026a.yaml
+(the release with its own page, which also names the current values; with
+--drafts, the unpublished overlay drafts/data/releases.yaml as well), and from it:
 
   page fragments   release-panel, release-changes, results-current,
                    table-<id>, files-<id>, data-current, data-releases,
@@ -17,7 +18,8 @@ overlay drafts/data/releases.yaml), and from it:
                    and global-nu-current.zip
                    -> data-exports/current/    (public)
                    releases/<version>/ packages, latest/, <version>.zip
-                   -> drafts/data/releases/    (--drafts)
+                   -> data-exports/releases/   (public, releases with a package)
+                   -> drafts/data/releases/    (--drafts, draft releases)
 
 build.py runs this before it renders the pages, so a page, its CSV and its
 JSON cannot come from different inputs; tools/tests/test_release_files.py
@@ -49,16 +51,25 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from tools import accuracy as acc_rule   # noqa: E402
-# The public build knows only published releases: their papers' definition.
-# run(drafts=True) switches to the note that also states release 2026.a's.
-ACC_NOTE = "1σ accuracy: " + acc_rule.NOTE_PAPERS + "."
+# One definition for every release (tools/accuracy.py).
+ACC_NOTE = acc_rule.NOTE
 from tools.make_figures import _rel_axis, _rel_range_row  # noqa: E402
 
 SRC = ROOT / "site-src" / "data" / "releases.yaml"
+# The release whose own page is results.html (2026.a): same layout as
+# releases.yaml, kept apart until it enters the history register.
+OWN_SRC = ROOT / "site-src" / "data" / "release-2026a.yaml"
 DRAFT_SRC = ROOT / "drafts" / "data" / "releases.yaml"
 FIG_PUBLIC = ROOT / "site-src" / "data" / "figures"
 FIG_DRAFT = ROOT / "drafts" / "figures"
 EXPORT_PUBLIC = ROOT / "data-exports" / "current"
+EXPORT_RELEASES = ROOT / "data-exports" / "releases"
+# Fragments of the release page that are not generated from the YAML: the
+# "at a glance" curves of the home panel and the Data page's cards of the
+# Δχ² tables. Taken from the release's own page and kept as sources
+# (the page itself is site-src/data/figures/relpage.html).
+OWN_GLANCE = ROOT / "site-src" / "data" / "release-2026a" / "glance.json"
+OWN_DATA_CARDS = ROOT / "site-src" / "data" / "release-2026a" / "data-cards.html"
 DRAFT_RELEASES = ROOT / "drafts" / "data" / "releases"
 
 LICENSE = "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/"
@@ -103,13 +114,19 @@ def load(drafts: bool) -> dict:
     rels = {r["id"]: r for r in doc["releases"]}
     order = [r["id"] for r in doc["releases"]]
     current = doc["current"]
+    overlays = [OWN_SRC] if OWN_SRC.exists() else []
     if drafts and DRAFT_SRC.exists():
-        d = yaml.safe_load(DRAFT_SRC.read_text(encoding="utf-8"))
-        for r in d["releases"]:
+        overlays.append(DRAFT_SRC)
+    for src in overlays:
+        d = yaml.safe_load(src.read_text(encoding="utf-8"))
+        new = [r for r in d["releases"] if r["id"] not in rels]
+        if not new:          # a draft overlay of a release published since
+            continue
+        for r in new:
             rels[r["id"]] = r
             order.append(r["id"])
-        public_current = current
-        current = dict(d["current"], previous=public_current)
+        # "What changed" compares with the values that were current before
+        current = dict(d["current"], previous=current)
     return {"params": doc["parameters"], "rels": rels, "order": order,
             "current": current, "drafts": drafts}
 
@@ -131,6 +148,28 @@ def acc_is_computed(rel: dict) -> bool:
     return bool(rel.get("acc_computed"))
 
 
+def own_page(rel: dict) -> bool:
+    """The release has its own full page (results.html): the home panel and
+    the Data page point into it."""
+    return bool(rel.get("own_page") or rel.get("draft"))
+
+
+def arxiv_text(rel: dict) -> str:
+    """How the paper is cited in running text: its arXiv number, or, before it
+    is announced, the announcement date (release-2026a.yaml `arxiv_expected`)."""
+    if rel.get("arxiv"):
+        return f'arXiv:{rel["arxiv"]}'
+    if rel.get("arxiv_expected"):
+        return f'to appear on arXiv ({rel["arxiv_expected"]})'
+    return rel.get("journal") or ""
+
+
+def arxiv_html(rel: dict) -> str:
+    if rel.get("arxiv"):
+        return f'<a href="https://arxiv.org/abs/{esc(rel["arxiv"])}">arXiv:{esc(rel["arxiv"])}</a>'
+    return esc(arxiv_text(rel))
+
+
 def sources_of(D: dict) -> list[str]:
     seen = []
     for p in D["params"]:
@@ -144,8 +183,8 @@ def cur_anchor(D: dict) -> str:
     """Where "the current values" live on results.html: the generated section
     on the public page, the release's own best-fit section on the draft page."""
     srcs = [D["rels"][r] for r in sources_of(D)]
-    if D["drafts"] and len(srcs) == 1 and srcs[0].get("draft"):
-        # earlier releases live on their own page in the draft build
+    if len(srcs) == 1 and own_page(srcs[0]):
+        # earlier releases live on their own page (earlier-releases.html)
         return "results.html#risultati-sezione"
     return "#current-results-section"
 
@@ -196,6 +235,8 @@ def esc(s: str) -> str:
 def rel_link(rel: dict) -> str:
     if rel.get("doi"):
         return f'<a href="https://doi.org/{rel["doi"]}">{esc(rel["journal"])}</a>'
+    if rel.get("arxiv") or rel.get("arxiv_expected"):
+        return arxiv_html(rel)
     return esc(rel.get("date_note") or rel["label"])
 
 
@@ -234,11 +275,12 @@ def panel(D: dict) -> str:
     else:
         r = srcs[0]
         ident = esc(r["label"])
-        date = esc(r.get("date_note") or r.get("date", ""))
+        date = (arxiv_html(r) if (r.get("arxiv") or r.get("arxiv_expected"))
+                else esc(r.get("date_note") or r.get("date", "")))
 
     glance = {}
-    gpath = ROOT / "drafts" / "data" / "glance.json"
-    if D["drafts"] and not mixed(D) and srcs[0].get("draft") and gpath.exists():
+    gpath = (ROOT / "drafts" / "data" / "glance.json") if srcs[0].get("draft") else OWN_GLANCE
+    if not mixed(D) and own_page(srcs[0]) and gpath.exists():
         glance = json.loads(gpath.read_text(encoding="utf-8"))
     cells = []
     for p, meta in D["params"].items():
@@ -277,9 +319,8 @@ def panel(D: dict) -> str:
     order_src = f' <span class="relpanel__from">from {rel_link(ordrel)}</span>' if mixed(D) else ""
 
     dl = download_target(D)
-    if D["drafts"] and not mixed(D) and srcs[0].get("draft"):
-        # the draft release has its own full page (drafts/tools/
-        # make_release_page_draft.py): point at what physicists use there
+    if not mixed(D) and own_page(srcs[0]):
+        # the release has its own full page: point at what physicists use there
         actions = ('<a class="btn" href="results.html">Full results</a>\n'
                    '  <a class="btn btn--ghost" href="results.html#sinossi-sezione">Figures: 1D and 2D</a>\n'
                    '  <a class="btn btn--ghost" href="results.html#chi2-6d-sezione">Δχ² explorer, 6D</a>\n'
@@ -311,7 +352,7 @@ def panel(D: dict) -> str:
 
 def download_target(D: dict) -> str:
     cur = D["current"]
-    if D["drafts"] and not mixed(D):
+    if not mixed(D):
         rel = D["rels"][cur["from"]["dm2"]]
         if rel.get("package"):
             return f'data/releases/{rel["version"]}.zip'
@@ -329,6 +370,22 @@ def citation_text(D: dict) -> str:
 def bibtex_of(rel: dict) -> str:
     if rel.get("bibtex"):
         return rel["bibtex"]
+    if rel.get("authors_bibtex"):
+        # The paper exists but INSPIRE has no record yet: an entry built from
+        # the release's fields, marked as such, with no invented key or number.
+        if rel.get("arxiv"):
+            ref = (f'    eprint = "{rel["arxiv"]}",\n    archivePrefix = "arXiv",\n'
+                   f'    primaryClass = "hep-ph",\n')
+            head = (f'% {rel["label"]}: provisional entry; replace it with the INSPIRE record '
+                    f'of arXiv:{rel["arxiv"]}.\n')
+        else:
+            ref = f'    note = "To appear on arXiv ({rel["arxiv_expected"]})",\n'
+            head = (f'% {rel["label"]}: provisional entry; the arXiv number and the INSPIRE '
+                    'key will be added when the paper is announced.\n')
+        return (head + f'@article{{BariRelease{rel["version"].replace(".", "")},\n'
+                f'    author = "{rel["authors_bibtex"]}",\n'
+                f'    title = "{{{rel["title"]}}}",\n' + ref
+                + f'    year = "{year_of(rel)}"\n}}\n')
     # Unpublished release: no paper to cite yet. A dataset entry that says so,
     # with nothing in it that would need a source (no authors, no journal).
     return (f'% {rel["label"]}: paper in preparation — replace with its record once out.\n'
@@ -553,7 +610,7 @@ def files_row(D: dict, rel: dict | None, current: bool = False, bib_link: bool =
         note = ('<p class="files__note small">These files carry the current snapshot exactly as '
                 'shown above. Δχ² profiles and release notes are not available: neither paper '
                 'published a machine-readable package.</p>')
-    elif rel is not None and rel.get("package") and D["drafts"]:
+    elif rel is not None and rel.get("package") and (D["drafts"] or not rel.get("draft")):
         base = rel["package"]
         links = [(f"{base}parameters.csv", "Download CSV"), (f"{base}parameters.json", "Download JSON"),
                  (f"{base}profiles/", "Δχ² profiles"), (f"{base}schema.json", "Schema"),
@@ -797,7 +854,7 @@ def write_current(D: dict, out: Path) -> None:
 
 
 def write_package(D: dict, rel: dict, root: Path) -> None:
-    """A versioned, immutable release package (drafts only, for now)."""
+    """A versioned, immutable release package (releases with `package`)."""
     ver = rel["version"]
     out = root / ver
     rid_for = {p: rel["id"] for p in rel["values"]}
@@ -819,7 +876,7 @@ def write_package(D: dict, rel: dict, root: Path) -> None:
     }
     prof = rel.get("profiles") or {}
     for f in prof.get("files", []):
-        files[f"profiles/{f}"] = (Path(prof["dir"]) / f).read_bytes()
+        files[f"profiles/{f}"] = (ROOT / prof["dir"] / f).read_bytes()
     sums = {n: hashlib.sha256(b).hexdigest() for n, b in files.items()}
     manifest = {
         "release_id": rel["id"], "version": ver, "date": rel["date"],
@@ -857,10 +914,10 @@ def release_notes(D: dict, rel: dict) -> str:
              f"Kind: {rel['kind']} release. Date: {rel['date']} ({rel.get('date_note', '')}).", "",
              f"Source of the numbers: {rel['table']}.", "",
              f"Mass ordering: {rel['ordering_preference']}; Δχ²(IO−NO) = {rel['chi2_io_minus_no']}.", ""]
-    if rel.get("acc_computed"):
-        lines += ["The 1σ accuracy is computed from the unrounded ranges: the 1σ error "
-                  "divided by the best fit, δ/π included; for sin²θ23 one sixth of the 3σ "
-                  "range divided by the best fit (tools/accuracy.py).", ""]
+    if rel.get("title"):
+        lines[1:1] = ["", f"Paper: {', '.join(rel.get('authors') or [])}, \"{rel['title']}\", "
+                      f"{arxiv_text(rel)}."]
+    lines += [acc_rule.NOTE, ""]
     if rel.get("draft"):
         lines += ["DRAFT — not published. Authors, title and citation will be completed from "
                   "the paper.", ""]
@@ -897,9 +954,10 @@ def data_main(D: dict) -> str:
     """Data page, current release. Draft build: the release's Δχ² tables, as
     drafts/tools/make_release_page_draft.py lays them out. Public build: the
     current values as files (the published papers released no Δχ² tables)."""
-    cards = ROOT / "drafts" / "build" / "data-release-cards.html"
     srcs = [D["rels"][r] for r in sources_of(D)]
-    if D["drafts"] and len(srcs) == 1 and srcs[0].get("draft") and cards.exists():
+    cards = (ROOT / "drafts" / "build" / "data-release-cards.html") if srcs[0].get("draft") \
+        else OWN_DATA_CARDS
+    if len(srcs) == 1 and own_page(srcs[0]) and cards.exists():
         return cards.read_text(encoding="utf-8")
     base = "data/current/"
     f = [(f"{base}parameters.csv", "Current values", "csv"),
@@ -918,8 +976,9 @@ def data_releases(D: dict) -> str:
         rel = D["rels"][rid]
         if rel.get("draft"):
             continue
-        items.append(f'<li><b>{esc(rel["label"])}</b> — {rel_link(rel)}'
-                     f'{" · <a href=https://arxiv.org/abs/" + esc(rel["arxiv"]) + ">arXiv:" + esc(rel["arxiv"]) + "</a>" if rel.get("arxiv") else ""}</li>')
+        arx = (f' · <a href="https://arxiv.org/abs/{esc(rel["arxiv"])}">arXiv:{esc(rel["arxiv"])}</a>'
+               if rel.get("arxiv") and rel.get("doi") else "")
+        items.append(f'<li><b>{esc(rel["label"])}</b> — {rel_link(rel)}{arx}</li>')
     return f'<ul class="rellist-plain">{"".join(items)}</ul>'
 
 
@@ -953,15 +1012,18 @@ def write_feed(D: dict, path: Path) -> None:
     for rid in reversed(D["order"]):
         rel = D["rels"][rid]
         link = (f"https://doi.org/{rel['doi']}" if rel.get("doi")
+                else f"https://arxiv.org/abs/{rel['arxiv']}" if rel.get("arxiv")
                 else f"{atom.SITE}/results.html")
         kind = "full release" if rel["kind"] == "full" else "partial update"
-        summary = (f"{rel['label']} ({kind}). " + (f"{rel['journal']}. " if rel.get("journal") else "")
+        summary = (f"{rel['label']} ({kind}). "
+                   + (f"{rel['journal']}. " if rel.get("journal")
+                      else f"{rel['title']}, {arxiv_text(rel)}. " if rel.get("authors") else "")
                    + (f"Parameters: {', '.join(D['params'][p]['label'] for p in rel['values'])}. ")
                    + (rel.get("ordering_preference") or "") )
         if rel.get("draft"):
             summary = "DRAFT, not published. " + summary
         entries.append({"id": f"{atom.SITE}/releases/{rel.get('version') or rid}",
-                        "title": rel["label"] + (f" — {rel['title']}" if rel.get("journal") else ""),
+                        "title": rel["label"] + (f" — {rel['title']}" if rel.get("journal") or rel.get("authors") else ""),
                         "link": link, "updated": str(rel.get("date") or ""),
                         "authors": rel.get("authors") or [], "summary": summary.strip()})
     _put(path, atom.feed("data/feeds/releases.atom", "global-nu — Bari global-analysis releases",
@@ -971,10 +1033,6 @@ def write_feed(D: dict, path: Path) -> None:
 
 
 def run(drafts: bool = False, verbose: bool = True) -> None:
-    global ACC_NOTE
-    ACC_NOTE = (acc_rule.NOTE if drafts else "1σ accuracy: " + acc_rule.NOTE_PAPERS + ".")
-    CONVENTIONS["accuracy_1sigma_percent"] = (
-        acc_rule.NOTE.removeprefix("1σ accuracy, in percent. ") if drafts else acc_rule.NOTE_PAPERS)
     D = load(drafts)
     if drafts:
         names = write_fragments(D, FIG_DRAFT)
@@ -986,6 +1044,10 @@ def run(drafts: bool = False, verbose: bool = True) -> None:
         write_feed(D, ROOT / "drafts" / "data" / "feeds" / "releases.atom")
     else:
         names = write_fragments(D, FIG_PUBLIC)
+        for rid in D["order"]:
+            rel = D["rels"][rid]
+            if rel.get("package") and not rel.get("draft"):
+                write_package(D, rel, EXPORT_RELEASES)
         write_current(D, EXPORT_PUBLIC)
         write_feed(D, EXPORT_PUBLIC.parent / "feeds" / "releases.atom")
     if verbose:

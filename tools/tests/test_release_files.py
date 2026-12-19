@@ -26,7 +26,7 @@ import hashlib
 import json
 import re
 import sys
-from decimal import Decimal
+from decimal import Decimal, ROUND_HALF_EVEN, ROUND_HALF_UP
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -90,12 +90,26 @@ def check_tree(tree: Path, drafts: bool, pages_drafts: bool | None = None) -> No
         sec = res[res.index('id="risultati-sezione"'):]
         sec = sec[:sec.index("</section>")]
         here = {t.lstrip("−") for t in tokens(sec)}
+        nums = [t for t in here if re.fullmatch(r"\d+\.\d+", t)]
+
+        def shown(v: str) -> bool:
+            # The page may print more digits than the source: |Δm²| has four
+            # decimals on the release page and three in Table II of the
+            # paper. The same number when the page's is rounded to the
+            # source's precision.
+            dv = Decimal(v)
+            q = Decimal(1).scaleb(dv.as_tuple().exponent)
+            # (2.4965 in four decimals is 2.497 in three: half up, as the
+            # unrounded 2.49655 is)
+            return any(Decimal(t).as_tuple().exponent <= dv.as_tuple().exponent
+                       and dv in (Decimal(t).quantize(q, ROUND_HALF_UP),
+                                  Decimal(t).quantize(q, ROUND_HALF_EVEN)) for t in nums)
         for p in D["params"]:
             rel = D["rels"][D["current"]["from"][p]]
             for o in ("NO", "IO"):
                 e = mr.entry(rel, p, o)
                 for v in [e["best"], *e["s1"], *e["s2"], *e["s3"]]:
-                    ok = v in here or mr.plain(D, p, v) in here
+                    ok = v in here or mr.plain(D, p, v) in here or shown(mr.plain(D, p, v))
                     check(f"{tag}: {p} {o} {v} in the release page's best-fit section", ok)
     else:
         check_summary_tables(D, tag, res)

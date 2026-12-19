@@ -65,6 +65,13 @@ OUT_DRAFT = ROOT / "site-draft"
 # that release from drafts/ as PRELIMINARY, pages and figures only — never its
 # files (tools/preliminary.py; tools/tests/test_preliminary.py checks site/).
 PRELIM = ""
+# Draft pages and figures of a release that has since been published: the
+# public sources now hold them (release 2026.a, 2026-12-19: results.md,
+# earlier-releases.md and history.md, the release page fragment and the
+# precision chart), so the draft build must not lay its older copies over
+# them. Empty the set when drafts/ is regenerated for the next release.
+DRAFT_SUPERSEDED = {"results.md", "earlier-releases.md", "history.md",
+                    "relpage", "relpage.base", "precision"}
 
 MD_EXTENSIONS = ["extra", "attr_list", "md_in_html", "tables", "sane_lists", "footnotes"]
 
@@ -591,6 +598,35 @@ def asset_versions() -> dict[str, str]:
     return out
 
 
+# Release 2026.a's page names its paper and its 6D tables through tokens,
+# so that each lives in one place: the arXiv number in
+# site-src/data/release-2026a.yaml (`arxiv`, null until the paper is
+# announced), the host of the 6D tables in site.yaml (`release_assets_2026a`).
+_TOKEN = re.compile(r"@@[a-z0-9-]+@@")
+
+
+def release_tokens(text: str, cfg: dict) -> str:
+    if "@@" not in text:
+        return text
+    from tools import make_release
+    rel = next(r for r in yaml.safe_load(
+        (SRC / "data" / "release-2026a.yaml").read_text(encoding="utf-8"))["releases"]
+        if r["version"] == "2026.a")
+    host = str(cfg.get("release_assets_2026a") or "").strip()
+    if "@@6d-2026a@@" in text and not host:
+        # A link to a file that is not there is worse than no link.
+        sys.exit("site.yaml: release_assets_2026a is empty, but the release page "
+                 "links the 6D tables (@@6d-2026a@@)")
+    text = (text.replace("@@arxiv-2026a@@", make_release.arxiv_html(rel))
+                .replace("@@bibtex-2026a@@", html.escape(make_release.bibtex_of(rel).rstrip("\n"),
+                                                         quote=False))
+                .replace("@@6d-2026a@@", html.escape(host, quote=True)))
+    left = _TOKEN.findall(text)
+    if left:
+        sys.exit(f"unresolved release tokens: {sorted(set(left))}")
+    return text
+
+
 def version_assets(page: str, versions: dict[str, str]) -> str:
     def sub(m: re.Match) -> str:
         v = versions.get(m.group(2))
@@ -691,7 +727,8 @@ def build_pages(cfg: dict, with_drafts: bool = False) -> tuple[list[str], list[s
         'async src="{{base}}assets/vendor/goatcounter/count.js"></script>'
     ) if gc_code else ""
 
-    pages = [(d, p) for d in content_dirs(with_drafts) for p in sorted(d.rglob("*.md"))]
+    pages = [(d, p) for d in content_dirs(with_drafts) for p in sorted(d.rglob("*.md"))
+             if not (d == DRAFTS / "content" and p.name in DRAFT_SUPERSEDED)]
     for base_dir, path in pages:
         raw = path.read_text(encoding="utf-8")
         fm, body = split_frontmatter(raw)
@@ -724,7 +761,7 @@ def build_pages(cfg: dict, with_drafts: bool = False) -> tuple[list[str], list[s
         # tools/make_figures.py, so a page can never drift from the numbers.
         def _include(m: re.Match) -> str:
             roots = [SRC / "data" / "figures"]
-            if with_drafts:
+            if with_drafts and m.group(1) not in DRAFT_SUPERSEDED:
                 roots.insert(0, DRAFTS / "figures")
             base = next((r / m.group(1) for r in roots
                          if (r / m.group(1)).with_suffix(".svg").exists()
@@ -753,6 +790,7 @@ def build_pages(cfg: dict, with_drafts: bool = False) -> tuple[list[str], list[s
         # figure should be seen, not hidden.
         content_html = re.sub(r"<!--(?!\s*include:).*?-->", "", content_html,
                               flags=re.S)
+        content_html = release_tokens(content_html, cfg)
 
         tpl_name = fm.get("template", "base") + ".html"
         if tpl_name not in tpl_cache:
@@ -960,9 +998,18 @@ def main() -> None:
     if not args.no_images:
         build_images(cfg)
 
+    # Release 2026.a's own files: tables, figures, the 1D/2D downloads, the
+    # in-browser notebook and the χ² served by the 6D panel. The full 6D
+    # tables are too large for the repository: they are release assets
+    # (site.yaml release_assets_2026a).
+    n = copy_tree(SRC / "release-2026a", OUT / "release-2026a", overlay=True)
+    print(f"  release 2026.a: {n} files copied")
+
     if args.drafts:
         n = copy_tree(DRAFTS / "data", OUT / "data", overlay=True)
         print(f"  drafts: {n} data files copied")
+        # the package of a release published since (2026.a) is the public one
+        copy_tree(DATA_EXPORTS / "releases", OUT / "data" / "releases", overlay=True)
     if PRELIM:
         # Of drafts/data only the Results page's own script, and the figures
         # as images; the release's tables, package and 6D χ² stay behind.

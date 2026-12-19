@@ -1,0 +1,214 @@
+---
+title: Earlier releases
+head_title: Earlier Bari releases — global-nu
+url: earlier-releases.html
+description: >-
+  The releases of the Bari global analysis before 2026.a, as published.
+katex: false
+---
+
+
+<section class="hero hero--compact">
+  <div class="wrap hero__in">
+    <p class="kicker">Results</p>
+    <h1>Earlier releases</h1>
+    <p class="lede">The releases before 2026.a, exactly as published, with
+    their tables and figures. The current release is on the
+    <a href="results.html">results page</a>; every release is traced
+    parameter by parameter on the <a href="history.html">parameter history</a>.</p>
+    <nav class="rp-switch" aria-label="Jump to a release"><a href="#nu2026">2026 (1,&nbsp;2)-sector update</a><a href="#nu2025">March 2025 full release</a><a href="#conventions">Conventions</a></nav>
+  </div>
+</section>
+
+::: section
+
+<div class="callout" id="conventions">
+<h4>Conventions used throughout this site</h4>
+<p>The two squared mass gaps are δm² = m₂² − m₁² &gt; 0 and
+Δm² = m₃² − ½(m₁² + m₂²), with α = sign(Δm²) distinguishing normal ordering
+(NO, α = +1) from inverted ordering (IO, α = −1). Equivalently, our Δm² is the
+<strong>half-sum</strong> of the two larger splittings, Δm² = ½(Δm²₃₁ + Δm²₃₂),
+which is the form the conversion is easiest to read from: since
+Δm²₃₁ − Δm²₃₂ = δm², passing to either of them is a shift of ±δm²/2.</p>
+<p>Other groups quote Δm²₃₁ or Δm²₂₃ instead: <strong>those numbers are not
+comparable with ours at a glance.</strong> Wherever this site compares
+analyses, it states the conversion it applied.</p>
+<p><strong>And the errors move differently from the values.</strong> Because
+the offset carries its own uncertainty, the converted interval is wider than
+the published one: the central value moves by more than one standard deviation
+while the uncertainty grows by a fraction of a percent. Both numbers are computed from the register and quoted on the
+<a href="history.html#method">parameter-history page</a>, which also records
+that the propagation still omits the δm²–Δm² correlation, and gives the formula — the published
+papers do not carry the joint information a rigorous reprojection would need.
+The <a href="history.html#data">exported register</a> carries every interval in
+both conventions, and an <code>interval_method</code> column saying which
+treatment produced it.</p>
+</div>
+
+:::
+
+::: section #nu2026
+
+<div class="release">
+
+<div class="section-head">
+  <h2>2026 — the (1,&nbsp;2) sector after the first JUNO results</h2>
+  <p>a partial update of the March 2025 full release: δm² and sin²θ₁₂ only</p>
+</div>
+
+<p class="lede" style="margin-top:0">The first JUNO results and the latest SNO+
+data, added to the 2025 global analysis, revise the (1,&nbsp;2) sector alone.
+The update quotes δm² and sin²θ₁₂ and nothing else; the other four parameters
+stand as in the <a href="#nu2025">full release below</a>.</p>
+
+<div class="btn-row">
+  <a class="btn btn--sm" href="https://arxiv.org/abs/2511.21650">arXiv:2511.21650</a>
+  <a class="btn btn--sm btn--ghost" href="https://doi.org/10.1103/cxqw-1bty">Phys. Rev. D 114, 016026</a>
+  <a class="btn btn--sm btn--ghost" href="https://inspirehep.net/literature?q=arxiv:2511.21650">INSPIRE</a>
+</div>
+
+<p class="authors">The update is by <strong>F. Capozzi, E. Lisi, F. Marcone,
+A. Marrone, A. Palazzo</strong>; the 2025 release the other four rows come from
+adds <strong>W. Giarè</strong> and <strong>A. Melchiorri</strong>.</p>
+
+<!--include:table-bari-2026-12-->
+
+<!--include:files-bari-2026-12-->
+
+<p class="small" style="margin-top:1.2rem">What the update changed: against the
+2025 analysis — δm² = 7.37 known to 2.3%, sin²θ₁₂ = 3.03 to 4.5% — the two
+additions move both best fits up and roughly halve both uncertainties. The
+paper's own intermediate row, SNO+ added but not JUNO, gives δm² = 7.44 at
+2.1%: most of the tightening is JUNO's. δm² is now the second oscillation
+parameter, after Δm², known to better than 2%. The ordering preference is
+untouched — normal ordering is favoured at 2.2σ, as in the release below.</p>
+
+</div>
+
+:::
+
+::: section alt glow #nu2025
+
+<div class="release">
+
+<div class="section-head">
+  <h2>March 2025 full release — Entering the era of subpercent precision</h2>
+</div>
+
+<p class="lede" style="margin-top:0">Updated global analysis of the known and
+unknown parameters of the standard three-neutrino framework, using data
+available at the beginning of 2025: solar, KamLAND, atmospheric, short-baseline
+reactor and long-baseline accelerator data.</p>
+
+<div class="btn-row">
+  <a class="btn btn--sm" href="https://arxiv.org/abs/2503.07752">arXiv:2503.07752</a>
+  <a class="btn btn--sm btn--ghost" href="https://doi.org/10.1103/PhysRevD.111.093006">Phys. Rev. D 111, 093006</a>
+  <a class="btn btn--sm btn--ghost" href="https://inspirehep.net/literature?q=arxiv:2503.07752">INSPIRE</a>
+</div>
+
+<p class="authors"><strong>F. Capozzi, W. Giarè, E. Lisi, A. Marrone,
+A. Melchiorri, A. Palazzo.</strong> Received 12 March 2025; accepted 21 April
+2025; published 19 May 2025.</p>
+
+<div class="release__meta">
+  <span class="tag">both orderings</span>
+  <span class="tag">1σ · 2σ · 3σ ranges</span>
+  <span class="tag">NO favoured at 2.2σ</span>
+  <span class="tag">Δχ²(IO−NO) = +5.0</span>
+</div>
+
+<!--include:table-bari-2025-->
+
+<!--include:files-bari-2025-->
+
+<figure class="figure figure--wide" style="margin-top:2rem">
+<div class="figure__head">
+  <h3>Δχ² projections, all data included</h3>
+  <p>Fig. 3 of the paper · NO in blue, IO in red</p>
+</div>
+<img src="images/prd111-093006-fig3-global-projections.png" alt="Six panels
+showing Nσ as a function of δm², |Δm²|, δ/π, sin²θ₁₂, sin²θ₁₃ and sin²θ₂₃, for
+normal and inverted ordering, with all oscillation data included." loading="lazy">
+<p class="cap">Figure 3 from F. Capozzi, W. Giarè, E. Lisi, A. Marrone,
+A. Melchiorri and A. Palazzo, <em>Neutrino masses and mixing: Entering the era
+of subpercent precision</em>, Phys. Rev. D <strong>111</strong>, 093006 (2025),
+<a href="https://doi.org/10.1103/PhysRevD.111.093006">doi:10.1103/PhysRevD.111.093006</a>.
+Published by the American Physical Society under the terms of the
+<a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons
+Attribution 4.0 International</a> license; reproduced here under those terms.</p>
+</figure>
+
+<figure class="figure figure--wide" style="margin-top:1.6rem">
+<div class="figure__head">
+  <h3>Where θ₂₃ and θ₁₃ meet</h3>
+  <p>Fig. 4 of the paper · increasingly rich datasets</p>
+</div>
+<img src="images/prd111-093006-fig4-th23-th13.png" alt="Regions allowed in the
+sin²θ₂₃–sin²θ₁₃ plane for increasingly rich datasets, in normal ordering (top)
+and inverted ordering (bottom)." loading="lazy">
+<p class="cap">Figure 4 from the same paper, same citation and licence as
+above.</p>
+</figure>
+
+<figure class="figure figure--wide" style="margin-top:1.6rem">
+<div class="figure__head">
+  <h3>The same table, seen at a glance</h3>
+  <p>best fit · 1σ · 3σ · one shared scale, in % of each best fit</p>
+</div>
+<!--include:ranges-->
+<p class="cap">Every row is centred on its own best fit and measured
+outward in percent of it, on one shared axis, so the width of a row is how well
+that parameter is known: |Δm²| is measured to ±2.5% at 3σ, while δ in normal
+ordering runs off the axis at −39%/+69% and is marked where it leaves. Absolute
+values are printed at the right. Values are those of Table I above; the figure
+is generated from them by <code>tools/make_figures.py</code>, not drawn by
+hand.</p>
+</figure>
+
+<div class="split" style="margin-top:2rem">
+<div>
+<h3>What changed</h3>
+<p class="small">Δm² is now constrained at the 0.8% level — the first
+oscillation parameter to enter the subpercent precision era — against 1.1% in
+the previous update; the paper underlines in the same breath that there are
+issues about systematics which might affect that error estimate. The
+uncertainty on sin²θ₁₃ falls to 2.4%, from about 3%.
+For sin²θ₂₃ the two quasi-degenerate minima are closer than before, differing
+by roughly 15% against about 25% previously. Constraints on δ are similar to
+before within large uncertainties, with a weaker rejection of CP conservation
+in NO. The overall offset between the orderings is now Nσ = √5.0 = 2.2, down
+from 2.5σ.</p>
+</div>
+<div class="callout">
+<h4>Not included</h4>
+<p>The first published SNO+ reactor results are not included: they constrain
+δm² with an error larger than the one above by a factor of about 6, and only
+under a prior on θ₁₂. SNO+ is nevertheless expected to surpass the present
+δm² accuracy on (δm², θ₁₂) within a few years.</p>
+</div>
+</div>
+
+<div class="callout" style="margin-top:2rem">
+<h4>Since this release: the (1,&nbsp;2) sector, updated</h4>
+<p>δm² and sin²θ₁₂ were revised by the
+<a href="#nu2026">2026 (1,&nbsp;2)-sector update</a>, which adds the
+first JUNO results and the latest SNO+ data to this analysis. It quotes no new
+values for Δm², sin²θ₁₃, sin²θ₂₃ or δ, which stand as in the table above.
+Both releases are on the <a href="history.html">parameter history</a>, with the
+table each number was transcribed from.</p>
+</div>
+
+</div>
+
+:::
+
+
+::: section alt
+
+<div class="strip">
+  <a href="data.html"><span class="t">Data</span><span class="d">Every file on this page, the release packages and the parameter register, with their schema</span></a>
+  <a href="history.html"><span class="t">Parameter history</span><span class="d">How these numbers moved over a quarter century, and how other groups’ compare</span></a>
+  <a href="about.html#cite"><span class="t">How to cite</span><span class="d">BibTeX for the current values and for every release</span></a>
+</div>
+
+:::

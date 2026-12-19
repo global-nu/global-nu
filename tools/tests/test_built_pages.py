@@ -56,7 +56,10 @@ def check(label: str, ok: bool, detail: str = "") -> None:
 # rglob, not glob: site/digest/ holds the archive's day and month pages, and
 # a page generated fresh every morning is exactly the kind of thing to ship
 # with a leak — a flat glob silently never looked at them.
-pages = sorted(SITE.rglob("*.html"))
+# release-2026a/lite/ is JupyterLite, an application shipped as it is built
+# upstream (its index.html carries "# FILES" in a script): no Markdown of ours.
+pages = sorted(p for p in SITE.rglob("*.html")
+               if not p.is_relative_to(SITE / "release-2026a" / "lite"))
 if not pages:
     check("site/ holds built pages", False, "run ./.venv/bin/python3 build.py first")
 else:

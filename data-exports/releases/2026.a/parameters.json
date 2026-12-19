@@ -1,0 +1,344 @@
+{
+ "schema_version": 1,
+ "release": {
+  "id": "bari-2026a",
+  "version": "2026.a",
+  "kind": "full",
+  "label": "Bari Release 2026.a"
+ },
+ "conventions": {
+  "dm2": "δm² = m₂² − m₁² > 0",
+  "absDm2": "|Δm²| with Δm² = m₃² − (m₁² + m₂²)/2 = (Δm²₃₁ + Δm²₃₂)/2; Δm² > 0 in NO, < 0 in IO",
+  "delta_pi": "δ/π, cyclic mod 2",
+  "ranges": "1, 2, 3σ ranges for one degree of freedom: Δχ² = 1, 4, 9 from the minimum of the same ordering",
+  "units": "each value is in the unit of its row, e.g. best_fit 3.085 with unit 1e-1 means 0.3085",
+  "accuracy_1sigma_percent": "one sixth of the 3σ range divided by the best fit, in percent, as in the tables of our papers"
+ },
+ "license": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
+ "parameters": [
+  {
+   "parameter": "dm2",
+   "ordering": "NO",
+   "unit": "1e-5 eV^2",
+   "best_fit": 7.465,
+   "range_1sigma": [
+    7.386,
+    7.538
+   ],
+   "range_2sigma": [
+    7.312,
+    7.609
+   ],
+   "range_3sigma": [
+    7.239,
+    7.681
+   ],
+   "accuracy_1sigma_percent": 1.0,
+   "accuracy_source": "paper",
+   "same_in_both_orderings": false,
+   "source": {
+    "release": "2026.a",
+    "doi": null,
+    "arxiv": null,
+    "table": "Table II"
+   }
+  },
+  {
+   "parameter": "dm2",
+   "ordering": "IO",
+   "unit": "1e-5 eV^2",
+   "best_fit": 7.439,
+   "range_1sigma": [
+    7.364,
+    7.516
+   ],
+   "range_2sigma": [
+    7.292,
+    7.589
+   ],
+   "range_3sigma": [
+    7.218,
+    7.662
+   ],
+   "accuracy_1sigma_percent": 1.0,
+   "accuracy_source": "paper",
+   "same_in_both_orderings": false,
+   "source": {
+    "release": "2026.a",
+    "doi": null,
+    "arxiv": null,
+    "table": "Table II"
+   }
+  },
+  {
+   "parameter": "sin2_th12",
+   "ordering": "NO",
+   "unit": "1e-1",
+   "best_fit": 3.047,
+   "range_1sigma": [
+    2.993,
+    3.104
+   ],
+   "range_2sigma": [
+    2.94,
+    3.16
+   ],
+   "range_3sigma": [
+    2.888,
+    3.217
+   ],
+   "accuracy_1sigma_percent": 1.8,
+   "accuracy_source": "paper",
+   "same_in_both_orderings": false,
+   "source": {
+    "release": "2026.a",
+    "doi": null,
+    "arxiv": null,
+    "table": "Table II"
+   }
+  },
+  {
+   "parameter": "sin2_th12",
+   "ordering": "IO",
+   "unit": "1e-1",
+   "best_fit": 3.036,
+   "range_1sigma": [
+    2.981,
+    3.092
+   ],
+   "range_2sigma": [
+    2.928,
+    3.15
+   ],
+   "range_3sigma": [
+    2.876,
+    3.208
+   ],
+   "accuracy_1sigma_percent": 1.8,
+   "accuracy_source": "paper",
+   "same_in_both_orderings": false,
+   "source": {
+    "release": "2026.a",
+    "doi": null,
+    "arxiv": null,
+    "table": "Table II"
+   }
+  },
+  {
+   "parameter": "absDm2",
+   "ordering": "NO",
+   "unit": "1e-3 eV^2",
+   "best_fit": 2.472,
+   "range_1sigma": [
+    2.459,
+    2.485
+   ],
+   "range_2sigma": [
+    2.445,
+    2.501
+   ],
+   "range_3sigma": [
+    2.432,
+    2.517
+   ],
+   "accuracy_1sigma_percent": 0.6,
+   "accuracy_source": "paper",
+   "same_in_both_orderings": false,
+   "source": {
+    "release": "2026.a",
+    "doi": null,
+    "arxiv": null,
+    "table": "Table II"
+   }
+  },
+  {
+   "parameter": "absDm2",
+   "ordering": "IO",
+   "unit": "1e-3 eV^2",
+   "best_fit": 2.481,
+   "range_1sigma": [
+    2.465,
+    2.497
+   ],
+   "range_2sigma": [
+    2.449,
+    2.513
+   ],
+   "range_3sigma": [
+    2.429,
+    2.529
+   ],
+   "accuracy_1sigma_percent": 0.7,
+   "accuracy_source": "paper",
+   "same_in_both_orderings": false,
+   "source": {
+    "release": "2026.a",
+    "doi": null,
+    "arxiv": null,
+    "table": "Table II"
+   }
+  },
+  {
+   "parameter": "sin2_th13",
+   "ordering": "NO",
+   "unit": "1e-2",
+   "best_fit": 2.218,
+   "range_1sigma": [
+    2.162,
+    2.273
+   ],
+   "range_2sigma": [
+    2.106,
+    2.328
+   ],
+   "range_3sigma": [
+    2.049,
+    2.384
+   ],
+   "accuracy_1sigma_percent": 2.5,
+   "accuracy_source": "paper",
+   "same_in_both_orderings": false,
+   "source": {
+    "release": "2026.a",
+    "doi": null,
+    "arxiv": null,
+    "table": "Table II"
+   }
+  },
+  {
+   "parameter": "sin2_th13",
+   "ordering": "IO",
+   "unit": "1e-2",
+   "best_fit": 2.228,
+   "range_1sigma": [
+    2.173,
+    2.283
+   ],
+   "range_2sigma": [
+    2.118,
+    2.338
+   ],
+   "range_3sigma": [
+    2.063,
+    2.393
+   ],
+   "accuracy_1sigma_percent": 2.5,
+   "accuracy_source": "paper",
+   "same_in_both_orderings": false,
+   "source": {
+    "release": "2026.a",
+    "doi": null,
+    "arxiv": null,
+    "table": "Table II"
+   }
+  },
+  {
+   "parameter": "sin2_th23",
+   "ordering": "NO",
+   "unit": "1e-1",
+   "best_fit": 4.908,
+   "range_1sigma": [
+    4.703,
+    5.383
+   ],
+   "range_2sigma": [
+    4.557,
+    5.594
+   ],
+   "range_3sigma": [
+    4.439,
+    5.735
+   ],
+   "accuracy_1sigma_percent": 4.4,
+   "accuracy_source": "paper",
+   "same_in_both_orderings": false,
+   "source": {
+    "release": "2026.a",
+    "doi": null,
+    "arxiv": null,
+    "table": "Table II"
+   }
+  },
+  {
+   "parameter": "sin2_th23",
+   "ordering": "IO",
+   "unit": "1e-1",
+   "best_fit": 5.446,
+   "range_1sigma": [
+    5.188,
+    5.592
+   ],
+   "range_2sigma": [
+    4.546,
+    5.716
+   ],
+   "range_3sigma": [
+    4.408,
+    5.819
+   ],
+   "accuracy_1sigma_percent": 4.3,
+   "accuracy_source": "paper",
+   "same_in_both_orderings": false,
+   "source": {
+    "release": "2026.a",
+    "doi": null,
+    "arxiv": null,
+    "table": "Table II"
+   }
+  },
+  {
+   "parameter": "delta_pi",
+   "ordering": "NO",
+   "unit": "1",
+   "best_fit": 1.186,
+   "range_1sigma": [
+    1.052,
+    1.343
+   ],
+   "range_2sigma": [
+    0.92,
+    1.647
+   ],
+   "range_3sigma": [
+    0.79,
+    1.951
+   ],
+   "accuracy_1sigma_percent": 16.3,
+   "accuracy_source": "paper",
+   "same_in_both_orderings": false,
+   "source": {
+    "release": "2026.a",
+    "doi": null,
+    "arxiv": null,
+    "table": "Table II"
+   }
+  },
+  {
+   "parameter": "delta_pi",
+   "ordering": "IO",
+   "unit": "1",
+   "best_fit": 1.517,
+   "range_1sigma": [
+    1.399,
+    1.632
+   ],
+   "range_2sigma": [
+    1.277,
+    1.737
+   ],
+   "range_3sigma": [
+    1.157,
+    1.838
+   ],
+   "accuracy_1sigma_percent": 7.5,
+   "accuracy_source": "paper",
+   "same_in_both_orderings": false,
+   "source": {
+    "release": "2026.a",
+    "doi": null,
+    "arxiv": null,
+    "table": "Table II"
+   }
+  }
+ ]
+}

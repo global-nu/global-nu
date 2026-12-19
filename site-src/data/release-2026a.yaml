@@ -1,0 +1,92 @@
+# Bari Release 2026.a — the release whose own page is results.html.
+#
+# Read by tools/make_release.py together with releases.yaml (same layout), and
+# it makes 2026.a the "current" release. Kept in its own file because
+# releases.yaml is checked against site-src/data/history.yaml
+# (tools/tests/test_releases_data.py), and 2026.a enters the register only
+# when its arXiv number exists (docs/IMPORT_BARI_2026a.md); then the entry
+# below can move into releases.yaml.
+#
+# Values: Table II of F. Capozzi, E. Lisi, F. Marcone, A. Marrone, "Global
+# analysis of neutrino oscillations and mass ordering in the light of JUNO",
+# transcribed as printed (magnitudes; `acc` is its "1σ" column, 1/6 of the 3σ
+# range over the best fit). tools/tests/test_release_2026a.py checks every one
+# against the paper's PDF and against the release's bari2026_summary.csv.
+# `exact`: the unrounded values of the release (bestfit_ranges_FIT.json, data
+# set ALL), for derived quantities only (the percent widths of the home chart).
+#
+# The arXiv number lives here and nowhere else: when the paper is out, set
+# `arxiv:` (and, if wanted, `bibtex:` from INSPIRE) and rebuild. Every page,
+# the BibTeX, the CSV/JSON and the history entry follow.
+
+releases:
+  - id: bari-2026a
+    version: "2026.a"
+    label: "Bari Release 2026.a"
+    badge: "2026.a full release"
+    kind: full
+    date: "2026-12-21"
+    arxiv: null                       # e.g. "2612.01234" once announced
+    arxiv_expected: "21 December 2026"
+    title: "Global analysis of neutrino oscillations and mass ordering in the light of JUNO"
+    authors: ["F. Capozzi", "E. Lisi", "F. Marcone", "A. Marrone"]
+    authors_bibtex: "Capozzi, Francesco and Lisi, Eligio and Marcone, Francesco and Marrone, Antonio"
+    journal: null
+    doi: null
+    table: "Table II"
+    own_page: true                    # results.html is this release's page
+    chi2_io_minus_no: "+15.34"
+    ordering_preference: "Normal ordering favoured at 3.9σ"
+    package: "data/releases/2026.a/"
+    bibtex: null                      # null: generated from the fields above
+    profiles:
+      dir: site-src/release-2026a/download
+      files:
+        - bari2026_1D_SolRea.txt.gz
+        - bari2026_1D_SolRea_JUNO.txt.gz
+        - bari2026_1D_SolRea_JUNO_ACdis.txt.gz
+        - bari2026_1D_SolRea_JUNO_AC.txt.gz
+        - bari2026_1D_ALL.txt.gz
+    values:
+      dm2:
+        "NO": {best: "7.465", s1: ["7.386", "7.538"], s2: ["7.312", "7.609"], s3: ["7.239", "7.681"], acc: "1.0",
+               exact: {best: 7.465273416155019, s1: [7.385657680954715, 7.537604556795004], s3: [7.238597683976508, 7.681221332769826]}}
+        "IO": {best: "7.439", s1: ["7.364", "7.516"], s2: ["7.292", "7.589"], s3: ["7.218", "7.662"], acc: "1.0",
+               exact: {best: 7.438941895287646, s1: [7.3643439152202275, 7.515890104011845], s3: [7.217676595355724, 7.662125715374323]}}
+      sin2_th12:
+        "NO": {best: "3.047", s1: ["2.993", "3.104"], s2: ["2.940", "3.160"], s3: ["2.888", "3.217"], acc: "1.8",
+               exact: {best: 3.047372300663187, s1: [2.9930587237651314, 3.10364923022761], s3: [2.8884648805144075, 3.2174357641313556]}}
+        "IO": {best: "3.036", s1: ["2.981", "3.092"], s2: ["2.928", "3.150"], s3: ["2.876", "3.208"], acc: "1.8",
+               exact: {best: 3.0362854082856345, s1: [2.9814420613973964, 3.092353541821251], s3: [2.876457269025794, 3.207784571052763]}}
+      Dm2:
+        "NO": {best: "2.472", s1: ["2.459", "2.485"], s2: ["2.445", "2.501"], s3: ["2.432", "2.517"], acc: "0.6",
+               exact: {best: 2.4720156525591332, s1: [2.4585604430826016, 2.485262416902142], s3: [2.431728941096937, 2.5174112850139876]}}
+        "IO": {best: "2.481", s1: ["2.465", "2.497"], s2: ["2.449", "2.513"], s3: ["2.429", "2.529"], acc: "0.7",
+               exact: {best: 2.481000557962893, s1: [2.464801069841251, 2.4965491691482673], s3: [2.429091636075954, 2.52930391703626]}}
+      sin2_th13:
+        "NO": {best: "2.218", s1: ["2.162", "2.273"], s2: ["2.106", "2.328"], s3: ["2.049", "2.384"], acc: "2.5",
+               exact: {best: 2.217687678792357, s1: [2.162193009690795, 2.272938864664455], s3: [2.0489525648259543, 2.383643313982409]}}
+        "IO": {best: "2.228", s1: ["2.173", "2.283"], s2: ["2.118", "2.338"], s3: ["2.063", "2.393"], acc: "2.5",
+               exact: {best: 2.228250770621464, s1: [2.173450137828733, 2.2830760529955905], s3: [2.06289309296362, 2.3931804907692986]}}
+      sin2_th23:
+        "NO": {best: "4.908", s1: ["4.703", "5.383"], s2: ["4.557", "5.594"], s3: ["4.439", "5.735"], acc: "4.4",
+               exact: {best: 4.90834616537387, s1: [4.703116379334898, 5.382980562762595], s3: [4.4386128736822075, 5.7349393511127325]}}
+        "IO": {best: "5.446", s1: ["5.188", "5.592"], s2: ["4.546", "5.716"], s3: ["4.408", "5.819"], acc: "4.3",
+               exact: {best: 5.446179134660165, s1: [5.187823152210451, 5.591536731167558], s3: [4.407646649882004, 5.818563136673649]}}
+      delta_pi:
+        "NO": {best: "1.186", s1: ["1.052", "1.343"], s2: ["0.920", "1.647"], s3: ["0.790", "1.951"], acc: "16.3",
+               exact: {best: 1.1859359173128439, s1: [1.05168948798747, 1.3433171646104878], s3: [0.7903810494915785, 1.9510719154642175]}}
+        "IO": {best: "1.517", s1: ["1.399", "1.632"], s2: ["1.277", "1.737"], s3: ["1.157", "1.838"], acc: "7.5",
+               exact: {best: 1.5167619021299286, s1: [1.3988686929386245, 1.6319033774666984], s3: [1.156595797115214, 1.837575824182862]}}
+
+current:
+  id: bari-2026a
+  label: "Bari Release 2026.a"
+  from:
+    dm2: bari-2026a
+    sin2_th12: bari-2026a
+    Dm2: bari-2026a
+    sin2_th13: bari-2026a
+    sin2_th23: bari-2026a
+    delta_pi: bari-2026a
+  ordering_from: bari-2026a

@@ -20,6 +20,12 @@ Four checks, each answering a way it could go wrong:
 Checks 2 and 4 read every published *text* artefact: the pages, and the data
 files the site publishes beside them (JSON and CSV under site/data/). An
 embargoed number in a downloadable table is as public as one on a page.
+
+A draft release stops being embargoed when it is published: when its id is
+in site-src/data/releases.yaml or site-src/data/release-2026a.yaml (release
+2026.a, 2026-12-19). Check 5 then skips it, and check 1 already skips every
+draft file whose bytes are among the public inputs; every other draft file,
+and any other draft release, is checked as before.
 """
 
 from __future__ import annotations
@@ -155,14 +161,25 @@ def main() -> None:
     # 5. the unpublished release itself: its name, its package path, and its
     # best fits as the draft prints them (those with four or more significant
     # digits). Whole tokens only.
+    published = set()
+    for src in ("releases.yaml", "release-2026a.yaml"):
+        f = ROOT / "site-src" / "data" / src
+        if f.exists():
+            published |= {r["id"] for r in yaml.safe_load(f.read_text(encoding="utf-8"))["releases"]
+                          if not r.get("draft")}
     rel_yaml = DRAFTS / "data" / "releases.yaml"
+    unpublished = []
     if rel_yaml.exists():
-        import yaml
+        unpublished = [r for r in yaml.safe_load(rel_yaml.read_text(encoding="utf-8"))["releases"]
+                       if r["id"] not in published]
+        for r in yaml.safe_load(rel_yaml.read_text(encoding="utf-8"))["releases"]:
+            if r["id"] in published:
+                print(f"  draft release {r['id']} is published (site-src/data): not embargoed")
+    if unpublished:
         from decimal import Decimal
-        doc = yaml.safe_load(rel_yaml.read_text(encoding="utf-8"))
         markers = []
         tokens = []
-        for r in doc["releases"]:
+        for r in unpublished:
             markers += [r["id"], r.get("version") or "", r.get("package") or ""]
             for p, by in r["values"].items():
                 for o, e in by.items():
@@ -183,7 +200,7 @@ def main() -> None:
         check(f"none of the draft release's {len(set(tokens))} printed best fits appears in site/",
               not hits, ", ".join(hits[:8]))
     else:
-        check("no draft release to check for", True)
+        check("no unpublished draft release to check for", True)
 
     print()
     if problems:

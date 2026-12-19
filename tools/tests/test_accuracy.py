@@ -3,15 +3,14 @@
 
     ./.venv/bin/python3 tools/tests/test_accuracy.py
 
-Two definitions (Antonio, 2026-10-17): published releases keep their papers'
-one, one sixth of the 3σ range over the best fit; Bari Release 2026.a uses the
-1σ error over the best fit (δ/π included) and, for sin²θ₂₃ only, one sixth of
-the 3σ range. The release page once printed the 1σ error for sin²θ₂₃ too
-(6.93% against 4.4%), and fixes lived in one of two diverging copies of
-drafts/. This test reads the built pages, so it holds whatever generator writes
-them: every percentage printed as a "1σ accuracy" (or "known to", "tightens it
-from … to …") must be what the rule gives for a release's ranges: the papers'
-rule for published releases and the history, release 2026.a's for its data.
+One definition for every release and parameter (Antonio, 2026-12-19): one
+sixth of the 3σ range over the best fit, as in the tables of our papers (Table
+II for release 2026.a). Until then release 2026.a had a rule of its own, and
+the release page once printed a third one for sin²θ₂₃ (6.93% against 4.4%).
+This test reads the built pages, so it holds whatever generator writes them:
+every percentage printed as a "1σ accuracy" (or "known to", "tightens it from
+… to …") must be a paper's printed value or what the rule gives for a
+release's ranges.
 """
 
 from __future__ import annotations
@@ -42,16 +41,16 @@ def allowed() -> set[str]:
                 if e.get("acc"):
                     out.add(str(e["acc"]))          # as the paper printed it
                 add(out, p, e.get("best"), e.get("s1"), e.get("s3"), "papers")
-    draft = ROOT / "drafts/data/releases.yaml"
-    if draft.exists():
-        for rel in yaml.safe_load(draft.read_text(encoding="utf-8"))["releases"]:
-            for p, by in (rel.get("values") or {}).items():
-                for e in by.values():
-                    add(out, p, e.get("best"), e.get("s1"), e.get("s3"), "2026a")
+    own = yaml.safe_load((ROOT / "site-src/data/release-2026a.yaml").read_text(encoding="utf-8"))
+    for rel in own["releases"]:
+        for p, by in (rel.get("values") or {}).items():
+            for e in by.values():
+                out.add(str(e["acc"]))              # as Table II prints it
+                add(out, p, e.get("best"), e.get("s1"), e.get("s3"), "papers")
+                x = e.get("exact") or {}
+                add(out, p, x.get("best"), x.get("s1"), x.get("s3"), "papers")
     # The home page's precision chart: every release of the parameter history.
-    for src in (ROOT / "site-src/data/history.yaml", ROOT / "drafts/data/history-with-2026a.yaml"):
-        if not src.exists():
-            continue
+    for src in (ROOT / "site-src/data/history.yaml",):
         for rel in yaml.safe_load(src.read_text(encoding="utf-8"))["releases"]:
             for p, by in (rel.get("values") or {}).items():
                 for e in by.values():
@@ -64,7 +63,7 @@ def allowed() -> set[str]:
         for ds in json.loads(RELEASE_JSON.read_text(encoding="utf-8"))["params"].values():
             for k, e in ds.items():
                 add(out, k.split("|")[0], e["bf"], [e["1s"][0][0], e["1s"][-1][1]],
-                    [e["3s"][0][0], e["3s"][-1][1]], "2026a")
+                    [e["3s"][0][0], e["3s"][-1][1]], "papers")
     return out
 
 

@@ -103,10 +103,10 @@ def shown_accuracy(rel: dict, pname: str, a: float) -> str:
 def _published_acc() -> dict:
     root = Path(__file__).absolute().parents[1]
     out = {}
-    # published releases: the paper's printed value; release 2026.a (draft
-    # data): the value computed from its unrounded ranges by make_release_draft
+    # every release: its paper's printed value (release 2026.a: Table II,
+    # keyed "2026a" until it enters the register with its arXiv number)
     for src, key in ((root / "site-src/data/releases.yaml", None),
-                     (root / "drafts/data/releases.yaml", "2026a")):
+                     (root / "site-src/data/release-2026a.yaml", "2026a")):
         if not src.exists():
             continue
         for r in yaml.safe_load(src.read_text(encoding="utf-8"))["releases"]:
@@ -121,10 +121,9 @@ _PUBLISHED_ACC = _published_acc()
 
 
 def accuracy(e: dict, pname: str, rule: str = "papers") -> float | None:
-    """The 1σ accuracy of tools/accuracy.py: for a published release the
-    papers' own (1/6 of the 3σ range over the best fit), for release 2026.a its
-    own rule. Derived here rather than transcribed, because it is arithmetic on
-    numbers that are already verified."""
+    """The 1σ accuracy of tools/accuracy.py, the papers' own (1/6 of the 3σ
+    range over the best fit). Derived here rather than transcribed, because it
+    is arithmetic on numbers that are already verified."""
     return acc_rule.accuracy(pname, e.get("best"), e.get("s1"), e.get("s3"), rule)
 
 
