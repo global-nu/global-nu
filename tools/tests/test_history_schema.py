@@ -278,12 +278,12 @@ def offscale_marker_y(svg_out: str, title: str) -> float | None:
 
     The ink is now the last child of the point's <g class="pt">, after the
     <title> and the invisible hit disc — hence the two steps before it. The
-    hit disc is also fill="none", so the ink's own r="4.6" and its 1.8 stroke
+    hit disc is also fill="none", so the ink's own r="5.4" and its 1.8 stroke
     are what distinguish the shape from the target drawn under it."""
     pattern = re.compile(
         r'<g class="pt"[^>]*>' + re.escape(f"<title>{title}</title>")
         + r'<circle class="pt__hit"[^>]*/>'
-          r'<circle cx="[-\d.]+" cy="(-?[\d.]+)" r="4.6" fill="none" stroke="[^"]+" '
+          r'<circle cx="[-\d.]+" cy="(-?[\d.]+)" r="5.4" fill="none" stroke="[^"]+" '
           r'stroke-width="1.8"/>')
     m = pattern.search(svg_out)
     return float(m.group(1)) if m else None

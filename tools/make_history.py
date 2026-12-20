@@ -78,7 +78,7 @@ def source_link(r: dict) -> str:
 ORDERINGS = [
     ("no", "Normal ordering", "var(--no)"),
     ("io", "Inverted ordering", "var(--io)"),
-    ("any", "Both orderings", "var(--text-soft)"),
+    ("any", "Both orderings", "var(--text-mute)"),
 ]
 
 # A compare-panel point whose true value sits far enough below the rest of
@@ -237,9 +237,9 @@ def marker(kind: str, x: float, y: float, colour: str, label: str,
         return f'<g class="pt"{facts_attrs(facts or {})}>{t}{hit}{ink}</g>'
 
     if kind == "no":
-        return wrap(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.6" fill="{fill}"{outline}/>')
+        return wrap(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5.4" fill="{fill}"{outline}/>')
     if kind == "io":
-        return wrap(f'<rect x="{x - 4.2:.1f}" y="{y - 4.2:.1f}" width="8.4" height="8.4" rx="1.2" '
+        return wrap(f'<rect x="{x - 4.9:.1f}" y="{y - 4.9:.1f}" width="9.8" height="9.8" rx="1.6" '
                     f'fill="{fill}"{outline}/>')
     if kind == "limit-upper":
         if not level_text:
@@ -260,8 +260,8 @@ def marker(kind: str, x: float, y: float, colour: str, label: str,
                 f'stroke-width="2" stroke-linecap="round"/>'
                 f'<text x="{x + 7:.1f}" y="{y + 3.5:.1f}" font-size="10.5" '
                 f'fill="currentColor" opacity=".75">{html.escape(level_text, quote=False)}</text>')
-    return wrap(f'<path d="M{x:.1f} {y - 5.2:.1f}L{x + 5.2:.1f} {y:.1f}'
-                f'L{x:.1f} {y + 5.2:.1f}L{x - 5.2:.1f} {y:.1f}Z" fill="{fill}"{outline}/>')
+    return wrap(f'<path d="M{x:.1f} {y - 6.2:.1f}L{x + 6.2:.1f} {y:.1f}'
+                f'L{x:.1f} {y + 6.2:.1f}L{x - 6.2:.1f} {y:.1f}Z" fill="{fill}"{outline}/>')
 
 
 def dm2_of(rel: dict, ordering: str) -> dict | None:
@@ -506,6 +506,22 @@ def _decimals(value: float) -> int:
     return len(text.split(".")[1])
 
 
+def range_rule(x: float, y_lo: float, y_hi: float, colour: str) -> str:
+    """An interval behind its marker: a soft capsule in the group's colour
+    with a thin solid core, so the range reads as a band and its ends stay
+    exact."""
+    return (f'<line x1="{x:.1f}" y1="{y_lo:.1f}" x2="{x:.1f}" y2="{y_hi:.1f}" stroke="{colour}" '
+            'stroke-width="7" stroke-linecap="round" opacity=".2"/>'
+            f'<line x1="{x:.1f}" y1="{y_lo:.1f}" x2="{x:.1f}" y2="{y_hi:.1f}" stroke="{colour}" '
+            'stroke-width="1.6" stroke-linecap="round"/>')
+
+
+def plot_tint() -> str:
+    """A faint fill behind the plot area, which lifts the data off the card."""
+    return (f'<rect x="{PAD_L}" y="{PAD_T - 4}" width="{W - PAD_L - PAD_R}" '
+            f'height="{H - PAD_B - PAD_T + 4}" rx="6" fill="currentColor" opacity=".035"/>')
+
+
 def compare_panel(pname: str, meta: dict, releases: list[dict]) -> str:
     """One parameter, normal ordering, the three groups against each other.
 
@@ -555,7 +571,8 @@ def compare_panel(pname: str, meta: dict, releases: list[dict]) -> str:
     sx = lambda v: PAD_L + (v - x0) / (x1 - x0) * (W - PAD_L - PAD_R)
     sy = lambda v: H - PAD_B - (v - y0) / (y1 - y0) * (H - PAD_T - PAD_B)
 
-    out = [f'<line x1="{PAD_L}" y1="{H - PAD_B}" x2="{W - PAD_R}" y2="{H - PAD_B}" '
+    out = [plot_tint(),
+           f'<line x1="{PAD_L}" y1="{H - PAD_B}" x2="{W - PAD_R}" y2="{H - PAD_B}" '
            'stroke="currentColor" stroke-width="1" opacity=".35"/>',
            f'<line x1="{PAD_L}" y1="{PAD_T}" x2="{PAD_L}" y2="{H - PAD_B}" '
            'stroke="currentColor" stroke-width="1" opacity=".35"/>']
@@ -572,7 +589,7 @@ def compare_panel(pname: str, meta: dict, releases: list[dict]) -> str:
 
     label, unit = meta["label"], meta["unit"]
     # A small horizontal offset per group so coincident years stay readable.
-    dx = {"bari": -3.4, "nufit": 0.0, "valencia": 3.4}
+    dx = {"bari": -4.2, "nufit": 0.0, "valencia": 4.2}
     off_here = []
     for gid, gname, colour, shape in GROUPS:
         pts_all = sorted(series[gid], key=lambda t: t[0])
@@ -584,14 +601,12 @@ def compare_panel(pname: str, meta: dict, releases: list[dict]) -> str:
         pts_line = [(yr, e) for yr, e, _ in pts_all if (yr, gid, pname) not in OFF_SCALE_COMPARE]
         for yr, e in pts_line:
             if e.get("s3"):
-                out.append(f'<line x1="{sx(yr) + dx[gid]:.1f}" y1="{sy(e["s3"][0]):.1f}" '
-                           f'x2="{sx(yr) + dx[gid]:.1f}" y2="{sy(e["s3"][1]):.1f}" stroke="{colour}" '
-                           'stroke-width="2" stroke-linecap="round" opacity=".34"/>')
+                out.append(range_rule(sx(yr) + dx[gid], sy(e["s3"][0]), sy(e["s3"][1]), colour))
         if len(pts_line) > 1:
             d = " ".join(f'{"M" if i == 0 else "L"}{sx(y) + dx[gid]:.1f} {sy(bound_value(e)):.1f}'
                          for i, (y, e) in enumerate(pts_line))
             out.append(f'<path d="{d}" fill="none" stroke="{colour}" stroke-width="2" '
-                       'stroke-linejoin="round" opacity=".5"/>')
+                       'stroke-linejoin="round" opacity=".75"/>')
         for yr, e, ordering in pts_all:
             x = sx(yr) + dx[gid]
             base = {"group": gname, "year": yr, "param": label,
@@ -698,6 +713,7 @@ def panel(pname: str, meta: dict, releases: list[dict]) -> str:
 
     out: list[str] = []
     # recessive frame and horizontal guides
+    out.append(plot_tint())
     out.append(f'<line x1="{PAD_L}" y1="{H - PAD_B}" x2="{W - PAD_R}" y2="{H - PAD_B}" '
                'stroke="currentColor" stroke-width="1" opacity=".35"/>')
     out.append(f'<line x1="{PAD_L}" y1="{PAD_T}" x2="{PAD_L}" y2="{H - PAD_B}" '
@@ -725,9 +741,7 @@ def panel(pname: str, meta: dict, releases: list[dict]) -> str:
             rng, level = interval_of(e)
             if rng:
                 fell_back = fell_back or level == "1σ"
-                out.append(f'<line x1="{sx(yr):.1f}" y1="{sy(rng[0]):.1f}" '
-                           f'x2="{sx(yr):.1f}" y2="{sy(rng[1]):.1f}" stroke="{colour}" '
-                           'stroke-width="2" stroke-linecap="round" opacity=".38"/>')
+                out.append(range_rule(sx(yr), sy(rng[0]), sy(rng[1]), colour))
         if len(pts) > 1:
             d = " ".join(f'{"M" if i == 0 else "L"}{sx(y):.1f} {sy(bound_value(e)):.1f}'
                          for i, (y, e, _) in enumerate(pts))
