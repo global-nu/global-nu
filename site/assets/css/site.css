@@ -294,6 +294,16 @@ h4{font-weight:700;font-size:1.02rem}
 .nav-sub a{display:block;padding:.5rem .7rem;border-radius:.45rem;color:var(--text-soft)}
 .nav-sub a:hover{background:var(--surface);color:var(--text)}
 .nav-sub a[aria-current="page"]{box-shadow:none;color:var(--text);font-weight:600}
+.nav-sub__feat a{padding:.75rem .85rem;margin-bottom:.35rem;background:var(--surface);
+  border:1px solid var(--line-strong);border-left:3px solid var(--accent);border-radius:.5rem}
+.nav-sub__feat a:hover{background:var(--surface-2)}
+.nav-sub__kicker{display:block;font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--accent);margin-bottom:.15rem}
+.nav-sub__title{display:block;font-size:1.05rem;font-weight:650;color:var(--text)}
+.nav-sub__note{display:block;font-size:.82rem;color:var(--text-mute);margin-top:.1rem}
+.nav-sub__head{padding:.55rem .7rem .2rem;font-family:var(--mono);font-size:.68rem;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--text-mute);border-top:1px solid var(--line);margin-top:.2rem}
+.nav-sub__head + li a,.nav-sub__head ~ li a{font-size:.92rem}
 .section-head[id]{scroll-margin-top:5rem}
 
 /* ---------- page head / hero ---------- */
@@ -730,7 +740,7 @@ table.data tr.row-alt th,table.data tr.row-alt td{background:var(--surface)}
   .site-header__inner{flex-wrap:nowrap;position:relative}
   .brand{margin-right:auto;min-width:0}
   .nav{display:none;position:absolute;top:100%;left:calc(-1 * var(--gutter));
-    right:calc(-1 * var(--gutter));flex-direction:column;gap:0;margin:0;
+    right:calc(-1 * var(--gutter));flex-direction:column;flex-wrap:nowrap;gap:0;margin:0;
     padding:.4rem var(--gutter) .9rem;background:var(--bg);
     border-bottom:1px solid var(--line-strong);box-shadow:var(--shadow-strong);
     max-height:calc(100vh - 4rem);overflow-y:auto;font-size:1rem}
@@ -750,6 +760,9 @@ table.data tr.row-alt th,table.data tr.row-alt td{background:var(--surface)}
   .nav-sub a{display:flex;align-items:center;min-height:40px;border-radius:0;
     border-bottom:0;padding:.2rem 0;font-size:.95rem}
   .nav-sub a:hover{background:none}
+  .nav-sub__feat a{display:block;min-height:0;padding:.6rem .75rem;margin:.3rem 0 .2rem;border:1px solid var(--line-strong);
+    border-left:3px solid var(--accent);border-radius:.5rem;background:var(--surface)}
+  .nav-sub__head{border-top:0;padding:.5rem 0 0;margin:0}
   .theme-toggle,.nav-toggle{width:44px;height:44px;padding:.6rem}
 }
 /* Phones: the header is one line — the wordmark alone, the two buttons. */
