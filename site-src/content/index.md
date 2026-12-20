@@ -35,6 +35,12 @@ jsonld: site
 
 :::
 
+::: section
+
+<!--include:ordering-home-->
+
+:::
+
 ::: section alt
 
 <div class="home-changes">

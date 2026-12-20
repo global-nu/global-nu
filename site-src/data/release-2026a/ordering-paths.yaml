@@ -1,0 +1,31 @@
+# Release 2026.a — where the preference for normal ordering comes from.
+#
+# Table III of F. Capozzi, E. Lisi, F. Marcone, A. Marrone, "Global analysis of
+# neutrino oscillations and mass ordering in the light of JUNO": starting from
+# SolRea, the other data sets are added one at a time in four orders, and
+# Δχ²(IO−NO) is printed after each step (positive: normal ordering favoured).
+# The values are those of the "Four paths to the same answer" table of the
+# results page, checked against Table III on 2026-12-19 (Nσ = √|Δχ²|).
+#
+# Read by tools/make_analysis.py, which draws the four-paths chart and the
+# chart of the data-set combinations (results page and home). Every subset of
+# {JUNO, Accel, Atmos} added to SolRea occurs somewhere along the four paths,
+# so the combination chart needs no number of its own: each bar is a node of
+# a path, found by the set of data it contains. The steps that are also data
+# sets of this page (path 1) are checked against the offsets printed in the
+# headers of the 1D downloads.
+#
+# Each step: [data set added, Δχ²(IO−NO), Nσ] as printed. Nσ is taken as
+# printed, not recomputed: Table III derives it from the unrounded Δχ², so
+# √0.90 = 0.95 is printed 1.0.
+#
+# Data-set tags: JUNO; ACdis and ACapp (together: Accel, AC); Atmos.
+
+start: SolRea
+start_dchi2: "+0.00"
+start_nsigma: "+0.0"
+paths:
+  - [[JUNO, "-0.48", "-0.7"], [ACdis, "+3.97", "+2.0"], [ACapp, "+3.99", "+2.0"], [Atmos, "+15.34", "+3.9"]]
+  - [[JUNO, "-0.48", "-0.7"], [Atmos, "+13.42", "+3.7"], [ACdis, "+16.52", "+4.1"], [ACapp, "+15.34", "+3.9"]]
+  - [[ACdis, "+2.04", "+1.4"], [ACapp, "+0.90", "+1.0"], [Atmos, "+7.37", "+2.7"], [JUNO, "+15.34", "+3.9"]]
+  - [[Atmos, "+9.06", "+3.0"], [ACdis, "+8.87", "+3.0"], [ACapp, "+7.37", "+2.7"], [JUNO, "+15.34", "+3.9"]]

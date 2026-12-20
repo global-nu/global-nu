@@ -779,8 +779,11 @@ def build_pages(cfg: dict, with_drafts: bool = False) -> tuple[list[str], list[s
         # <!--include:spark-Dm2--> silently failed to resolve and the home
         # page shipped a stat card with no sparkline and a comment in its
         # place. Uppercase is legal in a figure name.
-        content_html = re.sub(r"<!--\s*include:([A-Za-z0-9_-]+)\s*-->", _include,
-                              content_html)
+        # Two passes: a fragment may include another (the release page,
+        # itself a fragment, pulls in the generated analysis charts).
+        for _ in range(2):
+            content_html = re.sub(r"<!--\s*include:([A-Za-z0-9_-]+)\s*-->", _include,
+                                  content_html)
 
         # What remains as an HTML comment is working-notes — generator
         # provenance, editor hints — and none of it belongs on a public page:
@@ -985,6 +988,10 @@ def main() -> None:
     # overrides them from drafts/figures/.
     from tools import make_release
     make_release.run(drafts=False)
+    # The analysis views of 2026.a (ordering charts, quick results, the JSON
+    # of the profile explorer), from the same release files.
+    from tools import make_analysis
+    make_analysis.run()
     if with_drafts:
         make_release.run(drafts=True)
     n = copy_tree(ASSETS, OUT / "assets")

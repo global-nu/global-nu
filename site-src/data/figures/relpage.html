@@ -650,6 +650,67 @@
 <div class="rp-body">
 <nav class="rp-rail" aria-label="On this page"></nav>
 <div class="rp-main">
+<p class="rp-group">Quick results</p>
+<!--include:quick-results-->
+<section id="key-numbers"><div class="wrap">
+  <h2>Key numbers</h2>
+  <p class="lede">The questions the data are asked most often, answered for each data set, from the final combination down to the ordering-blind starting point SolRea. Every number is read from the 1D profiles in the downloads, on the common scale of the two orderings (&Delta;&chi;&sup2; from the overall best fit), with one degree of freedom: N&sigma; = &radic;&Delta;&chi;&sup2;.</p>
+  <div class="tw"><table class="gd-tab kn-tab">
+    <thead><tr><th>Data set</th><th>Mass ordering<span>favoured, and by how much</span></th><th>&theta;<sub>23</sub> octant<span>favoured; the other one at</span></th><th>Maximal mixing<span>sin&sup2;&theta;<sub>23</sub> = 1/2 disfavoured at</span></th><th>CP conservation<span>disfavoured at</span></th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><span class="gd-ds">All data</span><br><span class="gd-j">final combination</span></th><td><b class="no">NO</b> at 3.9&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 15.34</span></td><td>first (&theta;<sub>23</sub> &lt; 45&deg;)<span class="kn-d">other octant: 0.3&sigma; (&Delta;&chi;&sup2; = 0.08)</span></td><td>0.3&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 0.08</span></td><td>&delta; = 0: 3.2&sigma;<br>&delta; = &pi;: 1.4&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 10.48 and 1.90</span></td></tr>
+      <tr><th scope="row"><span class="gd-ds">SolRea + JUNO + AC</span><br><span class="gd-sub">= SolRea + JUNO + ACdis + ACapp</span></th><td><b class="no">NO</b> at 2.0&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 3.99</span></td><td>first (&theta;<sub>23</sub> &lt; 45&deg;)<span class="kn-d">other octant: 0.5&sigma; (&Delta;&chi;&sup2; = 0.21)</span></td><td>0.5&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 0.21</span></td><td>&delta; = 0: 2.7&sigma;<br>&delta; = &pi;: 1.2&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 7.08 and 1.46</span></td></tr>
+      <tr><th scope="row"><span class="gd-ds">SolRea + JUNO + ACdis</span><br></th><td><b class="no">NO</b> at 2.0&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 3.97</span></td><td>first (&theta;<sub>23</sub> &lt; 45&deg;)<span class="kn-d">other octant: 0.2&sigma; (&Delta;&chi;&sup2; = 0.03)</span></td><td>0.4&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 0.15</span></td><td><span class="gd-no">not constrained</span></td></tr>
+      <tr><th scope="row"><span class="gd-ds">SolRea + JUNO</span><br></th><td><b class="io">IO</b> at 0.7&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 0.48</span></td><td><span class="gd-no">not constrained</span></td><td><span class="gd-no">not constrained</span></td><td><span class="gd-no">not constrained</span></td></tr>
+      <tr><th scope="row"><span class="gd-ds">SolRea</span><br><span class="gd-sub">= Solar + LBrea + SBrea</span></th><td>no preference<span class="kn-d">&Delta;&chi;&sup2;(IO&minus;NO) = +0.001</span></td><td><span class="gd-no">not constrained</span></td><td><span class="gd-no">not constrained</span></td><td><span class="gd-no">not constrained</span></td></tr>
+    </tbody>
+  </table></div>
+  
+</div></section>
+<p class="rp-group">Physics and interpretation</p>
+<section id="s-where-the-ordering-comes-from"><div class="wrap">
+  <h2>Where the preference for normal ordering comes from</h2>
+  <p class="lede">The 3.9&sigma; of all data comes mostly from the atmospheric data combined with JUNO. Without JUNO the preference drops to 2.7&sigma;; without the atmospheric data, to 2.0&sigma;; without both, to 1.0&sigma;. Without the accelerator data it is still 3.7&sigma; (Table III of the paper and the paths below).</p>
+<figure class="figure figure--wide anv-fig">
+<div class="figure__head"><h3>All data, and with groups of data removed</h3><p>N&sigma; for the ordering &middot; SolRea always included</p></div>
+<!--include:ordering-combos-->
+<p class="cap">Signed N&sigma; = &radic;|&Delta;&chi;&sup2;(IO&minus;NO)| for all data and for every combination with one or two groups of data left out; the dots say what is included (Accel = ACdis + ACapp). Each bar is a step of one of the four paths of Table III. The bars are totals, not contributions, and they do not add up: JUNO alone leans towards inverted ordering and the atmospheric data alone give 3.0&sigma;, yet the two together give 3.7&sigma;. Hover a bar for its &Delta;&chi;&sup2;.</p>
+</figure>
+<figure class="figure figure--wide anv-fig">
+<div class="figure__head"><h3>The four paths, step by step</h3><p>&Delta;&chi;&sup2;(IO&minus;NO) after each data set is added &middot; Table III of the paper</p></div>
+<!--include:ordering-paths-->
+<p class="cap">Starting from SolRea, the other data sets are added one at a time in four different orders (the table below gives the numbers). Dashed lines: N&sigma; = 1 to 4 for normal ordering. Whatever the order, every path ends at &Delta;&chi;&sup2; = +15.34; the size of a step depends on what is already in the fit, because all the data sets share |&Delta;m&sup2;|.</p>
+</figure>
+<figure class="figure figure--wide" style="margin:1.6rem 0">
+<div class="figure__head"><h3>JUNO against the rest of the world</h3><p>Fig. 8 of the paper &middot; (&delta;m&sup2;, |&Delta;m&sup2;|) at 1&sigma;</p></div>
+<img src="release-2026a/figures/paper/fig08.png" width="2184" height="1664" alt="Fig. 8 of the paper: JUNO against the rest of the world" loading="lazy" style="width:100%;height:auto;background:#fff;border-radius:6px">
+<p class="cap">Left: JUNO alone, which favours normal ordering at 0.6&sigma; (&Delta;&chi;&sup2; &asymp; 0.4), and all the other data (ALL&minus;JUNO), which favour it at 2.7&sigma; (&Delta;&chi;&sup2; = 7.37). The two |&Delta;m&sup2;| determinations are aligned in normal ordering and apart in inverted ordering, so together they disfavour inverted ordering by &Delta;&chi;&sup2; = 15.34, about twice the sum of the two. Right: all data. The offset in &delta;m&sup2; between JUNO and ALL&minus;JUNO, nearly the same in both orderings, suggests fluctuations at the 2&sigma; level; one of similar size in |&Delta;m&sup2;| would change the strength of the preference.</p></figure>
+<figure class="figure figure--wide" style="margin:1.6rem 0">
+<div class="figure__head"><h3>JUNO on its own</h3><p>Fig. 5 of the paper &middot; no external input, |&Delta;m&sup2;| in [2.3, 2.6]&times;10<sup>&minus;3</sup> eV&sup2;</p></div>
+<img src="release-2026a/figures/paper/fig05.png" width="2184" height="1664" alt="Fig. 5 of the paper: JUNO on its own" loading="lazy" style="width:100%;height:auto;background:#fff;border-radius:6px">
+<p class="cap">Left: |&Delta;m&sup2;| against &alpha; taken as a continuous parameter: both physical values, &alpha; = &plusmn;1, are allowed within 1&sigma;. Middle and right: |&Delta;m&sup2;| and sin&sup2;&theta;<sub>13</sub> for &alpha; = &plusmn;1. JUNO alone sees &theta;<sub>13</sub> &gt; 0 at 3.1&sigma;, with a best fit sin&sup2;&theta;<sub>13</sub> = 2.8&times;10<sup>&minus;2</sup>, in agreement with the short-baseline reactors.</p></figure>
+</div></section>
+<section id="paths"><div class="wrap">
+  <h2>Four paths to the same answer</h2>
+  <p class="lede">Where does the preference for normal ordering come from? Starting from SolRea, which cannot tell the two orderings apart, the other data sets are added one at a time in four different orders. After each step: &Delta;&chi;&sup2;(IO&minus;NO) and, below it, N&sigma; with its sign (positive: NO favoured). Every path ends at the same all-data value; the steps show which data sets reinforce each other and which pull apart. The first path is the sequence of the data sets on this page. The four paths are Table III of the paper.</p>
+  <div class="tw"><table class="gd-tab pc-tab">
+    <thead><tr><th>Path 1</th><th>Path 2</th><th>Path 3</th><th>Path 4</th></tr></thead>
+    <tbody>
+      <tr><td><span class="pc-s">SolRea</span><b class="">+0.00</b><span class="pc-n">+0.0&sigma;</span></td><td><span class="pc-s">SolRea</span><b class="">+0.00</b><span class="pc-n">+0.0&sigma;</span></td><td><span class="pc-s">SolRea</span><b class="">+0.00</b><span class="pc-n">+0.0&sigma;</span></td><td><span class="pc-s">SolRea</span><b class="">+0.00</b><span class="pc-n">+0.0&sigma;</span></td></tr>
+      <tr><td><span class="pc-s">+ JUNO</span><b class="io">-0.48</b><span class="pc-n">-0.7&sigma;</span></td><td><span class="pc-s">+ JUNO</span><b class="io">-0.48</b><span class="pc-n">-0.7&sigma;</span></td><td><span class="pc-s">+ ACdis</span><b class="no">+2.04</b><span class="pc-n">+1.4&sigma;</span></td><td><span class="pc-s">+ Atmos</span><b class="no">+9.06</b><span class="pc-n">+3.0&sigma;</span></td></tr>
+      <tr><td><span class="pc-s">+ ACdis</span><b class="no">+3.97</b><span class="pc-n">+2.0&sigma;</span></td><td><span class="pc-s">+ Atmos</span><b class="no">+13.42</b><span class="pc-n">+3.7&sigma;</span></td><td><span class="pc-s">+ ACapp</span><b class="no">+0.90</b><span class="pc-n">+1.0&sigma;</span></td><td><span class="pc-s">+ ACdis</span><b class="no">+8.87</b><span class="pc-n">+3.0&sigma;</span></td></tr>
+      <tr><td><span class="pc-s">+ ACapp</span><b class="no">+3.99</b><span class="pc-n">+2.0&sigma;</span></td><td><span class="pc-s">+ ACdis</span><b class="no">+16.52</b><span class="pc-n">+4.1&sigma;</span></td><td><span class="pc-s">+ Atmos</span><b class="no">+7.37</b><span class="pc-n">+2.7&sigma;</span></td><td><span class="pc-s">+ ACapp</span><b class="no">+7.37</b><span class="pc-n">+2.7&sigma;</span></td></tr>
+      <tr><td><span class="pc-s">+ Atmos</span><b class="no">+15.34</b><span class="pc-n">+3.9&sigma;</span></td><td><span class="pc-s">+ ACapp</span><b class="no">+15.34</b><span class="pc-n">+3.9&sigma;</span></td><td><span class="pc-s">+ JUNO</span><b class="no">+15.34</b><span class="pc-n">+3.9&sigma;</span></td><td><span class="pc-s">+ JUNO</span><b class="no">+15.34</b><span class="pc-n">+3.9&sigma;</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="lede" style="font-size:14px">&Delta;&chi;&sup2; values do not add up step by step: what a data set contributes depends on what is already in the fit, since all of them share |&Delta;m&sup2;|.</p>
+  
+</div></section>
+<section id="profiles"><div class="wrap">
+  <h2>Compare the data sets: the &Delta;&chi;&sup2; profiles</h2>
+  <p class="lede">Pick a parameter and two or more data sets: their 1D profiles are overlaid, normal ordering on the left, inverted on the right. With &delta;m&sup2; you see JUNO move the best fit and narrow the range; with sin&sup2;&theta;<sub>23</sub>, how the octant degeneracy evolves; with &delta;, where CP conservation (&delta; = 0, &pi;) and maximal violation (&delta; = &pi;/2, 3&pi;/2) stand. The &Delta;&chi;&sup2; can be measured from the global minimum, which shows the preference for normal ordering (with all data no region of inverted ordering lies within &Delta;&chi;&sup2; = 9 of it), or from the minimum of each ordering, which shows the structure of the fit within inverted ordering without that penalty. Curves from the 1D downloads; hover a panel for values. The table under the panels reads best fits and ranges from the same curves, with the rule of the tables above.</p>
+  <div class="pe" id="pe" data-src="release-2026a/profiles/profiles-1d.json">The profile explorer needs JavaScript. The same profiles are in the 1D downloads below.</div>
+</div></section>
 <section id="s-the-five-data-sets"><div class="wrap">
   <h2>The five data sets</h2>
   <p class="lede">The analysis starts from SolRea &mdash; solar and reactor data,
@@ -728,21 +789,6 @@
   <h2>What each data set can measure</h2>
   <p class="lede">Table I of the paper: &#9632; sensitive, &#9660; weakly sensitive (needs an input for the parameter), &ndash; insensitive; &alpha; = +1 for normal and &minus;1 for inverted ordering. The last five rows are the five data sets of this page. SolRea is the largest combination that cannot tell the two orderings apart.</p>
   <div class="table-scroll" tabindex="0"><table class="data"><thead><tr><th scope="col">Data set</th><th scope="col">Acronym</th><th scope="col"><span class="sym">sin²θ₁₂</span></th><th scope="col"><span class="sym">δm²</span></th><th scope="col"><span class="sym">sin²θ₁₃</span></th><th scope="col"><span class="sym">|Δm²|</span></th><th scope="col"><span class="sym">α</span></th><th scope="col"><span class="sym">sin²θ₂₃</span></th><th scope="col"><span class="sym">δ</span></th><th scope="col">Comment</th></tr></thead><tbody><tr><td>Solar</td><td>Solar</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">&ndash;</td><td style="text-align:center">&ndash;</td><td style="text-align:center">&ndash;</td><td style="text-align:center">&ndash;</td><td>|Δm²| averaged away</td></tr><tr><td>Long-baseline reactor</td><td>LBrea</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">&ndash;</td><td style="text-align:center">&ndash;</td><td style="text-align:center">&ndash;</td><td style="text-align:center">&ndash;</td><td>|Δm²| averaged away</td></tr><tr><td>Short-baseline reactor</td><td>SBrea</td><td style="text-align:center">▼</td><td style="text-align:center">▼</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">&ndash;</td><td style="text-align:center">&ndash;</td><td style="text-align:center">&ndash;</td><td>Degenerate |Δm²| best fits for α = ±1</td></tr><tr><td>Medium-baseline reactor</td><td>JUNO</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">&ndash;</td><td style="text-align:center">&ndash;</td><td>Non-degenerate |Δm²| best fits for α = ±1</td></tr><tr><td>Accelerator, disappearance</td><td>ACdis</td><td style="text-align:center">▼</td><td style="text-align:center">▼</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td>Sensitive to cos δ only</td></tr><tr><td>Accelerator, appearance</td><td>ACapp</td><td style="text-align:center">▼</td><td style="text-align:center">▼</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td>Sensitive to both cos δ and sin δ</td></tr><tr><td>Accelerator, app. + disapp.</td><td>Accel</td><td style="text-align:center">▼</td><td style="text-align:center">▼</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td>Sensitive to δ (Accel = ACdis + ACapp)</td></tr><tr><td>Atmospheric</td><td>Atmos</td><td style="text-align:center">▼</td><td style="text-align:center">▼</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td>Sensitive to δ (appearance and disappearance not separable)</td></tr><tr><td>Solar + LBrea + SBrea</td><td>SolRea</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">&ndash;</td><td style="text-align:center">&ndash;</td><td style="text-align:center">&ndash;</td><td>1st step of every fit sequence</td></tr><tr><td>SolRea + JUNO</td><td></td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">&ndash;</td><td style="text-align:center">&ndash;</td><td>2nd step</td></tr><tr><td>SolRea + JUNO + ACdis</td><td></td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td>3rd step, sensitive to cos δ</td></tr><tr><td>SolRea + JUNO + ACdis + ACapp</td><td></td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td>4th step, sensitive to δ</td></tr><tr><td>SolRea + JUNO + Accel + Atmos</td><td>ALL</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td style="text-align:center">■</td><td>5th step: all data</td></tr></tbody></table></div>
-</div></section>
-<section id="key-numbers"><div class="wrap">
-  <h2>Key numbers</h2>
-  <p class="lede">The questions the data are asked most often, answered for each data set, from the final combination down to the ordering-blind starting point SolRea. Every number is read from the 1D profiles in the downloads, on the common scale of the two orderings (&Delta;&chi;&sup2; from the overall best fit), with one degree of freedom: N&sigma; = &radic;&Delta;&chi;&sup2;.</p>
-  <div class="tw"><table class="gd-tab kn-tab">
-    <thead><tr><th>Data set</th><th>Mass ordering<span>favoured, and by how much</span></th><th>&theta;<sub>23</sub> octant<span>favoured; the other one at</span></th><th>Maximal mixing<span>sin&sup2;&theta;<sub>23</sub> = 1/2 disfavoured at</span></th><th>CP conservation<span>disfavoured at</span></th></tr></thead>
-    <tbody>
-      <tr><th scope="row"><span class="gd-ds">All data</span><br><span class="gd-j">final combination</span></th><td><b class="no">NO</b> at 3.9&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 15.34</span></td><td>first (&theta;<sub>23</sub> &lt; 45&deg;)<span class="kn-d">other octant: 0.3&sigma; (&Delta;&chi;&sup2; = 0.08)</span></td><td>0.3&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 0.08</span></td><td>&delta; = 0: 3.2&sigma;<br>&delta; = &pi;: 1.4&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 10.48 and 1.90</span></td></tr>
-      <tr><th scope="row"><span class="gd-ds">SolRea + JUNO + AC</span><br><span class="gd-sub">= SolRea + JUNO + ACdis + ACapp</span></th><td><b class="no">NO</b> at 2.0&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 3.99</span></td><td>first (&theta;<sub>23</sub> &lt; 45&deg;)<span class="kn-d">other octant: 0.5&sigma; (&Delta;&chi;&sup2; = 0.21)</span></td><td>0.5&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 0.21</span></td><td>&delta; = 0: 2.7&sigma;<br>&delta; = &pi;: 1.2&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 7.08 and 1.46</span></td></tr>
-      <tr><th scope="row"><span class="gd-ds">SolRea + JUNO + ACdis</span><br></th><td><b class="no">NO</b> at 2.0&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 3.97</span></td><td>first (&theta;<sub>23</sub> &lt; 45&deg;)<span class="kn-d">other octant: 0.2&sigma; (&Delta;&chi;&sup2; = 0.03)</span></td><td>0.4&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 0.15</span></td><td><span class="gd-no">not constrained</span></td></tr>
-      <tr><th scope="row"><span class="gd-ds">SolRea + JUNO</span><br></th><td><b class="io">IO</b> at 0.7&sigma;<span class="kn-d">&Delta;&chi;&sup2; = 0.48</span></td><td><span class="gd-no">not constrained</span></td><td><span class="gd-no">not constrained</span></td><td><span class="gd-no">not constrained</span></td></tr>
-      <tr><th scope="row"><span class="gd-ds">SolRea</span><br><span class="gd-sub">= Solar + LBrea + SBrea</span></th><td>no preference<span class="kn-d">&Delta;&chi;&sup2;(IO&minus;NO) = +0.001</span></td><td><span class="gd-no">not constrained</span></td><td><span class="gd-no">not constrained</span></td><td><span class="gd-no">not constrained</span></td></tr>
-    </tbody>
-  </table></div>
-  
 </div></section>
 <section id="risultati-sezione">
 <div class="wrap">
@@ -1283,34 +1329,6 @@
 </ul>
 </div>
 </section>
-<section id="paths"><div class="wrap">
-  <h2>Four paths to the same answer</h2>
-  <p class="lede">Where does the preference for normal ordering come from? Starting from SolRea, which cannot tell the two orderings apart, the other data sets are added one at a time in four different orders. After each step: &Delta;&chi;&sup2;(IO&minus;NO) and, below it, N&sigma; with its sign (positive: NO favoured). Every path ends at the same all-data value; the steps show which data sets reinforce each other and which pull apart. The first path is the sequence of the data sets on this page. The four paths are Table III of the paper.</p>
-  <div class="tw"><table class="gd-tab pc-tab">
-    <thead><tr><th>Path 1</th><th>Path 2</th><th>Path 3</th><th>Path 4</th></tr></thead>
-    <tbody>
-      <tr><td><span class="pc-s">SolRea</span><b class="">+0.00</b><span class="pc-n">+0.0&sigma;</span></td><td><span class="pc-s">SolRea</span><b class="">+0.00</b><span class="pc-n">+0.0&sigma;</span></td><td><span class="pc-s">SolRea</span><b class="">+0.00</b><span class="pc-n">+0.0&sigma;</span></td><td><span class="pc-s">SolRea</span><b class="">+0.00</b><span class="pc-n">+0.0&sigma;</span></td></tr>
-      <tr><td><span class="pc-s">+ JUNO</span><b class="io">-0.48</b><span class="pc-n">-0.7&sigma;</span></td><td><span class="pc-s">+ JUNO</span><b class="io">-0.48</b><span class="pc-n">-0.7&sigma;</span></td><td><span class="pc-s">+ ACdis</span><b class="no">+2.04</b><span class="pc-n">+1.4&sigma;</span></td><td><span class="pc-s">+ Atmos</span><b class="no">+9.06</b><span class="pc-n">+3.0&sigma;</span></td></tr>
-      <tr><td><span class="pc-s">+ ACdis</span><b class="no">+3.97</b><span class="pc-n">+2.0&sigma;</span></td><td><span class="pc-s">+ Atmos</span><b class="no">+13.42</b><span class="pc-n">+3.7&sigma;</span></td><td><span class="pc-s">+ ACapp</span><b class="no">+0.90</b><span class="pc-n">+1.0&sigma;</span></td><td><span class="pc-s">+ ACdis</span><b class="no">+8.87</b><span class="pc-n">+3.0&sigma;</span></td></tr>
-      <tr><td><span class="pc-s">+ ACapp</span><b class="no">+3.99</b><span class="pc-n">+2.0&sigma;</span></td><td><span class="pc-s">+ ACdis</span><b class="no">+16.52</b><span class="pc-n">+4.1&sigma;</span></td><td><span class="pc-s">+ Atmos</span><b class="no">+7.37</b><span class="pc-n">+2.7&sigma;</span></td><td><span class="pc-s">+ ACapp</span><b class="no">+7.37</b><span class="pc-n">+2.7&sigma;</span></td></tr>
-      <tr><td><span class="pc-s">+ Atmos</span><b class="no">+15.34</b><span class="pc-n">+3.9&sigma;</span></td><td><span class="pc-s">+ ACapp</span><b class="no">+15.34</b><span class="pc-n">+3.9&sigma;</span></td><td><span class="pc-s">+ JUNO</span><b class="no">+15.34</b><span class="pc-n">+3.9&sigma;</span></td><td><span class="pc-s">+ JUNO</span><b class="no">+15.34</b><span class="pc-n">+3.9&sigma;</span></td></tr>
-    </tbody>
-  </table></div>
-  <p class="lede" style="font-size:14px">&Delta;&chi;&sup2; values do not add up step by step: what a data set contributes depends on what is already in the fit, since all of them share |&Delta;m&sup2;|.</p>
-  
-</div></section>
-<section id="s-where-the-ordering-comes-from"><div class="wrap">
-  <h2>Where the preference for normal ordering comes from</h2>
-  <p class="lede">The 3.9&sigma; of all data comes mostly from the atmospheric data combined with JUNO. Without JUNO the preference drops to 2.7&sigma;; without the atmospheric data, to 2.0&sigma;; without both, to 1.0&sigma;. Without the accelerator data it is still 3.7&sigma; (Table III of the paper and the paths above).</p>
-<figure class="figure figure--wide" style="margin:1.6rem 0">
-<div class="figure__head"><h3>JUNO against the rest of the world</h3><p>Fig. 8 of the paper &middot; (&delta;m&sup2;, |&Delta;m&sup2;|) at 1&sigma;</p></div>
-<img src="release-2026a/figures/paper/fig08.png" width="2184" height="1664" alt="Fig. 8 of the paper: JUNO against the rest of the world" loading="lazy" style="width:100%;height:auto;background:#fff;border-radius:6px">
-<p class="cap">Left: JUNO alone, which favours normal ordering at 0.6&sigma; (&Delta;&chi;&sup2; &asymp; 0.4), and all the other data (ALL&minus;JUNO), which favour it at 2.7&sigma; (&Delta;&chi;&sup2; = 7.37). The two |&Delta;m&sup2;| determinations are aligned in normal ordering and apart in inverted ordering, so together they disfavour inverted ordering by &Delta;&chi;&sup2; = 15.34, about twice the sum of the two. Right: all data. The offset in &delta;m&sup2; between JUNO and ALL&minus;JUNO, nearly the same in both orderings, suggests fluctuations at the 2&sigma; level; one of similar size in |&Delta;m&sup2;| would change the strength of the preference.</p></figure>
-<figure class="figure figure--wide" style="margin:1.6rem 0">
-<div class="figure__head"><h3>JUNO on its own</h3><p>Fig. 5 of the paper &middot; no external input, |&Delta;m&sup2;| in [2.3, 2.6]&times;10<sup>&minus;3</sup> eV&sup2;</p></div>
-<img src="release-2026a/figures/paper/fig05.png" width="2184" height="1664" alt="Fig. 5 of the paper: JUNO on its own" loading="lazy" style="width:100%;height:auto;background:#fff;border-radius:6px">
-<p class="cap">Left: |&Delta;m&sup2;| against &alpha; taken as a continuous parameter: both physical values, &alpha; = &plusmn;1, are allowed within 1&sigma;. Middle and right: |&Delta;m&sup2;| and sin&sup2;&theta;<sub>13</sub> for &alpha; = &plusmn;1. JUNO alone sees &theta;<sub>13</sub> &gt; 0 at 3.1&sigma;, with a best fit sin&sup2;&theta;<sub>13</sub> = 2.8&times;10<sup>&minus;2</sup>, in agreement with the short-baseline reactors.</p></figure>
-</div></section>
 <section id="sinossi-sezione">
 <div class="wrap">
 <h2>Synopsis figures</h2>
@@ -1378,6 +1396,7 @@ both orderings on the joint scale. Click a figure for the PDF.</p>
 <p class="cap">As above, for T2K and NO&nu;A separately. In |&Delta;m&sup2;|, IceCube and NO&nu;A are closer to JUNO in normal ordering, T2K and, less, Super-Kamiokande in inverted ordering: the ordering cannot be read from the agreement of a single experiment with JUNO.</p></figure>
   <p class="cap">Figures from F. Capozzi, E. Lisi, F. Marcone and A. Marrone, <em>Global analysis of neutrino oscillations and mass ordering in the light of JUNO</em>, @@arxiv-2026a@@.</p>
 </div></section>
+<p class="rp-group">Data and tools</p>
 <section id="chi2-6d-sezione">
 <div class="wrap">
 <h2>The 6D &Delta;&chi;&sup2;, interactively</h2>
@@ -1437,7 +1456,6 @@ t[t.Dchi2_NO &lt; 1]           # e.g. the 1&sigma; region, NO</code></pre></div>
     <a class="file" href="release-2026a/download/SHA256SUMS.txt"><span class="ext">SHA</span><span><span class="n">Checksums</span><span class="d">SHA-256 of every file</span></span></a>
   </div>
 </div></section>
-<p class="rp-group">Reference, tools and citation</p>
 <section id="s-how-to-read-the-tables"><div class="wrap">
   <details class="rp-d"><summary><h2>How to read the tables</h2><span class="rp-d-s">Each ordering is referred to its own minimum; the offset and the file conventions.</span></summary><div class="rp-d-b">
   <p class="lede">One point deserves attention before any use of these files.</p>

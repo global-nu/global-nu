@@ -12,6 +12,7 @@ scripts:
   - data/relpage/engine.js
   - data/relpage/panel.js
   - assets/js/release-layout.js
+  - assets/js/analysis.js
 ---
 
 <!--include:relpage-->

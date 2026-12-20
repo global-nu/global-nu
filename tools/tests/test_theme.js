@@ -117,6 +117,9 @@ const PAIRS = [
   ['--dec-2', '--bg', 4.5],
   ['--dec-3', '--bg', 4.5],
   ['--dec-5', '--bg', 4.5],
+  /* data-set and path identity in the analysis charts: data curves, 3:1 */
+  ...['--ds1', '--ds2', '--ds3', '--ds4', '--ds5'].flatMap(c =>
+    ['--bg', '--surface', '--surface-2'].map(b => [c, b, 3])),
 ];
 
 function parseVars(block) {
