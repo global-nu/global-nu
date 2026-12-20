@@ -22,15 +22,23 @@ nav:
     # its own page; the footer lists only the parent.
     children:
       # `release`: " (preliminary)" is added while `preliminary:` names it.
-      - label: "2026.a — current"
+      # `featured`: drawn as a card at the top (kicker, label, `note`);
+      # `section`: a heading row is printed where the section changes.
+      - label: "Bari 2026.a"
         url: results.html
         release: "2026.a"
+        featured: true
+        kicker: "Current release"
+        note: "Global analysis with JUNO · results, χ² tables, explorers"
       - label: "2026 (1, 2)-sector update"
         url: earlier-releases.html#nu2026
+        section: "Earlier releases"
       - label: "March 2025 full release"
         url: earlier-releases.html#nu2025
+        section: "Earlier releases"
       - label: "Every Bari release, parameter by parameter"
         url: history.html#bari-series
+        section: "All releases"
   - url: history.html
     label: Parameter history
   - url: data.html

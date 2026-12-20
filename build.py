@@ -455,6 +455,31 @@ _CHEVRON = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" 
             'stroke-linecap="round" stroke-linejoin="round"/></svg>')
 
 
+def _nav_child_items(kids: list, base: str, current: str) -> list[str]:
+    """The <li> rows of a dropdown. A child with `featured: true` is drawn as
+    a card (kicker, label, `note`); a child whose `section` differs from the
+    previous one is preceded by that section's heading row."""
+    rows, section = [], None
+    for c in kids:
+        sec = c.get("section")
+        if sec and sec != section:
+            rows.append(f'          <li class="nav-sub__head">{html.escape(sec)}</li>')
+        section = sec
+        here = ' aria-current="page"' if c["url"] == current else ""
+        text = c["label"] + (" (preliminary)" if PRELIM and c.get("release") == PRELIM else "")
+        href = f'{base}{c["url"]}'
+        if c.get("featured"):
+            kicker = html.escape(c.get("kicker", "Current release"))
+            note = f'<span class="nav-sub__note">{html.escape(c["note"])}</span>' if c.get("note") else ""
+            rows.append(
+                f'          <li class="nav-sub__feat"><a href="{href}"{here}>'
+                f'<span class="nav-sub__kicker">{kicker}</span>'
+                f'<span class="nav-sub__title">{html.escape(text)}</span>{note}</a></li>')
+        else:
+            rows.append(f'          <li><a href="{href}"{here}>{html.escape(text)}</a></li>')
+    return rows
+
+
 def build_nav(cfg: dict, current: str, base: str = "") -> tuple[str, str]:
     """Nav markup. `base` is the relative prefix ("" or "../") for sub-pages.
 
@@ -472,11 +497,7 @@ def build_nav(cfg: dict, current: str, base: str = "") -> tuple[str, str]:
         link = f'<a href="{base}{item["url"]}"{cur}>{label}</a>'
         if kids:
             sid = f"nav-sub-{k}"
-            subs = "\n".join(
-                f'          <li><a href="{base}{c["url"]}"'
-                f'{cur if c["url"] == current else ""}>'
-                f'{html.escape(c["label"] + (" (preliminary)" if PRELIM and c.get("release") == PRELIM else ""))}'
-                f'</a></li>' for c in kids)
+            subs = "\n".join(_nav_child_items(kids, base, current))
             nav_items.append(
                 f'      <div class="nav-item nav-item--sub">\n'
                 f'        {link}\n'
