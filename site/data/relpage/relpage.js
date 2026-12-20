@@ -87,24 +87,30 @@ document.getElementById('gal2').innerHTML = F2.map(([k,t])=>
     plane: '<ellipse cx="12" cy="12" rx="9" ry="5" transform="rotate(-25 12 12)"/><ellipse cx="12" cy="12" rx="4.5" ry="2.3" transform="rotate(-25 12 12)"/>',
     code: '<path d="m9 8-5 4 5 4"/><path d="m15 8 5 4-5 4"/>',
     news: '<path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/>',
-    six: '<path d="M12 3 20 7.5v9L12 21l-8-4.5v-9z"/><path d="M12 12 20 7.5M12 12v9M12 12 4 7.5"/>'
+    six: '<path d="M12 3 20 7.5v9L12 21l-8-4.5v-9z"/><path d="M12 12 20 7.5M12 12v9M12 12 4 7.5"/>',
+    paths: '<path d="M3 18 8 13l4 3 9-10"/><path d="M3 18l6-9 5 4 7-7"/>'
   };
   /* parola chiave nel titolo -> [etichetta, descrizione, icona, gruppo] */
   var MAPPA = [
+    [/six parameters, all data/i, "The six parameters", "Best fits and 1, 2, 3σ ranges, both orderings; copy as LaTeX, Python, Mathematica", "best", 0],
     [/key numbers/i, "Key numbers", "Mass ordering, octant, CP: the headline answers", "key", 0],
-    [/best fits/i, "Best fits & ranges", "Every parameter, 1, 2, 3σ, both orderings", "best", 0],
-    [/five data sets/i, "The five data sets", "What each combination contains, and its verdict", "sets", 0],
-[/four paths/i, "Four paths to the same answer", "Where the preference for normal ordering comes from", "paths", 0],
+    [/where the preference/i, "Where the NO preference comes from", "JUNO and atmospheric data together; the data removed in turn", "paths", 1],
+    [/four paths/i, "Four paths to the same answer", "Table III: the data added in four orders", "paths", 1],
+    [/compare the data sets/i, "Compare the profiles", "Overlay the data sets, NO and IO side by side", "fig", 1],
+    [/five data sets/i, "The five data sets", "What each combination contains, and its verdict", "sets", 1],
+    [/what each data set/i, "What each data set measures", "Table I: sensitivity of each data set", "sets", 1],
+    [/best fits/i, "Best fits, every data set", "1, 2, 3σ ranges for the five steps of the combination", "best", 1],
     [/synopsis/i, "Synopsis figures", "The 1D profiles of all six parameters", "fig", 1],
-    [/two-dimensional/i, "2D planes", "Allowed regions, both orderings overlaid", "plane", 1],
-    [/get the data/i, "Download the tables", "1D, 2D and the full 6D Δχ², plain text", "download", 1],
-    [/6d/i, "6D explorer", "Δχ² at any point; export your own table", "six", 1],
+    [/two-dimensional/i, "2D planes", "Allowed regions, both orderings", "plane", 1],
+    [/figures from the paper/i, "Figures from the paper", "Figs. 1–14, with short captions", "fig", 1],
+    [/get the data/i, "Download the tables", "1D, 2D and the full 6D Δχ², plain text", "download", 2],
+    [/6d/i, "6D explorer", "Δχ² at any point; export your own table", "six", 2],
+    [/how to read/i, "How to read the tables", "Baselines, offsets, degrees of freedom", "read", 2],
+    [/notation/i, "Notation & conversions", "|Δm²|, Δm²₃₁, Δm²₃₂: definitions and converter", "nota", 2],
     [/run it/i, "Notebook in the browser", "Redraw every figure, nothing to install", "run", 2],
     [/quick start/i, "Quick start", "Three lines of Python to read a file", "code", 2],
-    [/how to read/i, "How to read the tables", "Baselines, offsets, degrees of freedom", "read", 2],
-    [/notation/i, "Notation & conversions", "|Δm²|, Δm²₃₁, Δm²₃₂: definitions and converter", "nota", 0],
     [/what.s new/i, "What’s new & how to cite", "New data, BibTeX, contact", "news", 2]];
-  var GRUPPI = ["Results", "Figures & data", "Use & cite"];
+  var GRUPPI = ["Quick results", "Physics & interpretation", "Data & tools"];
   /* un dato VERO, letto dalla pagina stessa: se non si trova, nessuna etichetta */
   function etichetta(v) {
     var s = v.sec, x;
@@ -116,7 +122,10 @@ document.getElementById('gal2').innerHTML = F2.map(([k,t])=>
       }
       if (/get the data/i.test(v.titolo)) { x = s.querySelectorAll("a.gd-f").length; return x ? x + " files" : ""; }
       if (/synopsis|two-dimensional/i.test(v.titolo)) { x = s.querySelectorAll("figure").length; return x ? x + " figures" : ""; }
-      if (/best fits/i.test(v.titolo)) return "6 parameters";
+      if (/six parameters, all data/i.test(v.titolo)) return "all data";
+      if (/best fits/i.test(v.titolo)) return "5 data sets";
+      if (/where the preference/i.test(v.titolo)) { x = s.querySelector(".anv-v"); return x ? x.firstChild.textContent.replace("\u03c3", "\u03c3").trim() : ""; }
+      if (/compare the data sets/i.test(v.titolo)) return "interactive";
       if (/five data sets/i.test(v.titolo)) return "SolRea \u2192 all data";
       if (/6d/i.test(v.titolo)) return "interactive";
       if (/run it/i.test(v.titolo)) return "no install";
