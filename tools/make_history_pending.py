@@ -113,9 +113,9 @@ def main() -> None:
                         'data-no-download="The chart&#39;s downloads return when release 2026.a enters the '
                         'register, once its paper is on arXiv; the register is on the Data page.">'
                         f'<script type="application/json" class="explorer__data">{data}</script>', 1)
-    note = ('\n<p class="small muted">Release 2026.a is in the Bari series above, with the values of '
-            'Table II of its paper; it joins this comparison and the downloadable register when the '
-            'paper is on arXiv.</p>\n')
+    note = ('\n<p class="small muted">Release 2026.a is already in this comparison and in the Bari '
+            'series, with the values of Table II of its paper; it enters the downloadable register '
+            '(CSV and JSON, on the Data page) when the paper is on arXiv.</p>\n')
     if "::: section #compare\n" not in page:
         raise SystemExit("comparison section not found on the history page")
     page = page.replace("::: section #compare\n", "::: section #compare\n" + note, 1)

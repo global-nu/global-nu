@@ -45,6 +45,12 @@ PATHS = ROOT / "site-src" / "data" / "release-2026a" / "ordering-paths.yaml"
 DOWNLOAD = ROOT / "site-src" / "release-2026a" / "download"
 FIG = ROOT / "site-src" / "data" / "figures"
 PROFILES_OUT = ROOT / "site-src" / "release-2026a" / "profiles" / "profiles-1d.json"
+# The 2D explorer: one small file per data set and plane, loaded on demand.
+PLANES_OUT = ROOT / "site-src" / "release-2026a" / "profiles" / "2d"
+# Δχ² is stored as uint16 in units of 1e-3, capped: enough for every contour
+# the explorer draws (at most 11.83 above the minimum of the favoured
+# ordering, plus the ordering offset, 15.34 for all data).
+CAP_2D = 60.0
 
 # The five data sets of the page, in order; file stem, label, what was added.
 SETS = [
@@ -138,6 +144,52 @@ def write_profiles(profiles: list[dict]) -> None:
         "sets": sets,
     }
     _put(PROFILES_OUT, json.dumps(doc, separators=(",", ":")) + "\n")
+
+
+# --------------------------------------------------------------------------- #
+# 2D planes
+# --------------------------------------------------------------------------- #
+def write_planes(profiles: list[dict]) -> None:
+    import base64
+    import struct
+    index = {"release": "2026.a", "scale": 0.001, "cap": CAP_2D,
+             "baseline": "Dchi2 of each ordering from its own minimum; "
+                         "offset = chi2min(IO) - chi2min(NO), from the 1D files",
+             "sets": []}
+    for (stem, label, _a), prof in zip(SETS, profiles):
+        path = DOWNLOAD / f"bari2026_2D_{stem}.txt.gz"
+        text = gzip.open(path, "rt", encoding="utf-8").read()
+        meta = {m[0]: (m[1], m[2]) for m in re.findall(
+            r"^#\s+([a-z0-9_]+)\s+x = (\S+).*?y = (\S+)", text, re.M)}
+        planes: dict[str, dict] = {}
+        for line in text.splitlines():
+            if line.startswith("#") or line.startswith("plane") or not line.strip():
+                continue
+            pl, x, y, dno, dio = line.split()
+            d = planes.setdefault(pl, {"pts": {}})
+            d["pts"][(float(x), float(y))] = (float(dno), float(dio))
+        have = []
+        for pl, d in planes.items():
+            xs = sorted({k[0] for k in d["pts"]})
+            ys = sorted({k[1] for k in d["pts"]})
+            if len(xs) * len(ys) != len(d["pts"]):
+                sys.exit(f"make_analysis: plane {pl} of {stem} is not a full grid")
+            out = {}
+            for col, k in (("no", 0), ("io", 1)):
+                vals = []
+                for y in ys:            # row-major: y outer, x inner
+                    for x in xs:
+                        v = d["pts"][(x, y)][k]
+                        vals.append(int(round(min(max(v, 0.0), CAP_2D) * 1000)))
+                out[col] = base64.b64encode(struct.pack(f"<{len(vals)}H", *vals)).decode()
+            doc = {"set": stem, "plane": pl, "xvar": meta[pl][0], "yvar": meta[pl][1],
+                   "offset": prof["offset"], "x": [round(v, 7) for v in xs],
+                   "y": [round(v, 7) for v in ys], **out}
+            _put(PLANES_OUT / stem / f"{pl}.json", json.dumps(doc, separators=(",", ":")) + "\n")
+            have.append(pl)
+        index["sets"].append({"id": stem, "label": label, "offset": prof["offset"],
+                              "planes": sorted(have)})
+    _put(PLANES_OUT / "index.json", json.dumps(index, separators=(",", ":")) + "\n")
 
 
 # --------------------------------------------------------------------------- #
@@ -326,7 +378,7 @@ def home_ordering(rows: list[dict]) -> str:
 <div>
 <h2>Where the preference for normal ordering comes from</h2>
 <p>With all data, release 2026.a favours normal ordering at <b>{s(())}</b>. Most of it comes from JUNO and the atmospheric data <em>together</em>: without JUNO the preference drops to {s(("JUNO",))}, without the atmospheric data to {s(("Atmos",))}, without both to {s(("JUNO", "Atmos"))}. Without the accelerator data it is still {s(("Accel",))}.</p>
-<p class="small muted">The bars are not contributions that add up: what a data set brings depends on what is already in the fit, since all of them share |&Delta;m&sup2;|. From Table III of the paper.</p>
+<p class="small muted">Every row includes SolRea (solar and reactor data). The bars are not contributions that add up: what a data set brings depends on what is already in the fit, since all of them share |&Delta;m&sup2;|. From Table III of the paper.</p>
 <p><a class="btn btn--ghost" href="results.html#s-where-the-ordering-comes-from">The four paths, and every combination &rarr;</a></p>
 </div>
 <figure class="figure" style="margin:0">
@@ -430,6 +482,7 @@ def run() -> None:
     if abs(float(rel["chi2_io_minus_no"]) - profiles[-1]["offset"]) > 0.006:
         sys.exit("make_analysis: chi2_io_minus_no disagrees with the ALL profile")
     write_profiles(profiles)
+    write_planes(profiles)
     rows = combos(nodes)
     _put(FIG / "ordering-paths.svg", svg_paths(paths) + "\n")
     _put(FIG / "ordering-combos.svg", svg_combos(rows) + "\n")

@@ -57,6 +57,18 @@ for (const p of T2.params) {
 }
 ok(`${n} explorer values agree with Table II (all data, own minimum)`);
 
+// δ is periodic: a range that leaves the grid at 2 and re-enters at 0 is one
+// interval on the circle, never two "open" ones.
+{
+  const x = [0, 0.5, 1, 1.5, 2], y = [0, 4, 9, 4, 0];
+  const r = A.periodic(A.ranges(x, y, 1));
+  if (r.length !== 1 || !r[0].wrap || !(r[0].a > 1.5 && r[0].b > 2 && r[0].b < 2.5))
+    bad('periodic: wrap-around range not merged ' + JSON.stringify(r));
+  else ok('periodic: a range through δ = 0 is one interval, [a, b] mod 2');
+  const f = A.periodic(A.ranges(x, [0, 0.2, 0.3, 0.2, 0], 1));
+  if (f.length !== 1 || !f[0].full) bad('periodic: full circle not reported'); else ok('periodic: full range');
+}
+
 for (const f of ['latex', 'python', 'mathematica']) {
   const t = A.FMT[f](T2);
   const missing = [];

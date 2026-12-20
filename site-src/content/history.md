@@ -27,7 +27,7 @@ scripts:
 
 ::: section #compare
 
-<p class="small muted">Release 2026.a is in the Bari series above, with the values of Table II of its paper; it joins this comparison and the downloadable register when the paper is on arXiv.</p>
+<p class="small muted">Release 2026.a is already in this comparison and in the Bari series, with the values of Table II of its paper; it enters the downloadable register (CSV and JSON, on the Data page) when the paper is on arXiv.</p>
 
 <div class="section-head">
   <h2>Compared with the other groups</h2>

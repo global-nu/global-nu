@@ -674,7 +674,7 @@
 <figure class="figure figure--wide anv-fig">
 <div class="figure__head"><h3>All data, and with groups of data removed</h3><p>N&sigma; for the ordering &middot; SolRea always included</p></div>
 <!--include:ordering-combos-->
-<p class="cap">Signed N&sigma; = &radic;|&Delta;&chi;&sup2;(IO&minus;NO)| for all data and for every combination with one or two groups of data left out; the dots say what is included (Accel = ACdis + ACapp). Each bar is a step of one of the four paths of Table III. The bars are totals, not contributions, and they do not add up: JUNO alone leans towards inverted ordering and the atmospheric data alone give 3.0&sigma;, yet the two together give 3.7&sigma;. Hover a bar for its &Delta;&chi;&sup2;.</p>
+<p class="cap">Signed N&sigma; = &radic;|&Delta;&chi;&sup2;(IO&minus;NO)| for all data and for every combination with one or two groups of data left out; the dots say what is included (Accel = ACdis + ACapp). Each bar is a step of one of the four paths of Table III. The bars are totals, not contributions, and they do not add up: every row includes SolRea, so the row with JUNO alone is SolRea + JUNO, which leans towards inverted ordering at 0.7&sigma; (JUNO by itself favours normal ordering at 0.6&sigma;: Fig. 5, below), and the row with the atmospheric data alone is SolRea + Atmos, at 3.0&sigma;; SolRea + JUNO + Atmos gives 3.7&sigma;. Hover a bar for its &Delta;&chi;&sup2;.</p>
 </figure>
 <figure class="figure figure--wide anv-fig">
 <div class="figure__head"><h3>The four paths, step by step</h3><p>&Delta;&chi;&sup2;(IO&minus;NO) after each data set is added &middot; Table III of the paper</p></div>
@@ -710,6 +710,11 @@
   <h2>Compare the data sets: the &Delta;&chi;&sup2; profiles</h2>
   <p class="lede">Pick a parameter and two or more data sets: their 1D profiles are overlaid, normal ordering on the left, inverted on the right. With &delta;m&sup2; you see JUNO move the best fit and narrow the range; with sin&sup2;&theta;<sub>23</sub>, how the octant degeneracy evolves; with &delta;, where CP conservation (&delta; = 0, &pi;) and maximal violation (&delta; = &pi;/2, 3&pi;/2) stand. The &Delta;&chi;&sup2; can be measured from the global minimum, which shows the preference for normal ordering (with all data no region of inverted ordering lies within &Delta;&chi;&sup2; = 9 of it), or from the minimum of each ordering, which shows the structure of the fit within inverted ordering without that penalty. Curves from the 1D downloads; hover a panel for values. The table under the panels reads best fits and ranges from the same curves, with the rule of the tables above.</p>
   <div class="pe" id="pe" data-src="release-2026a/profiles/profiles-1d.json">The profile explorer needs JavaScript. The same profiles are in the 1D downloads below.</div>
+</div></section>
+<section id="regions"><div class="wrap">
+  <h2>Compare the data sets: allowed regions in two parameters</h2>
+  <p class="lede">The same comparison for a pair of parameters: pick the pair and the data sets, and their allowed regions are overlaid, normal ordering on the left, inverted on the right. Contours at &Delta;&chi;&sup2; = 1, 4, 9, as in the paper, whose projections are the 1&sigma;, 2&sigma;, 3&sigma; ranges of each parameter alone, or at 2.30, 6.18, 11.83, the joint regions for the two parameters (two degrees of freedom). The crosses mark the lowest node of each data set. Drawn from the 2D downloads, at the resolution of their grids; hover a panel for the &Delta;&chi;&sup2; at the nearest node.</p>
+  <div class="pe" id="pe2" data-src="release-2026a/profiles/2d/">The region explorer needs JavaScript. The same tables are in the 2D downloads below.</div>
 </div></section>
 <section id="s-the-five-data-sets"><div class="wrap">
   <h2>The five data sets</h2>
@@ -1413,6 +1418,7 @@ The atmospheric splitting can be set in our variable,
 |&Delta;m&sup2;| = |&Delta;m&sup2;<sub>31</sub> + &Delta;m&sup2;<sub>32</sub>|/2, or in
 |&Delta;m&sup2;<sub>31</sub>|, the one used by JUNO and by other global fits
 (menu at the top of the panel): the conversion depends on the ordering and is exact.</p>
+<p class="lede" style="font-size:15px"><strong>What N&sigma; means here.</strong> At a point of the six-dimensional space, N&sigma; = &radic;&Delta;&chi;&sup2; is a conventional measure of its distance from the minimum, the same quantity as on the axes of the 1D profiles. It is not a joint confidence level for six parameters: with six degrees of freedom the regions containing 68.27%, 95.45% and 99.73% of the probability, for Gaussian errors, are &Delta;&chi;&sup2; &le; 7.04, 12.85 and 20.06, not 1, 4 and 9.</p>
 <div id="chi2-6d">The module needs JavaScript.</div>
 </div>
 </section>
