@@ -75,7 +75,8 @@
   var MAP = [
     [/six parameters, all data/i, "The six parameters", 0], [/key numbers/i, "Key numbers", 0],
     [/where the preference/i, "Mass ordering: where from", 1], [/four paths/i, "Four paths", 1],
-    [/compare the data sets/i, "Compare the profiles", 1],
+    [/compare the data sets: the/i, "Compare the profiles", 1],
+    [/allowed regions/i, "Compare the 2D regions", 1],
     [/five data sets/i, "Data sets", 1], [/what each data set/i, "What each data set measures", 1],
     [/best fits/i, "Best fits, every data set", 1],
     [/synopsis/i, "Synopsis figures", 1], [/two-dimensional/i, "2D planes", 1],

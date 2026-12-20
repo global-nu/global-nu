@@ -96,7 +96,8 @@ document.getElementById('gal2').innerHTML = F2.map(([k,t])=>
     [/key numbers/i, "Key numbers", "Mass ordering, octant, CP: the headline answers", "key", 0],
     [/where the preference/i, "Where the NO preference comes from", "JUNO and atmospheric data together; the data removed in turn", "paths", 1],
     [/four paths/i, "Four paths to the same answer", "Table III: the data added in four orders", "paths", 1],
-    [/compare the data sets/i, "Compare the profiles", "Overlay the data sets, NO and IO side by side", "fig", 1],
+    [/compare the data sets: the/i, "Compare the profiles", "Overlay the data sets, NO and IO side by side", "fig", 1],
+    [/allowed regions/i, "Compare the 2D regions", "Pick a pair of parameters; overlay the data sets", "plane", 1],
     [/five data sets/i, "The five data sets", "What each combination contains, and its verdict", "sets", 1],
     [/what each data set/i, "What each data set measures", "Table I: sensitivity of each data set", "sets", 1],
     [/best fits/i, "Best fits, every data set", "1, 2, 3σ ranges for the five steps of the combination", "best", 1],
@@ -125,7 +126,7 @@ document.getElementById('gal2').innerHTML = F2.map(([k,t])=>
       if (/six parameters, all data/i.test(v.titolo)) return "all data";
       if (/best fits/i.test(v.titolo)) return "5 data sets";
       if (/where the preference/i.test(v.titolo)) { x = s.querySelector(".anv-v"); return x ? x.firstChild.textContent.replace("\u03c3", "\u03c3").trim() : ""; }
-      if (/compare the data sets/i.test(v.titolo)) return "interactive";
+      if (/compare the data sets|allowed regions/i.test(v.titolo)) return "interactive";
       if (/five data sets/i.test(v.titolo)) return "SolRea \u2192 all data";
       if (/6d/i.test(v.titolo)) return "interactive";
       if (/run it/i.test(v.titolo)) return "no install";
