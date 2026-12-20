@@ -298,7 +298,7 @@ def svg_combos(rows: list[dict], compact: bool = False) -> str:
         side = "NO" if n >= 0 else "IO"
         tip = (f'{html.escape(row["label"])}: Δχ²(IO−NO) = {row["printed"]}, '
                f'{side} favoured at {abs(n):.1f}σ')
-        o.append(f'<g><title>{tip}</title>'
+        o.append(f'<g class="anv-row"><title>{tip}</title>'
                  f'<rect x="{x0:.1f}" y="{cy - 9:.1f}" width="{max(x1 - x0, 1.5):.1f}" '
                  f'height="18" rx="4" class="{cls}"/>'
                  f'<rect x="{bar_x0 - 4}" y="{y + 1}" width="{bar_w + 130}" height="{rowh - 2}" '
@@ -331,6 +331,10 @@ def svg_paths(paths) -> str:
                  f'class="{"anv-zero" if v == 0 else "anv-grid"}"/>'
                  f'<text x="{L - 8}" y="{sy(v) + 4:.1f}" class="anv-t" text-anchor="end">{v}</text>')
     for k in (1, 2, 3, 4):
+        ya, yb = sy(k * k), sy(min((k + 1) ** 2, hi) if k < 4 else hi)
+        o.append(f'<rect x="{L}" y="{yb:.1f}" width="{pw}" height="{ya - yb:.1f}" class="anv-zone" '
+                 f'style="opacity:{0.03 + 0.025 * k:.3f}"/>')
+    for k in (1, 2, 3, 4):
         y = sy(k * k)
         o.append(f'<line x1="{L}" x2="{L + pw}" y1="{y:.1f}" y2="{y:.1f}" class="anv-sig"/>'
                  f'<text x="{L + pw + 8}" y="{y + 4:.1f}" class="anv-t">{k}&sigma; NO</text>')
@@ -342,10 +346,12 @@ def svg_paths(paths) -> str:
         o.append(f'<text x="{sx(i):.1f}" y="{T + ph + 18}" class="anv-t" '
                  f'text-anchor="middle">{lab}</text>')
     jit = (-4.5, -1.5, 1.5, 4.5)
+    pcol = lambda p: f"var(--ds{(4, 3, 2, 5)[p]})"  # noqa: E731  blue, green, gold, ink
     for p, row in enumerate(paths):
         pts = [(sx(i) + (jit[p] if 0 < i < 4 else 0), sy(v)) for i, (_t, _k, v, _s, _n) in enumerate(row)]
+        o.append(f'<g class="anv-path" data-path="{p + 1}">')
         o.append(f'<polyline points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" '
-                 f'class="anv-line" style="stroke:var(--ds{p + 1})"/>')
+                 f'class="anv-line" style="stroke:{pcol(p)}"/>')
         for i, ((tag, _k, v, s, ns), (x, y)) in enumerate(zip(row, pts)):
             if i == 0:
                 continue
@@ -353,8 +359,9 @@ def svg_paths(paths) -> str:
             o.append(f'<g><title>Path {p + 1}, step {i} ({name}, + {tag}): Δχ² = {s}, '
                      f'{"NO" if v >= 0 else "IO"} at {abs(ns):.1f}σ</title>'
                      f'<circle cx="{x:.1f}" cy="{y:.1f}" r="12" fill="transparent"/>'
-                     f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.5" class="anv-pt" '
-                     f'style="fill:var(--ds{p + 1})"/></g>')
+                     f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5.5" class="anv-pt" '
+                     f'style="fill:{pcol(p)}"/></g>')
+        o.append('</g>')
     o.append(f'<circle cx="{sx(0):.1f}" cy="{sy(0):.1f}" r="4.5" class="anv-pt anv-pt0"/>')
     # legend: each path's sequence, under the plot
     ly = T + ph + 42
@@ -362,11 +369,13 @@ def svg_paths(paths) -> str:
         col, rr = p % 2, p // 2
         x, y = L + col * (pw / 2 + 10), ly + rr * 22
         seq = " &#8594; ".join(f"+{t}" for t, *_ in row[1:])
-        o.append(f'<line x1="{x}" x2="{x + 22}" y1="{y - 4}" y2="{y - 4}" class="anv-line" '
-                 f'style="stroke:var(--ds{p + 1})"/>'
-                 f'<circle cx="{x + 11}" cy="{y - 4}" r="4" class="anv-pt" style="fill:var(--ds{p + 1})"/>'
+        o.append(f'<g class="anv-leg" data-path="{p + 1}">'
+                 f'<rect x="{x - 4}" y="{y - 15}" width="{pw / 2}" height="20" fill="transparent"/>'
+                 f'<line x1="{x}" x2="{x + 22}" y1="{y - 4}" y2="{y - 4}" class="anv-line" '
+                 f'style="stroke:{pcol(p)}"/>'
+                 f'<circle cx="{x + 11}" cy="{y - 4}" r="4.5" class="anv-pt" style="fill:{pcol(p)}"/>'
                  f'<text x="{x + 30}" y="{y}" class="anv-t"><tspan class="anv-strong">'
-                 f'Path {p + 1}</tspan> {seq}</text>')
+                 f'Path {p + 1}</tspan> {seq}</text></g>')
     o.append("</svg>")
     return "".join(o)
 
