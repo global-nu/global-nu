@@ -52,7 +52,8 @@ DATA = ROOT / "site-src" / "data" / "history.yaml"
 CACHE = ROOT / "var" / "history-sources"
 CACHE_WEB = ROOT / "var" / "history-sources-web"
 
-UNIT_EXP = {"1e-1": -1, "1e-2": -2, "1e-3": -3, "1e-5": -5, "1": 0}
+# "deg": NuFit's delta_deg, looked for in degrees exactly as printed.
+UNIT_EXP = {"1e-1": -1, "1e-2": -2, "1e-3": -3, "1e-5": -5, "1": 0, "deg": 0}
 
 
 def pdf_for(rel: dict) -> Path:

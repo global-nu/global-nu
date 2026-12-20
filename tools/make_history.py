@@ -414,6 +414,39 @@ def our_Dm2(rel: dict, ordering: str) -> dict | None:
     return out
 
 
+# delta/pi in our convention carries three decimals: 1 degree is 0.0056 in
+# units of pi, so the third decimal (0.09 degree) keeps every digit a paper
+# prints in degrees, and a fourth would claim precision no source has.
+DELTA_PI_DP = 3
+
+
+def deg_to_pi(value: float) -> float:
+    """delta in degrees, as NuFit prints it, to delta/pi: an exact rescaling."""
+    return round(value / 180.0, DELTA_PI_DP)
+
+
+def our_delta(rel: dict) -> dict:
+    """The delta/pi entries of a release, by ordering, in our convention.
+
+    Bari and Valencia print delta/pi and pass through unchanged. NuFit prints
+    delta in degrees (delta_deg): each value is divided by 180. A 3σ range
+    printed past 360 degrees (NuFit 6.1: 125 -> 365) is kept as printed, so it
+    becomes [0.694, 2.028], i.e. the interval [a, b] mod 2 the site uses for
+    delta elsewhere; it is neither wrapped nor reordered.
+    """
+    v = rel.get("values") or {}
+    if "delta_pi" in v:
+        return v["delta_pi"]
+    out = {}
+    for ordering, e in (v.get("delta_deg") or {}).items():
+        conv = {"best": deg_to_pi(e["best"])}
+        for level in ("s1", "s2", "s3"):
+            if e.get(level):
+                conv[level] = [deg_to_pi(x) for x in e[level]]
+        out[ordering] = conv
+    return out
+
+
 def converted_interval(rel: dict, ordering: str, entry: dict,
                        level: str) -> tuple[float, float] | None:
     """One published interval, converted into our convention. Or None.
@@ -486,7 +519,8 @@ def compare_panel(pname: str, meta: dict, releases: list[dict]) -> str:
         if pname == "Dm2":
             e = our_Dm2(rel, "no")
         else:
-            byo = (rel.get("values") or {}).get(pname) or {}
+            byo = (our_delta(rel) if pname == "delta_pi"
+                   else (rel.get("values") or {}).get(pname) or {})
             e = byo.get("no")
             if not e:
                 # A paper that quotes one value for both orderings: the panel
@@ -510,6 +544,14 @@ def compare_panel(pname: str, meta: dict, releases: list[dict]) -> str:
     if not vals:
         return ""
     y0, y1 = nice_bounds(min(vals), max(vals))
+    if pname == "delta_pi":
+        # A phase: the axis is its period [0, 2] and a little more, since a
+        # range printed past 360 degrees ends just above 2 ([a, b] mod 2).
+        # Thirds of 2.25 put a tick on 1.5, maximal CP violation.
+        lo_v = min(vals)
+        if lo_v < 0 or max(vals) > 2.25:
+            raise SystemExit(f"delta_pi value outside [0, 2.25]: {min(vals)}..{max(vals)}")
+        y0, y1 = 0.0, 2.25
     sx = lambda v: PAD_L + (v - x0) / (x1 - x0) * (W - PAD_L - PAD_R)
     sy = lambda v: H - PAD_B - (v - y0) / (y1 - y0) * (H - PAD_T - PAD_B)
 
@@ -601,7 +643,9 @@ def compare_panel(pname: str, meta: dict, releases: list[dict]) -> str:
                                                f'{history.value_text(rng[1])}') if rng else ""}))
 
     conv = ("  Values of other groups converted to our convention."
-            if pname == "Dm2" else "")
+            if pname == "Dm2" else
+            "  NuFit prints δ in degrees, shown here as δ/π = δ[°]/180; a range "
+            "past 2 is the interval [a, b] mod 2." if pname == "delta_pi" else "")
     off_note = ""
     if off_here:
         # "3.3 1e-5 eV²" reads as a typo in running prose, where the unit is
@@ -859,8 +903,10 @@ the uncertainty of δm², added in quadrature to each half-width. The correlatio
 between δm² and Δm² is published by no group, so it is not included: on the
 {scale['year']} Bari release it could move the error by up to
 ±{abs(scale['corr_swing_pct']):.1f}%, against {scale['error_inflation_pct']:+.2f}% from
-the uncertainty of δm² alone. Every other parameter is plotted exactly as
-printed.</p>
+the uncertainty of δm² alone. NuFit prints the CP phase in degrees; it is
+plotted as δ/π = δ[°]/180, an exact rescaling, with ranges that run past 360°
+kept as printed (they read as [a, b] mod 2). Every other parameter is plotted
+exactly as printed.</p>
 <a class="btn btn--sm btn--ghost" href="#method">Read the full conversion and uncertainty treatment</a>
 </div>
 
@@ -1006,6 +1052,12 @@ modulus, and the same addition makes it <em>larger</em>: the shift is
 plotted number — which is why this site stores what each paper printed and
 converts in code, where the rule can be read:
 <code>tools/make_history.py</code>, function <code>to_our_Dm2</code>.</p>
+<p>The CP phase needs no change of convention, only of unit. Bari and Valencia
+print δ/π; NuFit prints δ in degrees, and its values are shown as
+δ/π = δ[°]/180 (function <code>deg_to_pi</code>), so 180° is 1 and 360° is 2.
+The rescaling is exact and adds no uncertainty. NuFit's 3σ ranges can run past
+360° (125° → 365° in NuFIT 6.1); they are kept as printed, which after the
+division gives the interval [a, b] mod 2 used for δ elsewhere on this site.</p>
 <p><strong>What this does to the errors.</strong> The offset carries its own
 uncertainty, so the converted interval is <em>wider</em> than the published
 one — it is propagated, not translated. The two effects are of completely
@@ -1097,13 +1149,18 @@ in the paper's own convention and normalisation.
 <code>value_our_convention</code> is the same quantity converted to ours:
 δm² = m₂² − m₁² &gt; 0 and Δm² = m₃² − (m₁² + m₂²)/2.</p>
 
-<p>Only <code>Dm2</code> is ever converted. NuFit reports Δm²₃ℓ and Valencia
+<p>Two quantities are converted. The CP phase, which NuFit prints in degrees,
+is rescaled to δ/π = δ[°]/180 (<code>deg_to_pi()</code> in
+<code>tools/make_history.py</code>), three decimals, ranges kept as printed even
+past 360°; <code>unit_as_published</code> says <code>deg</code> on those rows.
+The other is <code>Dm2</code>. NuFit reports Δm²₃ℓ and Valencia
 reports |Δm²₃₁| for <em>both</em> orderings — neither is our Δm², and the sign
 of the correction is not even the same for the two groups, as the note at the
 top of this page works through. The conversion lives in one function,
 <code>to_our_Dm2()</code> in <code>tools/make_history.py</code>, and nowhere
-else. For every other parameter, and for Bari's own <code>Dm2</code> which
-already is our convention, the two columns hold the identical number. That
+else. For every other parameter, for Bari's and Valencia's δ/π, and for
+Bari's own <code>Dm2</code> which already is our convention, the two columns
+hold the identical number. That
 repetition is deliberate: a downloader gets one column that is directly
 comparable across all six parameters and all three groups, without first having
 to know which value needed the arithmetic.</p>

@@ -31,6 +31,8 @@
     ["delta_pi", "δ/π"]
   ];
   var NOTE_PUB = "As published: the three groups quote different quantities (Bari Δm², NuFit Δm²₃ℓ, Valencia |Δm²₃₁|); these points are not comparable with each other.";
+  var NOTE_DELTA_PUB = "As published: NuFit prints δ in degrees, which cannot share this axis; its points are shown in the GLOBAL-NU convention only, as δ/π = δ[°]/180.";
+  var NOTE_DELTA_OURS = "NuFit prints δ in degrees, shown here as δ/π = δ[°]/180; a range past 2 is the interval [a, b] mod 2.";
   var NOTE_OURS = "Converted to Δm² = m₃² − (m₁²+m₂²)/2; intervals include the uncertainty of δm², not the δm²–Δm² correlation (see the full treatment below). ";
   var uid = 0;
 
@@ -278,6 +280,9 @@
     function absMode() { return st.param === "Dm2" && st.mode === "pub"; }
 
     function pointOf(r, i) {
+      /* A value printed in another unit (NuFit's δ, in degrees) has no place
+         on this axis as published: only its converted value is drawn. */
+      if (st.mode === "pub" && r.unit_as_published && r.unit_as_published !== r.unit) return null;
       var v = r["value" + sfx()];
       if (v == null) return null;
       var p = { row: r, idx: i, raw: v, v: absMode() ? Math.abs(v) : v, lo: null, hi: null, rawLo: null, rawHi: null };
@@ -368,7 +373,9 @@
           note.appendChild(a);
         }
       }
-      note.hidden = st.param !== "Dm2";
+      if (st.param === "delta_pi" && st.groups.nufit)
+        note.textContent = st.mode === "pub" ? NOTE_DELTA_PUB : NOTE_DELTA_OURS;
+      note.hidden = !note.textContent;
 
       /* summary */
       var names = GROUPS.filter(function (g) { return st.groups[g[0]]; }).map(function (g) { return g[1]; });

@@ -133,6 +133,21 @@ const rowsOf = (ords, grp) => data.rows.filter(r => r.parameter === 'Dm2' && ord
   check(markers(w).length === data.rows.filter(r => r.parameter === 'dm2' && ['no', 'any'].includes(r.ordering)).length,
         'δm² view draws its rows');
 
+  /* 8b. δ/π: NuFit prints degrees, drawn converted, left out as published */
+  click(w, btn(w, 'δ/π'));
+  const dRows = data.rows.filter(r => r.parameter === 'delta_pi' && ['no', 'any'].includes(r.ordering));
+  const dNufit = dRows.filter(r => r.group === 'nufit');
+  check(dNufit.length > 0 && dNufit.every(r => r.unit_as_published === 'deg' &&
+          r.value_our_convention === Math.round(r.value_as_published / 180 * 1000) / 1000),
+        `NuFit δ rows carry degrees as published and δ/π = δ[°]/180 converted (${dNufit.length} rows)`);
+  check(markers(w).length === dRows.length, `δ/π view draws NuFit too (${markers(w).length} of ${dRows.length})`);
+  check(/δ\[°\]\/180/.test(w.document.querySelector('.explorer__note').textContent), 'δ/π view states the conversion');
+  click(w, btn(w, 'As published'));
+  check(markers(w).length === dRows.length - dNufit.length,
+        `as published, degrees stay off the δ/π axis (${markers(w).length} of ${dRows.length - dNufit.length})`);
+  check(/degrees/.test(w.document.querySelector('.explorer__note').textContent), 'and the note says why');
+  click(w, btn(w, 'GLOBAL-NU convention'));
+
   /* 9. failure */
   w = await boot(() => Promise.reject(new Error('offline')));
   const box = w.document.querySelector('.explorer');
