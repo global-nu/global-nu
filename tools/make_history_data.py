@@ -16,15 +16,17 @@ Every row carries the value twice, under names that cannot be confused:
     value_our_convention   the same quantity converted to this site's
                            convention by tools.make_history.to_our_Dm2()
 
-Only "Dm2" (Delta m^2 = m3^2 - (m1^2 + m2^2)/2, our convention) is ever
-converted, because it is the only quantity the three groups report
-differently: NuFit prints Dm2_3l (Dm2_31 for normal ordering, Dm2_32 for
+Two quantities are converted. delta, which NuFit prints in degrees
+(history.yaml key delta_deg), is exported under "delta_pi" with
+value_our_convention = delta[deg]/180 (make_history.deg_to_pi), its rows
+carrying unit_as_published "deg". And "Dm2" (Delta m^2 = m3^2 - (m1^2 + m2^2)/2,
+our convention), the one quantity the three groups define differently: NuFit prints Dm2_3l (Dm2_31 for normal ordering, Dm2_32 for
 inverted) and Valencia prints |Dm2_31| for both orderings; both are stored in
 history.yaml under those names and exported here under the canonical
 parameter "Dm2", converted via to_our_Dm2(). Bari already publishes in our
 convention, so its own Dm2 rows carry the same number in both columns — as do
-all rows of the other five parameters (dm2, sin2_th12, sin2_th13, sin2_th23,
-delta_pi), which every group reports the same way. That repetition is the
+all rows of the other parameters (dm2, sin2_th12, sin2_th13, sin2_th23,
+and delta_pi from Bari and Valencia), which every group reports the same way. That repetition is the
 correct output: a downloader gets a directly comparable column across all six
 parameters without first having to know which one needed work.
 """
@@ -48,10 +50,12 @@ OUT_DIR = ROOT / "data-exports"
 # The YAML keys that all record the same physical quantity — Delta m^2 —
 # under whichever name the group that reported it uses.
 DM2_KEYS = {"Dm2", "Dm2_3l", "abs_Dm2_31"}
+# The same for delta: NuFit's delta_deg is delta/pi times 180.
+DELTA_KEYS = {"delta_pi", "delta_deg"}
 
 FIELDS = ["group", "year", "arxiv", "journal", "table", "parameter", "ordering",
           "convention", "kind", "value_as_published", "value_our_convention",
-          "unit", "level",
+          "unit", "unit_as_published", "level",
           "s1_lo_as_published", "s1_hi_as_published",
           "s3_lo_as_published", "s3_hi_as_published",
           "s1_lo_our_convention", "s1_hi_our_convention",
@@ -83,8 +87,12 @@ FIELD_DOCS = [
     ("value_our_convention", "The same quantity in this group's convention — "
                              "see the two value columns, above. For Δm² it is "
                              "the modulus |Δm²| in both orderings"),
-    ("unit", "The normalisation the value is written in: <code>1e-2</code> "
-             "means the printed digits are hundredths"),
+    ("unit", "The normalisation <code>value_our_convention</code> is written "
+             "in: <code>1e-2</code> means the printed digits are hundredths"),
+    ("unit_as_published", "The unit of <code>value_as_published</code>: the "
+                          "same as <code>unit</code>, except <code>deg</code> "
+                          "on NuFit's δ rows, printed in degrees and converted "
+                          "to δ/π = δ[°]/180"),
     ("level", "For a <code>limit</code> row only: the confidence level the "
               "bound holds at (<code>3sigma</code>, <code>2sigma</code>, "
               "<code>90%CL</code> or <code>95%CL</code>). A "
@@ -112,7 +120,9 @@ FIELD_DOCS = [
                         "in quadrature to each half-width. "
                         "<code>propagated_rho</code>: the same "
                         "with the &delta;m&sup2;&ndash;&Delta;m&sup2; correlation "
-                        "included, which no release here carries yet. The formula "
+                        "included, which no release here carries yet. "
+                        "<code>rescaled</code>: degrees divided by 180 (NuFit's "
+                        "&delta;), exact. The formula "
                         "is on the parameter-history page. Empty for a "
                         "<code>limit</code> row"),
 ]
@@ -130,13 +140,15 @@ NOTE = (
     "its modulus |Dm2| in both orderings, as the Bari papers print it: identical "
     "to value_as_published for every parameter except Dm2, where NuFit and "
     "Valencia report a different quantity (Dm2_3l, |Dm2_31|) and the "
-    "conversion is performed by tools/make_history.py's to_our_Dm2(). See "
+    "conversion is performed by tools/make_history.py's to_our_Dm2(), and "
+    "delta_pi from NuFit, printed in degrees (unit_as_published deg) and "
+    "rescaled to delta/pi = delta[deg]/180 by deg_to_pi(). See "
     "history.html#data for the full field-by-field documentation."
 )
 
 
 def _intervals(rel: dict, ordering: str, entry: dict,
-               needs_conversion: bool) -> dict:
+               needs_conversion: bool, rescale_deg: bool = False) -> dict:
     """The 1s and 3s intervals, as published and in our convention.
 
     Converting Dm2 between conventions is a constant offset of dm2/2, so the
@@ -164,7 +176,10 @@ def _intervals(rel: dict, ordering: str, entry: dict,
             out[f"{level}_lo_our_convention"] = None
             out[f"{level}_hi_our_convention"] = None
             continue
-        if needs_conversion:
+        if rescale_deg:
+            lo, hi = make_history.deg_to_pi(lo_pub), make_history.deg_to_pi(hi_pub)
+            method = "rescaled"
+        elif needs_conversion:
             got = make_history.converted_interval(rel, ordering, entry, level)
             if got is None:
                 out[f"{level}_lo_our_convention"] = None
@@ -183,12 +198,15 @@ def _intervals(rel: dict, ordering: str, entry: dict,
 
 def build_rows(doc: dict) -> list[dict]:
     units = {k: v["unit"] for k, v in doc["meta"]["parameters"].items()}
+    units_pub = {**units, **{k: v["unit"] for k, v in
+                             doc["meta"].get("reported", {}).items()}}
     releases = sorted(doc["releases"], key=lambda r: (r["year"], r["group"]))
 
     rows: list[dict] = []
     for rel in releases:
         for pname, by_ordering in (rel.get("values") or {}).items():
-            canonical = "Dm2" if pname in DM2_KEYS else pname
+            canonical = ("Dm2" if pname in DM2_KEYS
+                         else "delta_pi" if pname in DELTA_KEYS else pname)
             for ordering, entry in by_ordering.items():
                 kind = history.kind_of(entry)
                 published = (entry["best"] if kind == "measurement"
@@ -204,6 +222,8 @@ def build_rows(doc: dict) -> list[dict]:
                     # is never rounded — it is not computed.
                     converted = history.round_value(
                         make_history.to_our_Dm2(rel, ordering, published))
+                elif pname == "delta_deg":
+                    converted = make_history.deg_to_pi(published)
                 else:
                     converted = published
                 rows.append({
@@ -219,9 +239,11 @@ def build_rows(doc: dict) -> list[dict]:
                     "value_as_published": published,
                     "value_our_convention": converted,
                     "unit": units[canonical],
+                    "unit_as_published": units_pub[pname],
                     "level": entry.get("level") if kind == "limit" else None,
                     **_intervals(rel, ordering, entry,
-                                 pname in ("Dm2_3l", "abs_Dm2_31")),
+                                 pname in ("Dm2_3l", "abs_Dm2_31"),
+                                 pname == "delta_deg"),
                 })
     return rows
 

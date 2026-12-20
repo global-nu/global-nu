@@ -30,6 +30,7 @@ meta:
   reported:
     Dm2_3l:     {label: "Δm²₃ℓ",   unit: "1e-3 eV²"}
     abs_Dm2_31: {label: "|Δm²₃₁|", unit: "1e-3 eV²"}
+    delta_deg:  {label: "δ",       unit: "deg"}
 
 releases:
 
@@ -281,8 +282,14 @@ releases:
 
   # ------------------------------------------------------------------ NuFit --
   # NuFit quotes Dm2_3l, defined as Dm2_31 > 0 for NO and Dm2_32 < 0 for IO,
-  # and prints delta_CP in degrees only, so delta is not recorded for these
-  # entries. Where the fit comes in variants, the one including Super-K
+  # and prints delta_CP in degrees. delta is recorded as printed, in degrees,
+  # under delta_deg (best fit and 3σ range, from the same column or block as
+  # the other parameters of the entry); the page shows it as δ/π = δ[°]/180,
+  # converted by tools/make_history.py. A 3σ range is kept as printed even
+  # where it runs past 360° (e.g. 125 → 365): after ÷180 it reads as the
+  # interval [a, b] mod 2 that the site uses for δ elsewhere. The 2001 and
+  # 2004 predecessor entries fit no CP phase and have no delta. Where the fit
+  # comes in variants, the one including Super-K
   # atmospheric data is taken, because that is what our own analysis includes.
   # Values below are as published; the conversion to our Dm2 is done by
   # tools/make_history.py and stated on the page.
@@ -382,6 +389,7 @@ releases:
       Dm2_3l:
         "no": {best: 2.473, s3: [2.276, 2.695]}
         "io": {best: -2.427, s3: [-2.649, -2.242]}
+      delta_deg: {"any": {best: 300, s3: [0, 360]}}
 
   - group: nufit
     year: 2018
@@ -404,6 +412,9 @@ releases:
       Dm2_3l:
         "no": {best: 2.525, s3: [2.431, 2.622]}
         "io": {best: -2.512, s3: [-2.606, -2.413]}
+      delta_deg:
+        "no": {best: 217, s3: [135, 366]}
+        "io": {best: 280, s3: [196, 351]}
 
   - group: nufit
     year: 2020
@@ -426,6 +437,9 @@ releases:
       Dm2_3l:
         "no": {best: 2.517, s3: [2.435, 2.598]}
         "io": {best: -2.498, s3: [-2.581, -2.414]}
+      delta_deg:
+        "no": {best: 197, s3: [120, 369]}
+        "io": {best: 282, s3: [193, 352]}
 
   - group: nufit
     year: 2024
@@ -448,6 +462,9 @@ releases:
       Dm2_3l:
         "no": {best: 2.513, s3: [2.451, 2.578]}
         "io": {best: -2.484, s3: [-2.547, -2.421]}
+      delta_deg:
+        "no": {best: 212, s3: [124, 364]}
+        "io": {best: 274, s3: [201, 335]}
 
   # NuFIT 6.1 has no paper of its own: it is a web release, and nu-fit.org asks
   # to cite it together with the 6.0 paper (arXiv:2410.05380). The numbers are
@@ -480,6 +497,9 @@ releases:
       Dm2_3l:
         "no": {best: 2.511, s3: [2.450, 2.576]}
         "io": {best: -2.483, s3: [-2.547, -2.421]}
+      delta_deg:
+        "no": {best: 212, s3: [125, 365]}
+        "io": {best: 274, s3: [203, 335]}
 
   # NuFIT 7.0 gives two variants in its Table 2: "with ATM-IC23" (their own
   # analysis of IceCube atmospheric data) and "with ATM-tables" (adding the
@@ -511,6 +531,9 @@ releases:
       Dm2_3l:
         "no": {best: 2.506, s3: [2.462, 2.551]}
         "io": {best: -2.505, s3: [-2.555, -2.435]}
+      delta_deg:
+        "no": {best: 211, s3: [128, 366]}
+        "io": {best: 277, s3: [207, 335]}
 
   # --------------------------------------------------------------- Valencia --
   # Valencia quotes |Dm2_31| for BOTH orderings — not Dm2_32 for IO as NuFit

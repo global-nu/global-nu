@@ -112,6 +112,47 @@ def main() -> None:
     print(f"\nall {checked} conversions agree with the identity, with the shift on the right side")
 
     _check_quantified_scale()
+    _check_delta()
+
+
+def _check_delta() -> None:
+    """NuFit prints delta in degrees; the page shows delta/pi = delta[deg]/180.
+
+    Fixed points first (180 degrees is 1, 360 is 2, 0 is 0), then every NuFit
+    entry against the division done here from scratch: the range is kept as
+    printed, so a 3σ end past 360 degrees must come out above 2, not wrapped.
+    """
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    import make_history                                   # noqa: PLC0415
+
+    bad = [f"deg_to_pi({d}) = {make_history.deg_to_pi(d)}, expected {want}"
+           for d, want in ((0, 0.0), (90, 0.5), (180, 1.0), (270, 1.5), (360, 2.0))
+           if make_history.deg_to_pi(d) != want]
+    doc = yaml.safe_load(DATA.read_text(encoding="utf-8"))
+    n = 0
+    for rel in doc["releases"]:
+        deg = (rel.get("values") or {}).get("delta_deg")
+        if not deg:
+            continue
+        if rel["group"] != "nufit" or "delta_pi" in rel["values"]:
+            bad.append(f"{rel['group']} {rel['year']}: delta_deg is NuFit's, and alone")
+        got = make_history.our_delta(rel)
+        for ordering, e in deg.items():
+            g = got.get(ordering) or {}
+            n += 1
+            if g.get("best") != round(e["best"] / 180.0, 3):
+                bad.append(f"nufit {rel['year']} {ordering}: best {g.get('best')}")
+            want = [round(x / 180.0, 3) for x in e.get("s3", [])]
+            if g.get("s3", []) != want:
+                bad.append(f"nufit {rel['year']} {ordering}: 3σ {g.get('s3')} vs {want}")
+            if e.get("s3") and e["s3"][1] > 360 and not g["s3"][1] > 2:
+                bad.append(f"nufit {rel['year']} {ordering}: a range past 360° was wrapped")
+    if bad:
+        print("\n  ! delta conversion problems:")
+        for b in bad:
+            print("      " + b)
+        sys.exit(1)
+    print(f"  ok   δ: 180° → 1 and {n} NuFit entries as δ[°]/180, ranges past 360° kept")
 
 
 def _check_quantified_scale() -> None:

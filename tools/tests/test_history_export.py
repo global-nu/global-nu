@@ -50,6 +50,8 @@ CSV_PATH = ROOT / "data-exports" / "history.csv"
 # "abs_Dm2_31" are not. All three are exported under the canonical parameter
 # name "Dm2" — see tools/make_history_data.py.
 DM2_KEYS = {"Dm2", "Dm2_3l", "abs_Dm2_31"}
+# NuFit's delta, printed in degrees ("delta_deg"), is exported as "delta_pi".
+DELTA_KEYS = {"delta_pi", "delta_deg"}
 
 problems: list[str] = []
 checks = 0
@@ -81,7 +83,8 @@ with CSV_PATH.open(encoding="utf-8", newline="") as fh:
 from_yaml: set[tuple] = set()
 for rel in doc["releases"]:
     for pname, by_ordering in (rel.get("values") or {}).items():
-        canonical = "Dm2" if pname in DM2_KEYS else pname
+        canonical = ("Dm2" if pname in DM2_KEYS
+                     else "delta_pi" if pname in DELTA_KEYS else pname)
         for ordering in by_ordering:
             from_yaml.add((rel["group"], rel["year"], canonical, ordering))
 
@@ -111,7 +114,12 @@ for r in rows:
     rel = rel_by_group_year[(r["group"], r["year"])]
     published = r["value_as_published"]
     converted = r["value_our_convention"]
-    if r["parameter"] == "Dm2" and rel["group"] != "bari":
+    if r["parameter"] == "delta_pi" and r["unit_as_published"] == "deg":
+        # NuFit's delta, printed in degrees: delta/pi = delta[deg]/180, at the
+        # exporter's three decimals, recomputed here from the definition.
+        ok = (converted == round(published / 180.0, 3)
+              and "delta_deg" in (rel.get("values") or {}))
+    elif r["parameter"] == "Dm2" and rel["group"] != "bari":
         # round() at the exporter's declared precision, not the exporter's
         # own rounding call: the arithmetic stays recomputed here, only the
         # published precision is read from history.VALUE_DP, which is the
@@ -231,12 +239,13 @@ check("interval_method is set exactly when there is an interval to describe",
 
 check("interval_method only ever takes a value the documentation defines",
       {r.get("interval_method") for r in measured}
-      <= {"identical", "propagated", "propagated_rho", None},
+      <= {"identical", "propagated", "propagated_rho", "rescaled", None},
       str({r.get("interval_method") for r in measured}))
 
 # Five of the six parameters are reported the same way by every group, so
 # nothing is converted and the two conventions must hold identical numbers.
-unconverted = [r for r in measured if r["parameter"] != "Dm2"]
+unconverted = [r for r in measured if r["parameter"] != "Dm2"
+               and r["unit_as_published"] == r["unit"]]
 check("a parameter nobody converts is marked identical",
       all(r["interval_method"] in ("identical", None) for r in unconverted),
       str({r["interval_method"] for r in unconverted}))
@@ -244,6 +253,22 @@ check("and its two conventions carry the same interval",
       all(r["s3_lo_as_published"] == r["s3_lo_our_convention"]
           and r["s3_hi_as_published"] == r["s3_hi_our_convention"]
           for r in unconverted if r["s3_lo_as_published"] is not None))
+
+# NuFit's delta, printed in degrees, is rescaled: unit, method and every
+# interval endpoint divided by 180, kept as printed past 360 degrees.
+in_deg = [r for r in measured if r["unit_as_published"] == "deg"]
+check("degree rows are NuFit's delta and nothing else",
+      in_deg and all(r["group"] == "nufit" and r["parameter"] == "delta_pi"
+                     and r["unit"] == "1" for r in in_deg),
+      str({(r["group"], r["parameter"]) for r in in_deg}))
+check("a degree row is marked rescaled, its interval divided by 180",
+      all(r["interval_method"] == "rescaled"
+          and r["s3_lo_our_convention"] == round(r["s3_lo_as_published"] / 180.0, 3)
+          and r["s3_hi_our_convention"] == round(r["s3_hi_as_published"] / 180.0, 3)
+          for r in in_deg if r["s3_lo_as_published"] is not None))
+check("every other row has unit_as_published equal to unit",
+      all(r["unit_as_published"] == r["unit"] for r in rows
+          if r["unit_as_published"] != "deg"))
 
 # Dm2 as reported by NuFit and Valencia is the one that moves.
 converted = [r for r in measured
