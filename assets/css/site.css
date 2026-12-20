@@ -56,8 +56,8 @@
      so they are chosen by the validator, not by eye: cyan/violet failed CVD
      separation (deutan ΔE 4.8 — a deuteranope could not tell NO from IO).
      This pair passes every check in scripts/validate_palette.js. */
-  --no:#1f9fd4;            /* normal ordering */
-  --io:#c67f28;            /* inverted ordering */
+  --no:#5ec4ff;            /* normal ordering */
+  --io:#ff6b5e;            /* inverted ordering */
   /* Groups, on the comparison panels: a different job from the orderings
      above, so a different set of tokens. Validated as a categorical trio. */
   --grp-bari:#5ec4ff;
@@ -89,11 +89,11 @@
      (tools/make_analysis.py, assets/js/analysis.js): five categorical hues,
      none of them the blue or red of the two orderings, validated for
      colour-vision deficiency on adjacent pairs; lines also carry a dash. */
-  --ds1:#9887ef;
-  --ds2:#e76624;
-  --ds3:#00a888;
-  --ds4:#d28e05;
-  --ds5:#e24d8b;
+  --ds1:#9aa3b2;
+  --ds2:#e0b030;
+  --ds3:#2fc48a;
+  --ds4:#5ec4ff;
+  --ds5:#f4f6fa;
   --shadow:0 18px 48px -24px rgba(0,0,0,.75);
   --shadow-strong:0 26px 60px -28px rgba(0,0,0,.9);
   --glow-1:rgba(31,159,212,.13);
@@ -125,8 +125,8 @@
   --text-soft:#39414f;
   --text-mute:#4f5664;
 
-  --no:#0b62a4;
-  --io:#96590a;
+  --no:#1463d6;
+  --io:#d62828;
   --grp-bari:#1463d6;
   --grp-nufit:#0b8f63;
   --grp-valencia:#d62828;
@@ -135,11 +135,11 @@
   --dec-3:#b0432c;
   --dec-4:#6d28d9;
   --dec-5:#3f6b14;
-  --ds1:#6a4ce2;
-  --ds2:#c4501a;
-  --ds3:#00876c;
-  --ds4:#a87400;
-  --ds5:#c2367a;
+  --ds1:#6b7280;
+  --ds2:#a87400;
+  --ds3:#0b8f63;
+  --ds4:#1463d6;
+  --ds5:#111827;
   --shadow:0 18px 44px -26px rgba(16,20,28,.24);
   --shadow-strong:0 26px 56px -30px rgba(16,20,28,.32);
   --glow-1:rgba(11,98,164,.09);
@@ -165,8 +165,8 @@
     --text:#0b0e14;
     --text-soft:#39414f;
     --text-mute:#4f5664;
-    --no:#0b62a4;
-    --io:#96590a;
+    --no:#1463d6;
+    --io:#d62828;
     --grp-bari:#1463d6;
     --grp-nufit:#0b8f63;
     --grp-valencia:#d62828;
@@ -175,11 +175,11 @@
     --dec-3:#b0432c;
     --dec-4:#6d28d9;
     --dec-5:#3f6b14;
-    --ds1:#6a4ce2;
-    --ds2:#c4501a;
-    --ds3:#00876c;
-    --ds4:#a87400;
-    --ds5:#c2367a;
+    --ds1:#6b7280;
+    --ds2:#a87400;
+    --ds3:#0b8f63;
+    --ds4:#1463d6;
+    --ds5:#111827;
     --shadow:0 18px 44px -26px rgba(16,20,28,.24);
     --shadow-strong:0 26px 56px -30px rgba(16,20,28,.32);
     --glow-1:rgba(11,98,164,.09);
@@ -1776,7 +1776,13 @@ main:has(.rp-switch) .section{scroll-margin-top:4.5rem}
 .anv-io{fill:var(--io)}
 .anv-on{fill:var(--text-soft);stroke:var(--bg);stroke-width:2}
 .anv-off{fill:none;stroke:var(--line-strong);stroke-width:1.5}
-.anv-line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.anv-line{fill:none;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+.anv-zone{fill:var(--no);opacity:.05}
+.anv-path,.anv-leg{transition:opacity .16s ease;cursor:pointer}
+.anv-svg.has-focus .anv-path:not(.is-focus),.anv-svg.has-focus .anv-leg:not(.is-focus){opacity:.15}
+.anv-svg.has-focus .anv-path.is-focus .anv-line{stroke-width:3.4}
+.anv-no,.anv-io{transition:opacity .16s ease}
+.anv-svg .anv-row:hover .anv-no,.anv-svg .anv-row:hover .anv-io{opacity:.8}
 .anv-pt{stroke:var(--bg);stroke-width:2}
 .anv-pt0{fill:var(--text-soft)}
 .anv-fig{margin:1.4rem 0}

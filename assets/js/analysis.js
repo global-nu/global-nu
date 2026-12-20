@@ -142,6 +142,21 @@
   if (typeof document === "undefined") return;
   initCopy();
 
+  /* four paths: hovering a path, a point or its legend entry brings it forward */
+  document.querySelectorAll(".anv-svg").forEach(function (svg) {
+    var items = svg.querySelectorAll("[data-path]");
+    if (!items.length) return;
+    function focus(k) {
+      svg.classList.toggle("has-focus", !!k);
+      items.forEach(function (n) { n.classList.toggle("is-focus", n.getAttribute("data-path") === k); });
+    }
+    items.forEach(function (n) {
+      n.addEventListener("mouseenter", function () { focus(n.getAttribute("data-path")); });
+      n.addEventListener("mouseleave", function () { focus(null); });
+      n.addEventListener("click", function () { focus(svg.classList.contains("has-focus") ? null : n.getAttribute("data-path")); });
+    });
+  });
+
   /* ------------------------------------------------------------------ */
   /* profile explorer                                                    */
   /* ------------------------------------------------------------------ */
