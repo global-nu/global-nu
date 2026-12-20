@@ -73,14 +73,18 @@
   /* ---- rail: built from the sections present (the public build drops some),
      with the section being read highlighted ---- */
   var MAP = [
-    [/five data sets/i, "Data sets", 0], [/key numbers/i, "Key numbers", 0],
-    [/best fits/i, "Best fits and ranges", 0], [/four paths/i, "Four paths", 0],
+    [/six parameters, all data/i, "The six parameters", 0], [/key numbers/i, "Key numbers", 0],
+    [/where the preference/i, "Mass ordering: where from", 1], [/four paths/i, "Four paths", 1],
+    [/compare the data sets/i, "Compare the profiles", 1],
+    [/five data sets/i, "Data sets", 1], [/what each data set/i, "What each data set measures", 1],
+    [/best fits/i, "Best fits, every data set", 1],
     [/synopsis/i, "Synopsis figures", 1], [/two-dimensional/i, "2D planes", 1],
-    [/6d/i, "6D explorer", 1], [/get the data|data files/i, "Get the data", 1],
+    [/figures from the paper/i, "Figures from the paper", 1],
+    [/6d/i, "6D explorer", 2], [/get the data|data files/i, "Get the data", 2],
     [/how to read/i, "How to read the tables", 2], [/notation/i, "Notation and conversions", 2],
     [/run it/i, "Run in the browser", 2], [/quick start/i, "Quick start", 2],
     [/what.s new/i, "What\u2019s new and how to cite", 2]];
-  var GROUPS = ["Results", "Figures and data", "Reference and tools"];
+  var GROUPS = ["Quick results", "Physics and interpretation", "Data and tools"];
   var rail = document.querySelector(".rp-rail");
   if (!rail) return;
   var entries = [];
