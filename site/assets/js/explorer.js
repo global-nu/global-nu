@@ -115,10 +115,26 @@
     segment("Values", "mode", [["ours", "GLOBAL-NU convention"], ["pub", "As published"]], false,
             function (v) { st.mode = v; draw(); });
 
+    GROUPS.forEach(function (g) {
+      var b = btns.groups[g[0]];
+      b.addEventListener("mouseenter", function () { focusGroup(g[0]); });
+      b.addEventListener("mouseleave", function () { focusGroup(null); });
+    });
+    function focusGroup(grp) {
+      var svg = chart.querySelector("svg");
+      if (!svg) return;
+      svg.classList.toggle("has-focus", !!grp);
+      Array.prototype.forEach.call(svg.querySelectorAll("[data-g]"), function (n) {
+        n.classList.toggle("is-focus", n.getAttribute("data-g") === grp);
+      });
+    }
+
     var hint = el("p", "explorer__hint");
     var summary = el("p", "explorer__summary");
     summary.setAttribute("aria-live", "polite");
     var chart = el("div", "explorer__chart");
+    var tip = el("div", "explorer__tip");
+    tip.setAttribute("aria-hidden", "true");
     var note = el("p", "explorer__note");
     var key = el("p", "explorer__key", "Hollow marker: quoted for both orderings. Arrow: upper limit.");
     var readout = el("div", "explorer__readout");
@@ -180,7 +196,7 @@
       var clone = src.cloneNode(true);
       var a = src.querySelectorAll("*"), b = clone.querySelectorAll("*");
       var PROPS = ["fill", "stroke", "stroke-width", "stroke-dasharray", "opacity", "fill-opacity",
-                   "stroke-opacity", "font-family", "font-size", "font-weight", "text-anchor"];
+                   "stroke-opacity", "stroke-linecap", "stroke-linejoin", "paint-order", "font-family", "font-size", "font-weight", "text-anchor"];
       for (var i = 0; i < a.length; i++) {
         var cs = window.getComputedStyle(a[i]), style = "";
         PROPS.forEach(function (k) { var v = cs.getPropertyValue(k); if (v) style += k + ":" + v + ";"; });
@@ -337,10 +353,11 @@
       var col = "var(--grp-" + grp + ")";
       var fill = hollow ? "var(--bg)" : col;
       var s;
-      if (grp === "bari") s = sv("circle", { r: 5 });
-      else if (grp === "nufit") s = sv("rect", { x: -4.5, y: -4.5, width: 9, height: 9 });
-      else s = sv("path", { d: "M0,-6 L6,0 L0,6 L-6,0 Z" });   /* diamond, as on the static panels */
-      s.setAttribute("style", "fill:" + fill + ";stroke:" + col + ";stroke-width:2");
+      if (grp === "bari") s = sv("circle", { r: 6 });
+      else if (grp === "nufit") s = sv("rect", { x: -5.4, y: -5.4, width: 10.8, height: 10.8, rx: 1.6 });
+      else s = sv("path", { d: "M0,-7 L7,0 L0,7 L-7,0 Z" });   /* diamond, as on the static panels */
+      s.setAttribute("style", hollow ? "fill:var(--surface);stroke:" + col + ";stroke-width:2.2"
+                                     : "fill:" + col + ";stroke:var(--surface);stroke-width:2;paint-order:stroke");
       s.setAttribute("class", "explorer__mark");
       g.appendChild(s);
     }
@@ -390,9 +407,11 @@
         x0 = Math.min(x0, p.row.year); x1 = Math.max(x1, p.row.year);
       });
       chart.textContent = "";
-      var svg = sv("svg", { viewBox: "0 0 " + W + " " + H, "class": "explorer__svg", role: "group",
+      var svg = sv("svg", { viewBox: "0 0 " + W + " " + H, "class": "explorer__svg" + (W < 560 ? " is-narrow" : ""), role: "group",
                             "aria-label": pLabel(st.param, true) + " by publication year" });
       chart.appendChild(svg);
+      tip.style.opacity = "0";
+      chart.appendChild(tip);
       if (!pts.length) {
         var t0 = sv("text", { x: W / 2, y: H / 2, "text-anchor": "middle", "class": "explorer__tick" });
         t0.textContent = "No points for this selection.";
@@ -437,6 +456,45 @@
         list.forEach(function (p, i) { p.dx = (i - (list.length - 1) / 2) * 7; });
       }
 
+      /* one thin line per group through its best fits, under everything */
+      GROUPS.forEach(function (gg) {
+        var line = pts.filter(function (p) { return p.row.group === gg[0] && p.row.kind !== "limit"; });
+        if (line.length < 2) return;
+        var d = line.map(function (p, i) {
+          return (i ? "L" : "M") + (X(p.row.year) + p.dx).toFixed(1) + "," + Y(p.v).toFixed(1);
+        }).join(" ");
+        svg.appendChild(sv("path", { d: d, "class": "explorer__trend", "data-g": gg[0],
+                                     style: "stroke:var(--grp-" + gg[0] + ")" }));
+      });
+      var cross = sv("line", { x1: 0, x2: 0, y1: m.t, y2: m.t + ph, "class": "explorer__cross" });
+      svg.appendChild(cross);
+      function showTip(p, cx, cy) {
+        var r = p.row, sc = (chart.querySelector("svg").getBoundingClientRect().width || W) / W;
+        tip.innerHTML = "";
+        var h = el("div", "explorer__tip-who");
+        var gl = el("span", "explorer__glyph explorer__glyph--" + r.group, GLYPH[r.group]);
+        h.appendChild(gl);
+        h.appendChild(document.createTextNode(groupName(r.group) + " " + yearOf(r)));
+        tip.appendChild(h);
+        /* the tip rounds to four figures; the readout below keeps every digit */
+        var sh = function (v) { return String(+(+v).toPrecision(4)); };
+        var u = units[r.parameter] && units[r.parameter] !== "1" ? " " + units[r.parameter] : "";
+        tip.appendChild(el("div", "explorer__tip-val",
+          r.kind === "limit" ? fmtVal(p) : sh(p.raw) + u));
+        if (r.kind !== "limit") tip.appendChild(el("div", "explorer__tip-rng",
+          p.lo == null ? "no " + st.sig + "σ range published" : st.sig + "σ: " + sh(p.rawLo) + " – " + sh(p.rawHi)));
+        tip.appendChild(el("div", "explorer__tip-rng", "click for the source"));
+        if (r.ordering === "any") tip.appendChild(el("div", "explorer__tip-rng", "quoted for both orderings"));
+        var left = cx * sc + 8, top = cy * sc;
+        tip.style.left = left + "px"; tip.style.top = top + "px";
+        tip.classList.toggle("is-left", cx > W * 0.62);
+        tip.style.opacity = "1";
+        cross.setAttribute("x1", cx); cross.setAttribute("x2", cx);
+        cross.classList.add("is-on");
+        focusGroup(r.group);
+      }
+      function hideTip() { tip.style.opacity = "0"; cross.classList.remove("is-on"); focusGroup(null); }
+
       pts.forEach(function (p) {
         var r = p.row, hollow = r.ordering === "any", limit = r.kind === "limit";
         var cx = X(r.year) + p.dx, cy = Y(p.v), col = "var(--grp-" + r.group + ")";
@@ -451,15 +509,21 @@
           lt.textContent = "<" + num(p.raw) + " (" + levelText(r.level) + ")";
           g.appendChild(lt);
         } else if (p.lo != null) {
-          g.appendChild(sv("line", { x1: 0, x2: 0, y1: Y(p.hi) - cy, y2: Y(p.lo) - cy, style: "stroke:" + col + ";stroke-width:2" }));
-          g.appendChild(sv("line", { x1: -3.5, x2: 3.5, y1: Y(p.hi) - cy, y2: Y(p.hi) - cy, style: "stroke:" + col + ";stroke-width:2" }));
-          g.appendChild(sv("line", { x1: -3.5, x2: 3.5, y1: Y(p.lo) - cy, y2: Y(p.lo) - cy, style: "stroke:" + col + ";stroke-width:2" }));
+          g.appendChild(sv("line", { x1: 0, x2: 0, y1: Y(p.hi) - cy, y2: Y(p.lo) - cy, "class": "explorer__band",
+                                     style: "stroke:" + col }));
+          g.appendChild(sv("line", { x1: 0, x2: 0, y1: Y(p.hi) - cy, y2: Y(p.lo) - cy, style: "stroke:" + col + ";stroke-width:1.6" }));
+          g.appendChild(sv("line", { x1: -4, x2: 4, y1: Y(p.hi) - cy, y2: Y(p.hi) - cy, style: "stroke:" + col + ";stroke-width:1.8;stroke-linecap:round" }));
+          g.appendChild(sv("line", { x1: -4, x2: 4, y1: Y(p.lo) - cy, y2: Y(p.lo) - cy, style: "stroke:" + col + ";stroke-width:1.8;stroke-linecap:round" }));
         }
         g.appendChild(sv("circle", { r: 11, "class": "explorer__ring" }));
         g.appendChild(sv("circle", { r: 14, "class": "explorer__hit" }));
         markerShape(g, r.group, hollow);
+        g.setAttribute("data-g", r.group);
+        g.addEventListener("mouseenter", function () { showTip(p, cx, cy); });
+        g.addEventListener("mouseleave", hideTip);
+        g.addEventListener("blur", hideTip);
         g.addEventListener("click", function () { select(p.idx, pts); });
-        g.addEventListener("focus", function () { select(p.idx, pts); });
+        g.addEventListener("focus", function () { select(p.idx, pts); showTip(p, cx, cy); });
         g.addEventListener("keydown", function (e) {
           if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(p.idx, pts); }
         });

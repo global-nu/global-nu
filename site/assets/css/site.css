@@ -60,9 +60,9 @@
   --io:#c67f28;            /* inverted ordering */
   /* Groups, on the comparison panels: a different job from the orderings
      above, so a different set of tokens. Validated as a categorical trio. */
-  --grp-bari:#1f9fd4;
-  --grp-nufit:#c67f28;
-  --grp-valencia:#b06fc4;
+  --grp-bari:#5ec4ff;
+  --grp-nufit:#2fc48a;
+  --grp-valencia:#ff5a52;
   /* Card rules, tags, section accents — and, since the conference affinity
      chips landed, ONE PAGE WHERE FOUR OF THEM DO ENCODE A VALUE. This comment
      used to read "decoration only … these never encode a value, so telling
@@ -127,9 +127,9 @@
 
   --no:#0b62a4;
   --io:#96590a;
-  --grp-bari:#0b62a4;
-  --grp-nufit:#96590a;
-  --grp-valencia:#5b53b8;
+  --grp-bari:#1463d6;
+  --grp-nufit:#0b8f63;
+  --grp-valencia:#d62828;
   --dec-1:#8a5a0d;
   --dec-2:#0b62a4;
   --dec-3:#b0432c;
@@ -167,9 +167,9 @@
     --text-mute:#4f5664;
     --no:#0b62a4;
     --io:#96590a;
-    --grp-bari:#0b62a4;
-    --grp-nufit:#96590a;
-    --grp-valencia:#5b53b8;
+    --grp-bari:#1463d6;
+    --grp-nufit:#0b8f63;
+    --grp-valencia:#d62828;
   --dec-1:#8a5a0d;
     --dec-2:#0b62a4;
     --dec-3:#b0432c;
