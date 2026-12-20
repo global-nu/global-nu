@@ -12,7 +12,7 @@
    - other hosts (INSPIRE, arXiv, the analytics counter): not touched. */
 "use strict";
 
-var VERSION = "51d63de151";
+var VERSION = "d39a2b6919";
 var PRECACHE = [
     "./",
     "index.html",
@@ -20,7 +20,7 @@ var PRECACHE = [
     "manifest.webmanifest",
     "assets/css/explorer.css?v=ea0ffdb6",
     "assets/css/search.css?v=68b37779",
-    "assets/css/site.css?v=c499972a",
+    "assets/css/site.css?v=c2b23072",
     "assets/js/analysis.js?v=036ed8c4",
     "assets/js/chi2.js?v=fc43978c",
     "assets/js/confilter.js?v=f7bc4f35",
