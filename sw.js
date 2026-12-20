@@ -12,20 +12,20 @@
    - other hosts (INSPIRE, arXiv, the analytics counter): not touched. */
 "use strict";
 
-var VERSION = "d39a2b6919";
+var VERSION = "455f105210";
 var PRECACHE = [
     "./",
     "index.html",
     "offline.html",
     "manifest.webmanifest",
-    "assets/css/explorer.css?v=ea0ffdb6",
+    "assets/css/explorer.css?v=d5ba8efb",
     "assets/css/search.css?v=68b37779",
-    "assets/css/site.css?v=c2b23072",
+    "assets/css/site.css?v=1faace9c",
     "assets/js/analysis.js?v=036ed8c4",
     "assets/js/chi2.js?v=fc43978c",
     "assets/js/confilter.js?v=f7bc4f35",
     "assets/js/confmap.js?v=c8b857a5",
-    "assets/js/explorer.js?v=e4b11167",
+    "assets/js/explorer.js?v=0a14a478",
     "assets/js/figure.js?v=778f8d08",
     "assets/js/map.js?v=b6efba93",
     "assets/js/release-layout.js?v=ab32a80c",
