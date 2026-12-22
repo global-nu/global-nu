@@ -73,8 +73,8 @@
   },
   {
    "path": "profiles/bari2026_1D_SolRea.txt.gz",
-   "bytes": 9513,
-   "sha256": "62eb5eb6d5087bf4d9f5e40b96050a02bcce9bfa28a9979f0890f2d115d23a2a"
+   "bytes": 9051,
+   "sha256": "29dbe57981ee3f12ca32155af77b439bf38cd5a5074347657937c201e5fa94d3"
   },
   {
    "path": "profiles/bari2026_1D_SolRea_JUNO.txt.gz",

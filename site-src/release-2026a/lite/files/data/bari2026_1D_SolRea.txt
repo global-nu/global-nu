@@ -2,7 +2,7 @@
 # BARI GROUP 2026.a -- global neutrino oscillation analysis
 # after the second JUNO data release
 # Data set: SolRea   = Solar + LBrea + SBrea
-#   solar neutrinos (Cl, Ga, Super-Kamiokande, SNO, Borexino), the long-baseline reactors KamLAND, SNO+ and SK-Gd, the short-baseline reactors Daya Bay, RENO and Double Chooz
+#   solar neutrinos (Cl, Ga, Super-Kamiokande, SNO, Borexino), the long-baseline reactors KamLAND, SNO+ and SKrea, the short-baseline reactors Daya Bay, RENO and Double Chooz
 # ==========================================================================
 # Not constrained by this data set, hence not listed: sin2_th23, delta_over_pi.
 #
