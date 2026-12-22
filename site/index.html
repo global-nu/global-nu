@@ -127,7 +127,7 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
 <div class="relpanel__head">
   <p class="kicker">Current results</p>
   <h2 id="cr-h">Bari Release 2026.a</h2>
-  <p class="relpanel__meta"><span class="tag tag--kind">full release</span><span>to appear on arXiv (December 2026)</span></p>
+  <p class="relpanel__meta"><span class="tag tag--kind">full release</span><span><a href="https://arxiv.org/abs/2612.34662" rel="noopener noreferrer" target="_blank">arXiv:2612.34662</a></span></p>
 </div>
 
 <p class="relpanel__note">Best fit, normal ordering (NO); the inverted-ordering (IO) value below each.</p>
@@ -147,11 +147,13 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
   <a class="btn btn--ghost" href="results.html#chi2-6d-sezione">Δχ² explorer, 6D</a>
   <a class="btn btn--ghost" href="results.html#data">Download the Δχ² tables</a>
 </div>
-<template id="cite-current">% Bari Release 2026.a: provisional entry; the arXiv number and the INSPIRE key will be added when the paper is announced.
+<template id="cite-current">% Bari Release 2026.a
 @article{BariRelease2026a,
     author = &quot;Capozzi, Francesco and Lisi, Eligio and Marcone, Francesco and Marrone, Antonio&quot;,
     title = &quot;{Global analysis of neutrino oscillations and mass ordering in the light of JUNO}&quot;,
-    note = &quot;To appear on arXiv (December 2026)&quot;,
+    eprint = &quot;2612.34662&quot;,
+    archivePrefix = &quot;arXiv&quot;,
+    primaryClass = &quot;hep-ph&quot;,
     year = &quot;2026&quot;
 }
 </template>
@@ -196,42 +198,42 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
 <text x="360.6" y="18" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".85">+10%</text>
 <line class="rr__grid" x1="428.2" y1="24" x2="428.2" y2="240" stroke="currentColor" stroke-width="1" opacity=".14" stroke-dasharray="3 5"/>
 <text x="428.2" y="18" text-anchor="middle" font-size="9.5" fill="currentColor" opacity=".85">+20%</text>
-<g class="rr" data-param="dm2" data-ordering="no" data-source="bari-2026a">
+<g class="rr" data-param="dm2" data-ordering="no" data-source="2612.34662">
 <text x="112" y="57" text-anchor="end" font-size="11.5" font-weight="600" fill="currentColor">δm² / 10⁻⁵ eV²</text>
 <line class="s3" x1="272.5" y1="53" x2="312.6" y2="53" stroke="var(--no)" stroke-width="3" stroke-linecap="round" opacity=".28"><title>3σ: 7.239 – 7.681  (−3% / +3%)</title></line>
 <line class="s1" x1="285.8" y1="53" x2="299.6" y2="53" stroke="var(--no)" stroke-width="7" stroke-linecap="round" opacity=".55"><title>1σ: 7.386 – 7.538  (−1% / +1%)</title></line>
 <circle class="best" cx="293.0" cy="53" r="5" fill="var(--no)" stroke="var(--surface)" stroke-width="2" paint-order="stroke"><title>best fit 7.465</title></circle>
 <text x="472" y="57" font-size="11" font-family="var(--mono)" fill="currentColor" opacity=".75">7.465</text>
 </g>
-<g class="rr" data-param="sin2_th12" data-ordering="no" data-source="bari-2026a">
+<g class="rr" data-param="sin2_th12" data-ordering="no" data-source="2612.34662">
 <text x="112" y="91" text-anchor="end" font-size="11.5" font-weight="600" fill="currentColor">sin²θ₁₂ / 10⁻¹</text>
 <line class="s3" x1="257.7" y1="87" x2="330.7" y2="87" stroke="var(--no)" stroke-width="3" stroke-linecap="round" opacity=".28"><title>3σ: 2.888 – 3.217  (−5% / +6%)</title></line>
 <line class="s1" x1="281.0" y1="87" x2="305.6" y2="87" stroke="var(--no)" stroke-width="7" stroke-linecap="round" opacity=".55"><title>1σ: 2.993 – 3.104  (−2% / +2%)</title></line>
 <circle class="best" cx="293.0" cy="87" r="5" fill="var(--no)" stroke="var(--surface)" stroke-width="2" paint-order="stroke"><title>best fit 3.047</title></circle>
 <text x="472" y="91" font-size="11" font-family="var(--mono)" fill="currentColor" opacity=".75">3.047</text>
 </g>
-<g class="rr" data-param="Dm2" data-ordering="no" data-source="bari-2026a">
+<g class="rr" data-param="Dm2" data-ordering="no" data-source="2612.34662">
 <text x="112" y="125" text-anchor="end" font-size="11.5" font-weight="600" fill="currentColor">Δm² / 10⁻³ eV²</text>
 <line class="s3" x1="282.1" y1="121" x2="305.3" y2="121" stroke="var(--no)" stroke-width="3" stroke-linecap="round" opacity=".28"><title>3σ: 2.432 – 2.517  (−2% / +2%)</title></line>
 <line class="s1" x1="289.4" y1="121" x2="296.6" y2="121" stroke="var(--no)" stroke-width="7" stroke-linecap="round" opacity=".55"><title>1σ: 2.459 – 2.485  (−1% / +1%)</title></line>
 <circle class="best" cx="293.0" cy="121" r="5" fill="var(--no)" stroke="var(--surface)" stroke-width="2" paint-order="stroke"><title>best fit 2.472</title></circle>
 <text x="472" y="125" font-size="11" font-family="var(--mono)" fill="currentColor" opacity=".75">2.472</text>
 </g>
-<g class="rr" data-param="sin2_th13" data-ordering="no" data-source="bari-2026a">
+<g class="rr" data-param="sin2_th13" data-ordering="no" data-source="2612.34662">
 <text x="112" y="159" text-anchor="end" font-size="11.5" font-weight="600" fill="currentColor">sin²θ₁₃ / 10⁻²</text>
 <line class="s3" x1="241.5" y1="155" x2="343.6" y2="155" stroke="var(--no)" stroke-width="3" stroke-linecap="round" opacity=".28"><title>3σ: 2.049 – 2.384  (−8% / +7%)</title></line>
 <line class="s1" x1="275.9" y1="155" x2="309.8" y2="155" stroke="var(--no)" stroke-width="7" stroke-linecap="round" opacity=".55"><title>1σ: 2.162 – 2.273  (−3% / +2%)</title></line>
 <circle class="best" cx="293.0" cy="155" r="5" fill="var(--no)" stroke="var(--surface)" stroke-width="2" paint-order="stroke"><title>best fit 2.218</title></circle>
 <text x="472" y="159" font-size="11" font-family="var(--mono)" fill="currentColor" opacity=".75">2.218</text>
 </g>
-<g class="rr" data-param="sin2_th23" data-ordering="no" data-source="bari-2026a">
+<g class="rr" data-param="sin2_th23" data-ordering="no" data-source="2612.34662">
 <text x="112" y="193" text-anchor="end" font-size="11.5" font-weight="600" fill="currentColor">sin²θ₂₃ / 10⁻¹</text>
 <line class="s3" x1="228.4" y1="189" x2="406.9" y2="189" stroke="var(--no)" stroke-width="3" stroke-linecap="round" opacity=".28"><title>3σ: 4.439 – 5.735  (−10% / +17%)</title></line>
 <line class="s1" x1="264.8" y1="189" x2="358.4" y2="189" stroke="var(--no)" stroke-width="7" stroke-linecap="round" opacity=".55"><title>1σ: 4.703 – 5.383  (−4% / +10%)</title></line>
 <circle class="best" cx="293.0" cy="189" r="5" fill="var(--no)" stroke="var(--surface)" stroke-width="2" paint-order="stroke"><title>best fit 4.908</title></circle>
 <text x="472" y="193" font-size="11" font-family="var(--mono)" fill="currentColor" opacity=".75">4.908</text>
 </g>
-<g class="rr" data-param="delta_pi" data-ordering="no" data-source="bari-2026a">
+<g class="rr" data-param="delta_pi" data-ordering="no" data-source="2612.34662">
 <text x="112" y="227" text-anchor="end" font-size="11.5" font-weight="600" fill="currentColor">δ/π</text>
 <line class="s3" x1="124.0" y1="223" x2="462.0" y2="223" stroke="var(--no)" stroke-width="3" stroke-linecap="round" opacity=".28"><title>3σ: 0.790 – 1.951  (−33% / +65%)</title></line>
 <line class="s1" x1="216.6" y1="223" x2="382.5" y2="223" stroke="var(--no)" stroke-width="7" stroke-linecap="round" opacity=".55"><title>1σ: 1.052 – 1.343  (−11% / +13%)</title></line>
@@ -243,7 +245,7 @@ if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)
 <text class="rr__offpct" x="451.0" y="214" text-anchor="end" font-size="9" font-family="var(--mono)" fill="currentColor" opacity=".7">+65%</text>
 </g>
 <text x="124" y="260" font-size="9.5" fill="currentColor" opacity=".82">width = 3σ range as a percentage of the best fit</text>
-<text x="462" y="273" text-anchor="end" font-size="9.5" font-family="var(--mono)" fill="currentColor" opacity=".75">Bari Release 2026.a</text>
+<text x="462" y="273" text-anchor="end" font-size="9.5" font-family="var(--mono)" fill="currentColor" opacity=".75">arXiv:2612.34662</text>
 </svg>
 
 <p class="cap">Best fit with 1σ and 3σ ranges for the current values in the
@@ -285,7 +287,6 @@ orderings are on the <a href="results.html">results page</a>.</p>
 <text x="426.2" y="310" text-anchor="middle" font-size="11" fill="currentColor" opacity=".85">2021</text>
 <text x="575.9" y="310" text-anchor="middle" font-size="11" fill="currentColor" opacity=".85">2025</text>
 <text x="613.3" y="310" text-anchor="middle" font-size="11" fill="currentColor" opacity=".85">2026</text>
-<text x="632.0" y="310" text-anchor="middle" font-size="11" fill="currentColor" opacity=".85"></text>
 <path d="M52.0 185.3 L89.4 185.0 L126.8 185.0 L239.1 191.6 L276.5 192.1 L313.9 194.2 L426.2 193.8 L575.9 193.9 L613.3 228.0 L632.0 242.9" fill="none" stroke="var(--dec-1)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity=".9"/>
 <circle cx="52.0" cy="185.3" r="3.4" fill="var(--dec-1)" stroke="var(--bg)" stroke-width="1.6" paint-order="stroke"><title>δm², 2011: 1σ accuracy 2.6%</title></circle>
 <circle cx="89.4" cy="185.0" r="3.4" fill="var(--dec-1)" stroke="var(--bg)" stroke-width="1.6" paint-order="stroke"><title>δm², 2012: 1σ accuracy 2.6%</title></circle>
@@ -355,7 +356,8 @@ orderings are on the <a href="results.html">results page</a>.</p>
 <text x="658.0" y="246.9" font-size="12" font-weight="600" fill="var(--dec-1)">δm²</text>
 <line x1="638.0" y1="275.0" x2="652.0" y2="275.0" stroke="var(--dec-2)" stroke-width="1" opacity=".45"/>
 <text x="658.0" y="279.0" font-size="12" font-weight="600" fill="var(--dec-2)">Δm²</text>
-<text x="752" y="326" text-anchor="end" font-size="10.5" fill="currentColor" opacity=".8">last point: release 2026.a (Table II of its paper)</text></svg>
+<text x="752" y="326" text-anchor="end" font-size="10.5" fill="currentColor" opacity=".8">last point: release 2026.a (Table II of its paper)</text>
+</svg>
 <p class="cap">Each line is one parameter’s 1σ accuracy in each release — a
 sixth of its 3σ range over its best fit, as in the tables of our papers
 (Table II for release 2026.a). Computed from the same tables the

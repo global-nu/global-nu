@@ -14,7 +14,7 @@
   ],
   "journal": null,
   "doi": null,
-  "arxiv": null
+  "arxiv": "2612.34662"
  },
  "updated_parameters": [
   "dm2",
@@ -53,18 +53,18 @@
  "files": [
   {
    "path": "citation.bib",
-   "bytes": 411,
-   "sha256": "b1c089ce9ea35a3cad6ccc8b471be627585bb2fb5fe18de1751638362ad04d79"
+   "bytes": 347,
+   "sha256": "e0ad8377847b5ef7d4db70aef75ef54b6da7877c787b3478f02e62ae3f61ebe9"
   },
   {
    "path": "parameters.csv",
-   "bytes": 1600,
-   "sha256": "e7b8b29a3c5cac4cc49743ea70ff0e270efa226d31393001b21c2e950c823340"
+   "bytes": 1720,
+   "sha256": "8070d77fdd70f1ea91b67ac108a1f08d112c1ef04e0bf3a521826cff333f2ea0"
   },
   {
    "path": "parameters.json",
-   "bytes": 6203,
-   "sha256": "87485f83b18e1e0b50501125277468faebbd90e61820cfd5bf81cd13d6c98b3f"
+   "bytes": 6299,
+   "sha256": "07bfb914c240eff20dab118070f5fd99546667a1115781b2ec0ad632b527b369"
   },
   {
    "path": "profiles/bari2026_1D_ALL.txt.gz",
@@ -93,8 +93,8 @@
   },
   {
    "path": "release-notes.md",
-   "bytes": 577,
-   "sha256": "7604a7ccca8f8f6f2ea82068530967e6628bb602b4f1311b9fe31e5fe8e31c8c"
+   "bytes": 559,
+   "sha256": "d63172fbfe0bf1234e07d91b31dcd2ea41e3b3a02f5ba101288718081ebd1441"
   },
   {
    "path": "schema.json",

@@ -10,13 +10,13 @@
 <entry>
 <id>https://global-nu.org/releases/2026.a</id>
 <title>Bari Release 2026.a — Global analysis of neutrino oscillations and mass ordering in the light of JUNO</title>
-<link rel="alternate" href="https://global-nu.org/results.html"/>
+<link rel="alternate" href="https://arxiv.org/abs/2612.34662"/>
 <updated>2026-12-19T00:00:00Z</updated>
 <author><name>F. Capozzi</name></author>
 <author><name>E. Lisi</name></author>
 <author><name>F. Marcone</name></author>
 <author><name>A. Marrone</name></author>
-<summary type="text">Bari Release 2026.a (full release). Global analysis of neutrino oscillations and mass ordering in the light of JUNO, to appear on arXiv (December 2026). Parameters: δm², sin²θ₁₂, Δm², sin²θ₁₃, sin²θ₂₃, δ/π. Normal ordering favoured at 3.9σ</summary>
+<summary type="text">Bari Release 2026.a (full release). Global analysis of neutrino oscillations and mass ordering in the light of JUNO, arXiv:2612.34662. Parameters: δm², sin²θ₁₂, Δm², sin²θ₁₃, sin²θ₂₃, δ/π. Normal ordering favoured at 3.9σ</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/releases/bari-2026-12</id>
