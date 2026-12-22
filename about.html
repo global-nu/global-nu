@@ -31,7 +31,7 @@
 <link rel="alternate" type="application/atom+xml" title="global-nu news (AI-generated summaries)" href="data/feeds/news.atom">
 <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/archivo-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=70beb628">
+<link rel="stylesheet" href="assets/css/site.css?v=c595d014">
 <script>
 /* Apply the saved theme before the first paint. Inline and blocking on
    purpose: a deferred script runs after the page is drawn, and a reader who
@@ -218,15 +218,28 @@ di Bari.</p>
 </div>
 <div class="prose">
 <h2>How this site is built</h2>
-<p>Static pages, no server-side code, no cookies. Every font, stylesheet and
-script — including the counter's — is served from this domain: no page loads
-anything from a third-party host. The literature <a href="search.html">search</a> runs
+<p>Static pages, no server-side code. Every font, stylesheet and script needed to
+read them is served from this domain. The literature <a href="search.html">search</a> runs
 entirely in your browser: what you type goes directly from you to the
 databases, and never to this site.</p>
+<h2 id="privacy">Privacy and cookies</h2>
 <p>Visits and downloads are counted with GoatCounter, without cookies and without
-tracking individuals. That is the one request a page makes off this domain: one
-counting request per pageview, and one with the file's name when you download a
-file, to <code>global-nu.goatcounter.com</code>.</p>
+tracking individuals: one counting request per pageview, and one with the
+file's name when you download a file, to <code>global-nu.goatcounter.com</code>.</p>
+<p>If you accept the cookie notice, and only then, the pages also load Google
+Analytics, which tells us how many people use the site, from which countries,
+and which pages they read. It sets two cookies, <code>_ga</code> and
+<code>_ga_P7FR0VKTZ6</code>, which last up to six months, and sends Google the
+address and title of the page, the site you came from, the links and files you
+open, and technical data about your browser and connection. Google may process
+these data outside the European Union. Advertising features are switched off.
+Google explains its side in its
+<a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer" target="_blank">privacy
+information</a>.</p>
+<p>Your choice is remembered in your browser for six months. To change it, use
+“Cookie settings” at the bottom of any page: rejecting stops Google Analytics
+and deletes its cookies. The site works the same either way. For questions, or
+to exercise your data protection rights, write to the address above.</p>
 <h2 id="licence">Licensing</h2>
 <p>Not one licence for everything. The parameter register and the data files it
 is exported to are published under
@@ -305,6 +318,7 @@ photograph stays CC BY-SA.</p>
 <script src="assets/js/figure.js?v=778f8d08" defer></script>
 
 <script data-goatcounter="https://global-nu.goatcounter.com/count" async src="assets/vendor/goatcounter/count.js?v=185aa0b9"></script>
+<script defer src="assets/js/analytics.js?v=97ede232" data-ga="G-P7FR0VKTZ6" data-path="/" data-host="global-nu.org" data-about="about.html#privacy"></script>
 
 </body>
 </html>
