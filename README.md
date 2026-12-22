@@ -8,8 +8,9 @@ A static site: HTML, CSS and a little JavaScript, built by `build.py` from
 every script — including GoatCounter's `count.js`, vendored under
 `site-src/assets/vendor/` — are served from the site itself. One request does
 leave it: GoatCounter's counter sends a single cookieless pageview to
-`global-nu.goatcounter.com`. That is the analytics, and it is the only
-outbound request a page makes.
+`global-nu.goatcounter.com`, and one event named after the file when a reader
+downloads one. That is the analytics, and it is the only outbound request a
+page makes.
 
 ## What is here
 

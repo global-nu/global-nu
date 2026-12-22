@@ -152,10 +152,10 @@ anything from a third-party host. The literature [search](search.html) runs
 entirely in your browser: what you type goes directly from you to the
 databases, and never to this site.
 
-Visits are counted with GoatCounter, which records a pageview without cookies
-and without tracking individuals. That is the one request a page makes off this
-domain: one counting request per pageview, to
-<code>global-nu.goatcounter.com</code>.
+Visits and downloads are counted with GoatCounter, without cookies and without
+tracking individuals. That is the one request a page makes off this domain: one
+counting request per pageview, and one with the file's name when you download a
+file, to <code>global-nu.goatcounter.com</code>.
 
 ## Licensing {: #licence }
 

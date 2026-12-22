@@ -739,8 +739,8 @@ def build_pages(cfg: dict, with_drafts: bool = False) -> tuple[list[str], list[s
     # from nothing else.
     #
     # What remains, and cannot be removed without removing the analytics, is
-    # the counting request itself: one image request per pageview to
-    # <code>.goatcounter.com. Say that plainly wherever the site describes
+    # the counting request itself: one request per pageview, and one
+    # per file download (see the end of site.js), to <code>.goatcounter.com. Say that plainly wherever the site describes
     # itself; do not write "no runtime request to anything".
     gc_code = (cfg.get("goatcounter") or "").strip()
     analytics_tpl = (
