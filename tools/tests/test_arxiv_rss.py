@@ -39,6 +39,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
 from tools.news import cache, fetch_arxiv                       # noqa: E402
+from tools.news.common import detex                             # noqa: E402
 from tools.news import common                                   # noqa: E402
 
 problems: list[str] = []
@@ -291,6 +292,20 @@ check("an unknown LaTeX command is left alone rather than guessed at — a "
       "visible oddity beats a plausible wrong name",
       fetch_arxiv._delatex(r"A. \textbf Name") == r"A. \textbf Name",
       fetch_arxiv._delatex(r"A. \textbf Name"))
+
+_entry = fetch_arxiv.ET.fromstring(
+    '<entry xmlns="http://www.w3.org/2005/Atom">'
+    + "".join(f"<author><name>{n}</name></author>" for n in
+              ("The Super-Kamiokande Collaboration", ":", "Y. Wu", "K. Abe", "C. Bronner"))
+    + "</entry>")
+check('the bare ":" arXiv lists after a collaboration is not printed as an author',
+      fetch_arxiv._authors(_entry)
+      == "The Super-Kamiokande Collaboration, Y. Wu, K. Abe et al.",
+      fetch_arxiv._authors(_entry))
+check("inline maths written \\\\(...\\\\) in a title loses its delimiters, as $...$ does",
+      detex(r"an \(A_4\) model with maximal \(\theta_{23}\)")
+      == "an A₄ model with maximal θ₂₃",
+      detex(r"an \(A_4\) model with maximal \(\theta_{23}\)"))
 
 check("the records are ordered by score, highest first",
       [r["extra"]["score"] for r in recs]

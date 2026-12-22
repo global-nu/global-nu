@@ -128,8 +128,25 @@ def _editions_apart(a: dict, b: dict) -> bool:
     return abs((da - db).days) > 180
 
 
+# Titles a source serves already broken: U+FFFD where a letter was lost before
+# the text reached us. Only the exact damaged string is repaired, never guessed
+# at; delete an entry once the source is fixed.
+TITLE_REPAIRS = {
+    # agenda.infn.it (La Thuile 2027), and Neutrino Unbound after it.
+    "Vall\ufffde d'Aoste": "Vall\u00e9e d'Aoste",
+}
+
+
+def repair_title(title: str) -> str:
+    for bad, good in TITLE_REPAIRS.items():
+        title = title.replace(bad, good)
+    return title
+
+
 def merge(groups: list[list[dict]], log: logging.Logger) -> list[dict]:
     """Merge several sources' conference records into one list."""
+    groups = [[{**r, "title": repair_title(r.get("title", ""))} for r in g]
+              for g in groups]
     out: list[dict] = []
     by_key: dict[str, int] = {}
     merged = 0

@@ -90,6 +90,9 @@ colibri5 = rec("5th Astro-COLIBRI", "https://www.multimessenger-astrophysics.com
                "Paris-Saclay", "FR", "2026-10-12", "2026-10-16", "inspire")
 colibri6 = rec("6th Astro-COLIBRI", "https://multimessenger-astrophysics.com/",
                "Paris-Saclay", "FR", "2027-10-04", "2027-10-08", "inspire")
+broken = dict(other, title="Les Rencontres de Physique de La Vall\ufffde d'Aoste")
+check("a title served with a lost letter is repaired",
+      conf.merge([[broken]], _Log())[0]["title"].endswith("La Vall\u00e9e d'Aoste"))
 editions = conf.merge([[colibri6, colibri5]], _Log())
 check("two editions a year apart on one URL stay two entries",
       sorted(m["title"] for m in editions) == ["5th Astro-COLIBRI", "6th Astro-COLIBRI"],

@@ -684,8 +684,11 @@ def release_table(D: dict, rid: str) -> str:
            'rounded further. Δm² is <strong>signed</strong>, so the inverted-ordering rows read '
            'negative: the paper prints |Δm²|.')
     if later:
+        where = cur_anchor(D)
         cap += (' <strong>†</strong> superseded by a later release: see '
-                f'<a href="{cur_anchor(D)}">current values</a> at the top of this page.')
+                f'<a href="{where}">current values</a> '
+                + ('at the top of this page.' if where.startswith('#')
+                   else 'on the results page.'))
     tid = {"bari-2025": "release-2025"}.get(rid, f"release-{rid.removeprefix('bari-')}")
     return full_table(D, rid_for, tid, cap, from_col=False, superseded=later)
 
@@ -964,10 +967,12 @@ def data_main(D: dict) -> str:
 
 
 def data_releases(D: dict) -> str:
+    """The releases before the current one (the "Earlier releases" list)."""
     items = []
+    current = sources_of(D) if not mixed(D) else []
     for rid in reversed(D["order"]):
         rel = D["rels"][rid]
-        if rel.get("draft"):
+        if rel.get("draft") or rid in current:
             continue
         arx = (f' · <a href="https://arxiv.org/abs/{esc(rel["arxiv"])}">arXiv:{esc(rel["arxiv"])}</a>'
                if rel.get("arxiv") and rel.get("doi") else "")

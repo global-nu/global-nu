@@ -62,6 +62,11 @@ REL_TICKS = (-20, -10, 0, 10, 20)
 SPARK_SLUG = {"Dm2": "Dm2-abs"}
 
 
+# The release drawn by ranges.svg: the March 2025 full release, whose section
+# of earlier-releases.html is the only place that includes the figure.
+RANGES_RELEASE = "2503.07752"
+
+
 def load() -> tuple[dict, list[dict]]:
     doc = yaml.safe_load(DATA.read_text(encoding="utf-8"))
     bari = sorted((r for r in doc["releases"] if r["group"] == "bari"),
@@ -257,7 +262,11 @@ def unit_suffix(unit: str | None) -> str:
 
 
 def ranges_svg(meta: dict, bari: list[dict]) -> str:
-    rel = next(r for r in bari if r.get("current"))
+    # One named release, not whichever is flagged `current`: the figure sits
+    # under that release's own Table I on the earlier-releases page. When the
+    # flag moved to 2026.a, the figure silently showed the 2026.a values under
+    # a caption describing the 2025 table.
+    rel = next(r for r in bari if str(r.get("arxiv")) == RANGES_RELEASE)
     rows = []
     for pname in PARAMS:
         byo = (rel.get("values") or {}).get(pname) or {}
@@ -289,7 +298,7 @@ def ranges_svg(meta: dict, bari: list[dict]) -> str:
 
     body = "\n".join(out)
     return (f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Best fit with 1σ and 3σ '
-            'ranges for each oscillation parameter of the current release, each row '
+            'ranges for each oscillation parameter of the March 2025 release, each row '
             'labelled with the parameter and the units its values are given in. All '
             'rows share one horizontal scale, measured in percent of each row\'s own '
             'best fit, so the width of a row is how well that parameter is known: the '

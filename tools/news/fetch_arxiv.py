@@ -61,10 +61,19 @@ TITLE_WEIGHT = 3
 ABSTRACT_WEIGHT = 1
 
 
+def _is_name(text: str) -> bool:
+    """False for the bare ":" arXiv lists as an author after a collaboration.
+
+    "The Super-Kamiokande Collaboration: Y. Wu, ..." is split by arXiv into
+    the collaboration, ":" and the people.
+    """
+    return any(c.isalpha() for c in text)
+
+
 def _authors(entry: ET.Element, limit: int = 3) -> str:
     names = [clean_text(a.findtext(f"{ATOM}name"))
              for a in entry.findall(f"{ATOM}author")]
-    names = [n for n in names if n]
+    names = [n for n in names if _is_name(n)]
     if not names:
         return ""
     if len(names) <= limit:
@@ -345,9 +354,8 @@ def _from_rss(conf: dict, log: logging.Logger, errors: list[str]) -> list[dict]:
                 continue
             cats = [c.text.strip() for c in item.findall("category") if c.text]
             authors = _delatex(clean_text(item.findtext(f"{DC_NS}creator")))
-            names = [n.strip() for n in authors.split(",") if n.strip()]
-            if len(names) > 3:
-                authors = ", ".join(names[:3]) + " et al."
+            names = [n.strip() for n in authors.split(",") if _is_name(n)]
+            authors = ", ".join(names[:3]) + (" et al." if len(names) > 3 else "")
             day = _rss_day(item, channel_day)
             by_id[aid] = (pts, _make(aid, title, summary, authors, day, cats,
                                      pts, hits, "rss", dates={"announced": day}))

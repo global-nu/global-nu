@@ -114,6 +114,21 @@ check("a record starting today's bar left edge aligns with the TODAY line",
       and abs(float(bar_x) - float(today_x.group(1))) < 0.15,
       f"bar x={bar_x}, TODAY line x={today_x and today_x.group(1)}")
 
+# Meetings share a row when their bars and labels do not touch, and never
+# otherwise: one row each made a figure four times the map's height.
+apart = rec("Far Ahead", "2027-03-01", "2027-03-05")
+near = rec("Also Starts Today", "2026-08-14", "2026-08-16")
+ys = [re.search(r'y="([\d.]+)"', r).group(1)
+      for r in rects(figures.conference_timeline([starts_today, near, apart], [], today=TODAY))]
+check("meetings that overlap get rows of their own; one months later shares",
+      len(ys) == 3 and ys[0] != ys[1] and ys[2] == ys[0], ys)
+ext = [(0, 50), (10, 60), (61, 90), (100, 120), (0, 5)]
+lanes = figures._pack(ext)
+check("no two extents packed in the same row overlap",
+      all(b1 <= a2 or b2 <= a1
+          for i, (a1, b1) in enumerate(ext) for j, (a2, b2) in enumerate(ext)
+          if i < j and lanes[i] == lanes[j]), lanes)
+
 # A record that ended yesterday (closing < today) is drawn muted, not as
 # "ahead" — this is what `recent` records look like once they reach the
 # figure via render.conferences()'s split.

@@ -224,6 +224,41 @@ def _spread(entries: list[tuple[dict, _dt.date, _dt.date]], limit: int,
     return [entries[i] for i in sorted(picked[:limit])]
 
 
+def _label(c: dict, x1: float, w: float, width: float
+           ) -> tuple[str, str, str, float, tuple[float, float]]:
+    """Name, place, text anchor, text x and the horizontal extent of the bar
+    together with its label."""
+    name = _short(c, 30)
+    place = _trim(c.get("extra", {}).get("place", ""), 24)
+    room = _text_w(name, 10.5) + (_text_w(place, 9) + 6 if place else 0)
+    if x1 + w + 8 + room <= width:
+        return name, place, "start", x1 + w + 8, (x1, x1 + w + 8 + room)
+    # No room to the right (a meeting at the very end of the span): the label
+    # reads back towards the bar instead of off the edge.
+    return name, place, "end", x1 - 8, (x1 - 8 - room, x1 + w)
+
+
+def _pack(extents: list[tuple[float, float]], gap: float = 14) -> list[int]:
+    """A row for each extent: the first one where it overlaps nothing.
+
+    One row per meeting made a figure as tall as the list is long, and left
+    most of every screenful empty: the bars run down a diagonal. Meetings
+    months apart can share a row.
+    """
+    rows: list[list[tuple[float, float]]] = []
+    out = []
+    for a, b in extents:
+        for i, row in enumerate(rows):
+            if all(b + gap <= lo or a >= hi + gap for lo, hi in row):
+                break
+        else:
+            i = len(rows)
+            rows.append([])
+        rows[i].append((a, b))
+        out.append(i)
+    return out
+
+
 def conference_timeline(upcoming: list[dict], recent: list[dict],
                         today: _dt.date | None = None,
                         max_rows: int = 14,
@@ -290,10 +325,16 @@ def conference_timeline(upcoming: list[dict], recent: list[dict],
     # figure now, it does not shrink the bars already drawn.
     per_day = VIEW / max((_plus_months(today, MONTHS_VISIBLE) - today).days, 1)
     width = round((hi - lo).days * per_day)
-    height = PAD_TOP + ROW * len(entries) + PAD_BOTTOM
 
     def x_of(d: _dt.date) -> float:
         return (d - lo).days * per_day
+
+    # A one-day meeting still needs a mark, hence the 4 units.
+    spans = [(x_of(s), max(x_of(e) - x_of(s), 4.0)) for _, s, e in entries]
+    labels = [_label(c, x1, w, width)
+              for (c, _s, _e2), (x1, w) in zip(entries, spans)]
+    rows = _pack([lab[4] for lab in labels])
+    height = PAD_TOP + ROW * (max(rows) + 1) + PAD_BOTTOM
 
     parts = [
         # The width/height attributes ARE the size this figure renders at: the
@@ -354,7 +395,7 @@ def conference_timeline(upcoming: list[dict], recent: list[dict],
         f'font-family:var(--display,sans-serif)">TODAY</text>')
 
     for i, (c, start, end) in enumerate(entries):
-        y = PAD_TOP + i * ROW
+        y = PAD_TOP + rows[i] * ROW
         extra = c.get("extra", {})
         ahead = bool(extra.get("upcoming"))
         running = bool(extra.get("in_progress"))
@@ -366,8 +407,7 @@ def conference_timeline(upcoming: list[dict], recent: list[dict],
         aff = extra.get("affinity") or {}
         tier = aff.get("tier") or "unknown"
         colour = affinity.TIER_COLOUR.get(tier, affinity.TIER_COLOUR["unknown"])
-        x1, x2 = x_of(start), x_of(end)
-        w = max(x2 - x1, 4.0)          # a one-day meeting still needs a mark
+        x1, w = spans[i]
         opacity = "1" if ahead else ".55"
         ring = ";stroke:var(--text);stroke-width:2" if running else ""
         # The tooltip names the tier and the signal that decided it: the
@@ -393,15 +433,7 @@ def conference_timeline(upcoming: list[dict], recent: list[dict],
         # names anyway: at 122 units it clipped "CZ+SK HEP Workshop" to
         # "Z+SK HEP Workshop". Beside the bar there is as much room as the
         # calendar leaves.
-        name = _short(c, 30)
-        place = _trim(extra.get("place", ""), 24)
-        room = _text_w(name, 10.5) + (_text_w(place, 9) + 6 if place else 0)
-        if x1 + w + 8 + room <= width:
-            anchor, text_x = "start", x1 + w + 8
-        else:
-            # No room to the right (a meeting at the very end of the span):
-            # the label reads back towards the bar instead of off the edge.
-            anchor, text_x = "end", x1 - 8
+        name, place, anchor, text_x, _extent = labels[i]
         label = (f'<tspan style="fill:var(--text-soft);font-size:10.5px">'
                  f'{_e(name)}</tspan>')
         if place:

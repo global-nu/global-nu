@@ -1118,8 +1118,7 @@ level. Only ρ is dropped, because no group publishes it. The exported register
 records which treatment produced each interval in its
 <code>interval_method</code> column: <code>propagated</code> today,
 <code>propagated_rho</code> for any release that can supply ρ.</p>
-<p class="small muted">NuFit prints δ<sub>CP</sub> in degrees only, so it does
-not appear on the δ/π panel. Where a fit has two quasi-degenerate θ₂₃ minima,
+<p class="small muted">Where a fit has two quasi-degenerate θ₂₃ minima,
 the marker is the first one quoted and the 3σ range spans both.</p>
 </div>
 

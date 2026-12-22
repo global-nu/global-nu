@@ -42,7 +42,9 @@ def check(label: str, ok: bool, detail: str = "") -> None:
 
 
 meta, bari = make_figures.load()
-rel = next(r for r in bari if r.get("current"))
+# ranges.svg illustrates the March 2025 table on earlier-releases.html, so it
+# must keep drawing that release after `current` has moved on.
+rel_2025 = next(r for r in bari if str(r.get("arxiv")) == "2503.07752")
 LIM = make_figures.REL_LIMIT
 
 # The attributes after data-ordering are captured too: a row says which paper
@@ -70,7 +72,8 @@ def source_of(pname: str) -> dict:
                 if ((r.get("values") or {}).get(pname)))
 
 
-def audit(name: str, svg: str, expect_rows: int, resolve=None) -> None:
+def audit(name: str, svg: str, expect_rows: int, resolve=None,
+          release: dict | None = None) -> None:
     """Every structural guarantee, asked of one figure.
 
     `resolve` says which release each row's numbers must match — a figure of
@@ -91,7 +94,7 @@ def audit(name: str, svg: str, expect_rows: int, resolve=None) -> None:
 
     wanted, drawn = {}, {}
     for pname, ordering, attrs, body in rows:
-        src = resolve(pname) if resolve else rel
+        src = resolve(pname) if resolve else release
         e = ((src.get("values") or {}).get(pname) or {}).get(ordering)
         if resolve:
             check(f"{name}: {pname} says which paper it came from, and it is "
@@ -161,11 +164,12 @@ audit("hero", make_figures.hero_ranges_svg(meta, bari), hero_rows,
 
 print()
 
-# The results page: every ordering the release publishes.
+# The earlier-releases page: every ordering the March 2025 release publishes.
 full_rows = sum(1 for p in make_figures.PARAMS
                 for o in ("no", "io", "any")
-                if ((rel.get("values") or {}).get(p) or {}).get(o, {}).get("s3"))
-audit("results", make_figures.ranges_svg(meta, bari), full_rows)
+                if ((rel_2025.get("values") or {}).get(p) or {}).get(o, {}).get("s3"))
+audit("2025 table", make_figures.ranges_svg(meta, bari), full_rows,
+      release=rel_2025)
 
 # One row clipping is what exercises the off-scale path at all; if a future
 # release brings every parameter inside the axis, that path stops being
@@ -175,7 +179,7 @@ check("at least one row in the register runs off the axis, exercising the markin
       any(max(abs((v - e["best"]) / e["best"] * 100.0) for v in e["s3"]) > LIM
           for p in make_figures.PARAMS
           for o in ("no", "io", "any")
-          if (e := ((rel.get("values") or {}).get(p) or {}).get(o)) and e.get("s3")),
+          if (e := ((rel_2025.get("values") or {}).get(p) or {}).get(o)) and e.get("s3")),
       "no row exceeds the limit — the off-scale drawing is untested by real data")
 
 print(f"\n{checks - len(problems)}/{checks} checks passed")

@@ -110,8 +110,10 @@ language model from fetched records, and every citation in them is checked
 against those records before the page is written. All three may contain
 errors, and none is a substitute for the sources it links to.</p>
 <p>The <a href="results.html">results</a> and the
-<a href="history.html">parameter history</a> are not automated: every number
-there is transcribed from a published table by hand.</p>
+<a href="history.html">parameter history</a> are not part of that job. The
+numbers of the current release are read from the output of the analysis; those
+of the earlier releases and of the other groups are transcribed from the
+published tables and checked against the papers.</p>
 </div>
 
 </div>

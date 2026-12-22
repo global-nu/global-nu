@@ -309,6 +309,8 @@ def detex(text: str | None) -> str:
     """
     if not text:
         return ""
+    # "\(...\)" delimits inline maths exactly as "$...$" does.
+    text = text.replace(r"\(", "").replace(r"\)", "")
     out = _BAR_RE.sub(lambda m: m.group(1) + _COMBINING_MACRON, text)
     for cmd, char in _TEX_LITERAL.items():
         out = re.sub(re.escape(cmd) + r"(?![a-zA-Z])\s*", char, out)

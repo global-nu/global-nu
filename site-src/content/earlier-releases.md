@@ -193,8 +193,9 @@ under a prior on θ₁₂. SNO+ is nevertheless expected to surpass the present
 <p>δm² and sin²θ₁₂ were revised by the
 <a href="#nu2026">2026 (1,&nbsp;2)-sector update</a>, which adds the
 first JUNO results and the latest SNO+ data to this analysis. It quotes no new
-values for Δm², sin²θ₁₃, sin²θ₂₃ or δ, which stand as in the table above.
-Both releases are on the <a href="history.html">parameter history</a>, with the
+values for Δm², sin²θ₁₃, sin²θ₂₃ or δ, which it leaves as in the table above.
+All six parameters have since been updated by <a href="results.html">release
+2026.a</a>. All releases are on the <a href="history.html">parameter history</a>, with the
 table each number was transcribed from.</p>
 </div>
 
