@@ -146,32 +146,16 @@ Write to <a href="mailto:antonio.marrone@ba.infn.it">antonio.marrone@ba.infn.it<
 
 ## How this site is built
 
-Static pages, no server-side code. Every font, stylesheet and script needed to
-read them is served from this domain. The literature [search](search.html) runs
+Static pages, no server-side code, no cookies. Every font, stylesheet and
+script — including the counter's — is served from this domain: no page loads
+anything from a third-party host. The literature [search](search.html) runs
 entirely in your browser: what you type goes directly from you to the
 databases, and never to this site.
 
-## Privacy and cookies {: #privacy }
-
 Visits and downloads are counted with GoatCounter, without cookies and without
-tracking individuals: one counting request per pageview, and one with the
-file's name when you download a file, to <code>global-nu.goatcounter.com</code>.
-
-If you accept the cookie notice, and only then, the pages also load Google
-Analytics, which tells us how many people use the site, from which countries,
-and which pages they read. It sets two cookies, <code>_ga</code> and
-<code>_ga_P7FR0VKTZ6</code>, which last up to six months, and sends Google the
-address and title of the page, the site you came from, the links and files you
-open, and technical data about your browser and connection. Google may process
-these data outside the European Union. Advertising features are switched off.
-Google explains its side in its
-<a href="https://policies.google.com/technologies/partner-sites">privacy
-information</a>.
-
-Your choice is remembered in your browser for six months. To change it, use
-“Cookie settings” at the bottom of any page: rejecting stops Google Analytics
-and deletes its cookies. The site works the same either way. For questions, or
-to exercise your data protection rights, write to the address above.
+tracking individuals. That is the one request a page makes off this domain: one
+counting request per pageview, and one with the file's name when you download a
+file, to <code>global-nu.goatcounter.com</code>.
 
 ## Licensing {: #licence }
 
