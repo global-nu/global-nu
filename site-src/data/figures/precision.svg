@@ -20,7 +20,6 @@
 <text x="426.2" y="310" text-anchor="middle" font-size="11" fill="currentColor" opacity=".85">2021</text>
 <text x="575.9" y="310" text-anchor="middle" font-size="11" fill="currentColor" opacity=".85">2025</text>
 <text x="613.3" y="310" text-anchor="middle" font-size="11" fill="currentColor" opacity=".85">2026</text>
-<text x="632.0" y="310" text-anchor="middle" font-size="11" fill="currentColor" opacity=".85"></text>
 <path d="M52.0 185.3 L89.4 185.0 L126.8 185.0 L239.1 191.6 L276.5 192.1 L313.9 194.2 L426.2 193.8 L575.9 193.9 L613.3 228.0 L632.0 242.9" fill="none" stroke="var(--dec-1)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity=".9"/>
 <circle cx="52.0" cy="185.3" r="3.4" fill="var(--dec-1)" stroke="var(--bg)" stroke-width="1.6" paint-order="stroke"><title>δm², 2011: 1σ accuracy 2.6%</title></circle>
 <circle cx="89.4" cy="185.0" r="3.4" fill="var(--dec-1)" stroke="var(--bg)" stroke-width="1.6" paint-order="stroke"><title>δm², 2012: 1σ accuracy 2.6%</title></circle>
@@ -90,4 +89,5 @@
 <text x="658.0" y="246.9" font-size="12" font-weight="600" fill="var(--dec-1)">δm²</text>
 <line x1="638.0" y1="275.0" x2="652.0" y2="275.0" stroke="var(--dec-2)" stroke-width="1" opacity=".45"/>
 <text x="658.0" y="279.0" font-size="12" font-weight="600" fill="var(--dec-2)">Δm²</text>
-<text x="752" y="326" text-anchor="end" font-size="10.5" fill="currentColor" opacity=".8">last point: release 2026.a (Table II of its paper)</text></svg>
+<text x="752" y="326" text-anchor="end" font-size="10.5" fill="currentColor" opacity=".8">last point: release 2026.a (Table II of its paper)</text>
+</svg>

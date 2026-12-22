@@ -60,7 +60,7 @@ FIELDS = ["group", "year", "arxiv", "journal", "table", "parameter", "ordering",
           "s3_lo_as_published", "s3_hi_as_published",
           "s1_lo_our_convention", "s1_hi_our_convention",
           "s3_lo_our_convention", "s3_hi_our_convention",
-          "interval_method"]
+          "interval_method", "year_label"]
 
 # The field documentation, kept here beside FIELDS so the published table and
 # the exported columns cannot drift apart — it used to live as hand-written
@@ -125,6 +125,8 @@ FIELD_DOCS = [
                         "&delta;), exact. The formula "
                         "is on the parameter-history page. Empty for a "
                         "<code>limit</code> row"),
+    ("year_label", "How this page names the release: its year, or its own name "
+                   "where a group has two in one year (<code>2026.a</code>)"),
 ]
 
 assert [name for name, _ in FIELD_DOCS] == FIELDS, (
@@ -244,6 +246,7 @@ def build_rows(doc: dict) -> list[dict]:
                     **_intervals(rel, ordering, entry,
                                  pname in ("Dm2_3l", "abs_Dm2_31"),
                                  pname == "delta_deg"),
+                    "year_label": history.year_label(rel),
                 })
     return rows
 
@@ -269,7 +272,7 @@ def main() -> None:
             writer.writerow(out)
 
     n_limits = sum(1 for r in rows if r["kind"] == "limit")
-    n_releases = len({(r["group"], r["year"]) for r in rows})
+    n_releases = len({(r["group"], r["year_label"]) for r in rows})
     print(f"wrote {json_path.relative_to(ROOT)} and {csv_path.relative_to(ROOT)}: "
           f"{len(rows)} rows ({n_limits} limits) across {n_releases} releases")
 

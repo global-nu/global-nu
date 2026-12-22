@@ -73,8 +73,7 @@ with the correlations intact. That combination is what this site publishes.
 <div class="callout" id="cite">
 <h4>How to cite</h4>
 <p>If you use the numbers or the files of Bari Release 2026.a, please cite
-its paper, @@arxiv-2026a@@. Until the paper is announced the entry is
-provisional:</p>
+its paper, @@arxiv-2026a@@:</p>
 <pre style="overflow-x:auto;font-family:var(--mono);font-size:.78rem;line-height:1.5;margin:.6rem 0 0"><code>@@bibtex-2026a@@</code></pre>
 <p>For the numbers of an earlier release, cite the paper they come from; for
 the 2025 full release:</p>

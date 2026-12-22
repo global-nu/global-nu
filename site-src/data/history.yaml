@@ -247,7 +247,6 @@ releases:
     convention: "Dm2 = m3^2 - (m1^2 + m2^2)/2"
     table: "Table I"
     chi2_io_minus_no: 5.0
-    current: true
     values:
       dm2:       {"any": {best: 7.37, s1: [7.21, 7.52], s3: [6.93, 7.93]}}
       sin2_th12: {"any": {best: 3.03, s1: [2.91, 3.17], s3: [2.64, 3.45]}}
@@ -279,6 +278,43 @@ releases:
     values:
       dm2:       {"any": {best: 7.48,  s1: [7.39, 7.58],   s3: [7.21, 7.78]}}
       sin2_th12: {"any": {best: 3.085, s1: [3.010, 3.156], s3: [2.866, 3.303]}}
+
+  - group: bari
+    year: 2026
+    # Second Bari entry of 2026: its name, and where the panels draw it so that
+    # it does not cover the (1,2)-sector update above.
+    label: "2026.a"
+    plot_year: 2026.5
+    arxiv: "2612.34662"
+    journal: "arXiv:2612.34662 [hep-ph]"
+    title: "Global analysis of neutrino oscillations and mass ordering in the light of JUNO"
+    convention: "Dm2 = m3^2 - (m1^2 + m2^2)/2"
+    table: "Table II"
+    note: >-
+      Bari Release 2026.a, all data (SolRea + JUNO + ACdis + ACapp + Atmos);
+      normal ordering favoured at 3.9σ. chi2_io_minus_no is the paper's printed
+      value (Sec. V); the release files give 15.34.
+    chi2_io_minus_no: 15.3
+    current: true
+    values:
+      dm2:
+        "no": {best: 7.465, s1: [7.386, 7.538], s3: [7.239, 7.681]}
+        "io": {best: 7.439, s1: [7.364, 7.516], s3: [7.218, 7.662]}
+      sin2_th12:
+        "no": {best: 3.047, s1: [2.993, 3.104], s3: [2.888, 3.217]}
+        "io": {best: 3.036, s1: [2.981, 3.092], s3: [2.876, 3.208]}
+      Dm2:
+        "no": {best: 2.472, s1: [2.459, 2.485], s3: [2.432, 2.517]}
+        "io": {best: 2.481, s1: [2.465, 2.497], s3: [2.429, 2.529]}
+      sin2_th13:
+        "no": {best: 2.218, s1: [2.162, 2.273], s3: [2.049, 2.384]}
+        "io": {best: 2.228, s1: [2.173, 2.283], s3: [2.063, 2.393]}
+      sin2_th23:
+        "no": {best: 4.908, s1: [4.703, 5.383], s3: [4.439, 5.735]}
+        "io": {best: 5.446, s1: [5.188, 5.592], s3: [4.408, 5.819]}
+      delta_pi:
+        "no": {best: 1.186, s1: [1.052, 1.343], s3: [0.790, 1.951]}
+        "io": {best: 1.517, s1: [1.399, 1.632], s3: [1.157, 1.838]}
 
   # ------------------------------------------------------------------ NuFit --
   # NuFit quotes Dm2_3l, defined as Dm2_31 > 0 for NO and Dm2_32 < 0 for IO,

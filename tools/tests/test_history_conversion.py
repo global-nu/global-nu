@@ -178,7 +178,8 @@ def _check_quantified_scale() -> None:
 
     rel = [r for r in doc["releases"]
            if r["group"] == "bari" and "Dm2" in (r.get("values") or {})][-1]
-    dm2 = rel["values"]["dm2"]["any"]
+    by = rel["values"]["dm2"]
+    dm2 = by.get("no") or by["any"]
     Dm2 = rel["values"]["Dm2"]["no"]
     off = dm2["best"] / 2 / 100.0                       # 1e-5 → 1e-3 eV²
     sig_dm2 = (dm2["s1"][1] - dm2["s1"][0]) / 2 / 2 / 100.0
@@ -188,8 +189,8 @@ def _check_quantified_scale() -> None:
     want_infl = 100.0 * (math.hypot(sig_Dm2, sig_dm2) / sig_Dm2 - 1.0)
 
     bad = []
-    if got["year"] != rel["year"]:
-        bad.append(f"release: page {got['year']}, register {rel['year']}")
+    if got["arxiv"] != rel["arxiv"]:
+        bad.append(f"release: page {got['arxiv']}, register {rel['arxiv']}")
     if abs(got["offset_sigma"] - want_sigma) > 0.05:
         bad.append(f"offset in sigma: page {got['offset_sigma']:.2f}, "
                    f"recomputed {want_sigma:.2f}")

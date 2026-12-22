@@ -24,6 +24,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from tools import accuracy as acc_rule  # noqa: E402
+from tools import history  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "site-src" / "data" / "history.yaml"
@@ -64,7 +65,7 @@ SPARK_SLUG = {"Dm2": "Dm2-abs"}
 def load() -> tuple[dict, list[dict]]:
     doc = yaml.safe_load(DATA.read_text(encoding="utf-8"))
     bari = sorted((r for r in doc["releases"] if r["group"] == "bari"),
-                  key=lambda r: r["year"])
+                  key=history.plot_x)
     return doc["meta"]["parameters"], bari
 
 
@@ -95,25 +96,23 @@ def shown_accuracy(rel: dict, pname: str, a: float) -> str:
     """The number a point's tooltip prints: for a release on the Results page
     (releases.yaml) the value printed there — its paper's, as published — so
     the same quantity reads the same on every page; otherwise one decimal."""
-    key = "2026a" if rel.get("accuracy_rule") == "2026a" else rel.get("arxiv")
-    printed = _PUBLISHED_ACC.get((key, pname))
+    printed = _PUBLISHED_ACC.get((rel.get("arxiv"), pname))
     return printed if printed else f"{a:.1f}"
 
 
 def _published_acc() -> dict:
     root = Path(__file__).absolute().parents[1]
     out = {}
-    # every release: its paper's printed value (release 2026.a: Table II,
-    # keyed "2026a" until it enters the register with its arXiv number)
-    for src, key in ((root / "site-src/data/releases.yaml", None),
-                     (root / "site-src/data/release-2026a.yaml", "2026a")):
+    # every release: its paper's printed value
+    for src in (root / "site-src/data/releases.yaml",
+                root / "site-src/data/release-2026a.yaml"):
         if not src.exists():
             continue
         for r in yaml.safe_load(src.read_text(encoding="utf-8"))["releases"]:
             for p, by in (r.get("values") or {}).items():
                 e = by.get("NO") or by.get("any")
                 if e and e.get("acc"):
-                    out[(key or r.get("arxiv"), p)] = str(e["acc"])
+                    out[(r.get("arxiv"), p)] = str(e["acc"])
     return out
 
 
@@ -150,7 +149,7 @@ def precision_svg(meta: dict, bari: list[dict]) -> str:
             e = entry(rel, pname)
             a = accuracy(e, pname, rel.get("accuracy_rule", "papers")) if e else None
             if a is not None:
-                pts.append((rel["year"], a, shown_accuracy(rel, pname, a)))
+                pts.append((history.plot_x(rel), a, shown_accuracy(rel, pname, a)))
         if len(pts) > 1:
             # entry() prende l'ordinamento normale (o il valore unico): questa
             # serie e' tutta in NO, quindi il simbolo e' quello firmato.
@@ -183,7 +182,8 @@ def precision_svg(meta: dict, bari: list[dict]) -> str:
                        'opacity=".18"/>')
             out.append(f'<text x="{L-8}" y="{yy+3.5:.1f}" text-anchor="end" font-size="11" '
                        f'fill="currentColor" opacity=".85">{gv}%</text>')
-    for y in years:
+    named = {history.plot_x(r): history.year_label(r) for r in bari}
+    for y in (y for y in years if y == int(y)):
         out.append(f'<text x="{sx(y):.1f}" y="{H-B+18}" text-anchor="middle" font-size="11" '
                    f'fill="currentColor" opacity=".85">{y}</text>')
 
@@ -196,7 +196,7 @@ def precision_svg(meta: dict, bari: list[dict]) -> str:
         for y, v, txt in pts:
             out.append(f'<circle cx="{sx(y):.1f}" cy="{sy(v):.1f}" r="3.4" fill="{colour}" '
                        f'stroke="var(--bg)" stroke-width="1.6" paint-order="stroke">'
-                       f'<title>{label}, {y}: 1σ accuracy {txt}%</title></circle>')
+                       f'<title>{label}, {named[y]}: 1σ accuracy {txt}%</title></circle>')
         ly, lv, _ = pts[-1]
         ends.append([sx(ly), sy(lv), label, colour])
 
@@ -215,6 +215,12 @@ def precision_svg(meta: dict, bari: list[dict]) -> str:
                    f'stroke="{colour}" stroke-width="1" opacity=".45"/>')
         out.append(f'<text x="{lx:.1f}" y="{ey + 4:.1f}" font-size="12" '
                    f'font-weight="600" fill="{colour}">{label}</text>')
+
+    last = max(bari, key=history.plot_x)
+    if last.get("label"):                 # drawn between years, so it has no tick
+        out.append(f'<text x="{W - 8}" y="{H - 4}" text-anchor="end" font-size="10.5" '
+                   f'fill="currentColor" opacity=".8">last point: release {last["label"]} '
+                   f'({last["table"]} of its paper)</text>')
 
     body = "\n".join(out)
     return (f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="1σ accuracy of each '
@@ -492,7 +498,7 @@ def spark_svg(pname: str, bari: list[dict]) -> str | None:
     for rel in bari:
         e = entry(rel, pname)
         if e and e.get("best") is not None:
-            pts.append((rel["year"], e["best"], e.get("s3")))
+            pts.append((history.year_label(rel), e["best"], e.get("s3")))
     if len(pts) < 3:
         return None
     W, H, P = 240, 44, 5

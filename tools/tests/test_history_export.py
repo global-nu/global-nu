@@ -86,9 +86,9 @@ for rel in doc["releases"]:
         canonical = ("Dm2" if pname in DM2_KEYS
                      else "delta_pi" if pname in DELTA_KEYS else pname)
         for ordering in by_ordering:
-            from_yaml.add((rel["group"], rel["year"], canonical, ordering))
+            from_yaml.add((rel["group"], history.year_label(rel), canonical, ordering))
 
-in_export = {(r["group"], r["year"], r["parameter"], r["ordering"]) for r in rows}
+in_export = {(r["group"], r["year_label"], r["parameter"], r["ordering"]) for r in rows}
 
 missing = sorted(from_yaml - in_export)
 check("every point in history.yaml reaches the export", not missing,
@@ -108,10 +108,11 @@ check("the CSV has the same row count as the JSON",
 # our convention, so its own Dm2 needs no conversion and has no
 # reported_splitting field for to_our_Dm2 to read), value_as_published
 # verbatim for every other row.
-rel_by_group_year = {(r["group"], r["year"]): r for r in doc["releases"]}
+# by label, not by year: a group can have two releases in one year
+rel_by_label = {(r["group"], history.year_label(r)): r for r in doc["releases"]}
 bad_conversion = []
 for r in rows:
-    rel = rel_by_group_year[(r["group"], r["year"])]
+    rel = rel_by_label[(r["group"], r["year_label"])]
     published = r["value_as_published"]
     converted = r["value_our_convention"]
     if r["parameter"] == "delta_pi" and r["unit_as_published"] == "deg":

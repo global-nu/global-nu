@@ -1,11 +1,9 @@
 # Bari Release 2026.a — the release whose own page is results.html.
 #
 # Read by tools/make_release.py together with releases.yaml (same layout), and
-# it makes 2026.a the "current" release. Kept in its own file because
-# releases.yaml is checked against site-src/data/history.yaml
-# (tools/tests/test_releases_data.py), and 2026.a enters the register only
-# when its arXiv number exists (docs/IMPORT_BARI_2026a.md); then the entry
-# below can move into releases.yaml.
+# it makes 2026.a the "current" release. It also names the
+# current values. Its history entry is in
+# site-src/data/history.yaml (arXiv:2612.34662).
 #
 # Values: Table II of F. Capozzi, E. Lisi, F. Marcone, A. Marrone, "Global
 # analysis of neutrino oscillations and mass ordering in the light of JUNO",
@@ -15,9 +13,8 @@
 # `exact`: the unrounded values of the release (bestfit_ranges_FIT.json, data
 # set ALL), for derived quantities only (the percent widths of the home chart).
 #
-# The arXiv number lives here and nowhere else: when the paper is out, set
-# `arxiv:` (and, if wanted, `bibtex:` from INSPIRE) and rebuild. Every page,
-# the BibTeX, the CSV/JSON and the history entry follow.
+# Every page, the BibTeX and the CSV/JSON take the arXiv number from `arxiv:`
+# (and, if wanted, the INSPIRE record from `bibtex:`).
 
 releases:
   - id: bari-2026a
@@ -26,8 +23,7 @@ releases:
     badge: "2026.a full release"
     kind: full
     date: "2026-12-19"                # the day it went public
-    arxiv: null                       # e.g. "2612.01234" once announced
-    arxiv_expected: "December 2026"
+    arxiv: "2612.34662"
     title: "Global analysis of neutrino oscillations and mass ordering in the light of JUNO"
     authors: ["F. Capozzi", "E. Lisi", "F. Marcone", "A. Marrone"]
     authors_bibtex: "Capozzi, Francesco and Lisi, Eligio and Marcone, Francesco and Marrone, Antonio"

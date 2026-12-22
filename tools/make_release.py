@@ -155,12 +155,9 @@ def own_page(rel: dict) -> bool:
 
 
 def arxiv_text(rel: dict) -> str:
-    """How the paper is cited in running text: its arXiv number, or, before it
-    is announced, the announcement date (release-2026a.yaml `arxiv_expected`)."""
+    """How the paper is cited in running text: its arXiv number."""
     if rel.get("arxiv"):
         return f'arXiv:{rel["arxiv"]}'
-    if rel.get("arxiv_expected"):
-        return f'to appear on arXiv ({rel["arxiv_expected"]})'
     return rel.get("journal") or ""
 
 
@@ -373,17 +370,10 @@ def bibtex_of(rel: dict) -> str:
     if rel.get("bibtex"):
         return rel["bibtex"]
     if rel.get("authors_bibtex"):
-        # The paper exists but INSPIRE has no record yet: an entry built from
-        # the release's fields, marked as such, with no invented key or number.
-        if rel.get("arxiv"):
-            ref = (f'    eprint = "{rel["arxiv"]}",\n    archivePrefix = "arXiv",\n'
-                   f'    primaryClass = "hep-ph",\n')
-            head = (f'% {rel["label"]}: provisional entry; replace it with the INSPIRE record '
-                    f'of arXiv:{rel["arxiv"]}.\n')
-        else:
-            ref = f'    note = "To appear on arXiv ({rel["arxiv_expected"]})",\n'
-            head = (f'% {rel["label"]}: provisional entry; the arXiv number and the INSPIRE '
-                    'key will be added when the paper is announced.\n')
+        # INSPIRE has no record yet: an entry built from the release's fields.
+        ref = (f'    eprint = "{rel["arxiv"]}",\n    archivePrefix = "arXiv",\n'
+               f'    primaryClass = "hep-ph",\n')
+        head = f'% {rel["label"]}\n'
         return (head + f'@article{{BariRelease{rel["version"].replace(".", "")},\n'
                 f'    author = "{rel["authors_bibtex"]}",\n'
                 f'    title = "{{{rel["title"]}}}",\n' + ref

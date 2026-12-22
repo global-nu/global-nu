@@ -36,7 +36,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 SITE = ROOT / "site"
-PAPER = Path.home() / "Desktop/DownloadsAll/GLOBAL-ANALYSIS-2026.pdf"
+PAPER = ROOT / "var" / "history-sources" / "bari-2026-2612.34662.pdf"
 DL = ROOT / "site-src" / "release-2026a" / "download"
 
 problems: list[str] = []
@@ -175,14 +175,22 @@ def reference() -> None:
         page = (SITE / name).read_text(encoding="utf-8")
         check(f"{name}: no unresolved @@token@@", not re.search(r"@@[a-z0-9-]+@@", page))
     res = (SITE / "results.html").read_text(encoding="utf-8")
-    if REL.get("arxiv"):
-        check("results.html cites the arXiv number", f"arXiv:{REL['arxiv']}" in res)
-    else:
-        check("results.html: the paper is 'to appear on arXiv (December 2026)'",
-              f"to appear on arXiv ({REL['arxiv_expected']})" in res)
-        bib = re.search(r"<pre><code>(%[^<]*?@article\{BariRelease2026a,.*?)</code></pre>", res, re.S)
-        check("results.html: a provisional @article, marked as such, with no eprint",
-              bool(bib) and "eprint" not in bib.group(1) and "provisional" in bib.group(1))
+    link = f'<a href="https://arxiv.org/abs/{REL["arxiv"]}">arXiv:{REL["arxiv"]}</a>'
+    for name in ("results.html", "about.html", "history.html"):
+        page = (SITE / name).read_text(encoding="utf-8")
+        check(f"{name} links the paper on arXiv",
+              link in page or f'https://arxiv.org/abs/{REL["arxiv"]}' in page)
+    for where, text in (("results.html", html.unescape(res)),
+                        ("citation.bib", (SITE / "data/releases/2026.a/citation.bib")
+                         .read_text(encoding="utf-8"))):
+        bib = re.search(r"@article\{BariRelease2026a,.*?\n\}", text, re.S)
+        check(f"{where}: BibTeX @article with the paper's eprint",
+              bool(bib) and all(x in bib.group(0) for x in (
+                  f'eprint = "{REL["arxiv"]}"', 'archivePrefix = "arXiv"', 'primaryClass = "hep-ph"')))
+    check("no page or data file still says 'to appear on arXiv'",
+          not [p for p in SITE.rglob("*") if p.suffix in (".html", ".bib", ".md", ".atom", ".json", ".csv")
+               and "lite" not in p.parts
+               and "to appear on arxiv" in p.read_text(encoding="utf-8", errors="ignore").lower()])
     check("no invented arXiv number anywhere in site/",
           not any("2612.xxxxx" in p.read_text(encoding="utf-8", errors="ignore")
                   for p in SITE.rglob("*.html")))

@@ -365,7 +365,7 @@ def conversion_scale(doc: dict) -> dict:
     bari = [r for r in doc["releases"]
             if r["group"] == "bari" and "Dm2" in (r.get("values") or {})]
     rel = bari[-1]
-    dm2 = rel["values"]["dm2"]["any"]
+    dm2 = dm2_of(rel, "no")
     Dm2 = rel["values"]["Dm2"]["no"]
 
     # dm2 is in 1e-5 eV^2 and the splittings in 1e-3, hence the /100.
@@ -383,7 +383,7 @@ def conversion_scale(doc: dict) -> dict:
                          - 2.0 * rho * sig_Dm2 * sig_offset)
 
     return {
-        "year": rel["year"],
+        "year": history.year_label(rel),
         "arxiv": rel["arxiv"],
         "offset": offset,
         "offset_sigma": offset / sig_Dm2,
@@ -544,11 +544,12 @@ def compare_panel(pname: str, meta: dict, releases: list[dict]) -> str:
                 # to say that it is not a normal-ordering number.
                 e, ordering = byo.get("any"), "Both orderings"
         if e:
-            series[rel["group"]].append((rel["year"], e, ordering))
+            series[rel["group"]].append((history.plot_x(rel), e, ordering))
     plotted = [(gid, y, e) for gid, v in series.items() for y, e, _ in v]
     if not plotted or sum(1 for v in series.values() if v) < 2:
         return ""
 
+    named = {history.plot_x(r): history.year_label(r) for r in releases}
     years = sorted({y for _, y, _ in plotted})
     x0, x1 = min(years) - 0.8, max(years) + 0.8
     vals = []
@@ -583,7 +584,7 @@ def compare_panel(pname: str, meta: dict, releases: list[dict]) -> str:
                    'stroke="currentColor" stroke-width="1" stroke-dasharray="3 5" opacity=".18"/>')
         out.append(f'<text x="{PAD_L - 8}" y="{yy + 3.5:.1f}" text-anchor="end" font-size="10.5" '
                    f'fill="currentColor" opacity=".85">{v:.3g}</text>')
-    for yr in years:
+    for yr in (y for y in years if y == int(y)):
         out.append(f'<text x="{sx(yr):.1f}" y="{H - PAD_B + 18}" text-anchor="middle" '
                    f'font-size="10.5" fill="currentColor" opacity=".85">{str(yr)[2:]}</text>')
 
@@ -609,7 +610,7 @@ def compare_panel(pname: str, meta: dict, releases: list[dict]) -> str:
                        'stroke-linejoin="round" opacity=".75"/>')
         for yr, e, ordering in pts_all:
             x = sx(yr) + dx[gid]
-            base = {"group": gname, "year": yr, "param": label,
+            base = {"group": gname, "year": named[yr], "param": label,
                     "unit": unit, "ordering": ordering}
             if (yr, gid, pname) in OFF_SCALE_COMPARE:
                 if e.get("s3"):
@@ -623,7 +624,7 @@ def compare_panel(pname: str, meta: dict, releases: list[dict]) -> str:
                 out.append(f'<line x1="{x:.1f}" y1="{y_floor:.1f}" x2="{x:.1f}" y2="{H - PAD_B:.1f}" '
                            f'stroke="{colour}" stroke-width="1.4" stroke-dasharray="2 3" opacity=".6"/>')
                 out.append(marker(shape, x, y_floor, colour,
-                                  f"{gname}, {yr}: {label} = {history.value_text(e['best'])} "
+                                  f"{gname}, {named[yr]}: {label} = {history.value_text(e['best'])} "
                                   f"({unit}) — below this panel's range, drawn at the floor, "
                                   "not to scale",
                                   facts={**base, "value": history.value_text(e["best"]),
@@ -636,7 +637,7 @@ def compare_panel(pname: str, meta: dict, releases: list[dict]) -> str:
                 continue
             if history.kind_of(e) == "limit":
                 out.append(marker("limit-upper", x, sy(e["upper"]), colour,
-                                  f"{gname}, {yr}: {label} {history.limit_label(e)} ({unit})",
+                                  f"{gname}, {named[yr]}: {label} {history.limit_label(e)} ({unit})",
                                   facts={**base, "value": history.limit_label(e),
                                          "kind": "limit",
                                          "level": history.level_text(e)},
@@ -646,7 +647,7 @@ def compare_panel(pname: str, meta: dict, releases: list[dict]) -> str:
             span = (f', 3σ {history.value_text(rng[0])}–{history.value_text(rng[1])}'
                     if rng else "")
             out.append(marker(shape, x, sy(e["best"]), colour,
-                              f"{gname}, {yr}: {label} = {history.value_text(e['best'])}"
+                              f"{gname}, {named[yr]}: {label} = {history.value_text(e['best'])}"
                               f"{span} ({unit})",
                               facts={**base, "value": history.value_text(e["best"]),
                                      # What this panel drew, not what the paper
@@ -665,7 +666,7 @@ def compare_panel(pname: str, meta: dict, releases: list[dict]) -> str:
     if off_here:
         # "3.3 1e-5 eV²" reads as a typo in running prose, where the unit is
         # not sitting under a panel title to be read as a normalisation.
-        parts = "; ".join(f"{gname} {yr} ({history.value_text(e['best'])}, in units "
+        parts = "; ".join(f"{gname} {named[yr]} ({history.value_text(e['best'])}, in units "
                           f"of {unit})" for gname, yr, e in off_here)
         off_note = (f"  {parts} lies far below the rest of this series; drawn at the panel "
                     "floor and labelled with its value, not to scale, so the later "
@@ -691,12 +692,13 @@ def panel(pname: str, meta: dict, releases: list[dict]) -> str:
                 # The release travels with its point: the hover panel names
                 # the group, and deriving it from "these are all Bari" would
                 # be a comment pretending to be code the day it stops being.
-                series[key].append((rel["year"], entry[key], rel))
+                series[key].append((history.plot_x(rel), entry[key], rel))
 
     points = [(y, e) for s in series.values() for y, e, _ in s]
     if not points:
         return ""
 
+    named = {history.plot_x(r): history.year_label(r) for r in releases}
     years = sorted({y for y, _ in points})
     x0, x1 = min(years) - 0.8, max(years) + 0.8
     vals = []
@@ -725,7 +727,7 @@ def panel(pname: str, meta: dict, releases: list[dict]) -> str:
                    'stroke="currentColor" stroke-width="1" stroke-dasharray="3 5" opacity=".18"/>')
         out.append(f'<text x="{PAD_L - 8}" y="{yy + 3.5:.1f}" text-anchor="end" font-size="10.5" '
                    f'fill="currentColor" opacity=".85">{v:.3g}</text>')
-    for yr in years:
+    for yr in (y for y in years if y == int(y)):
         out.append(f'<text x="{sx(yr):.1f}" y="{H - PAD_B + 18}" text-anchor="middle" '
                    f'font-size="10.5" fill="currentColor" opacity=".85">{str(yr)[2:]}</text>')
 
@@ -748,11 +750,11 @@ def panel(pname: str, meta: dict, releases: list[dict]) -> str:
             out.append(f'<path d="{d}" fill="none" stroke="{colour}" stroke-width="2" '
                        'stroke-linejoin="round" opacity=".55"/>')
         for yr, e, rel in pts:
-            base = {"group": group_name(rel), "year": yr, "param": label,
+            base = {"group": group_name(rel), "year": named[yr], "param": label,
                     "unit": unit, "ordering": name}
             if history.kind_of(e) == "limit":
                 out.append(marker("limit-upper", sx(yr), sy(e["upper"]), colour,
-                                  f"{name}, {yr}: {label} {history.limit_label(e)} ({unit})",
+                                  f"{name}, {named[yr]}: {label} {history.limit_label(e)} ({unit})",
                                   facts={**base, "value": history.limit_label(e),
                                          "kind": "limit",
                                          "level": history.level_text(e)},
@@ -760,7 +762,7 @@ def panel(pname: str, meta: dict, releases: list[dict]) -> str:
                 continue
             span = range_text(e)
             out.append(marker(kind, sx(yr), sy(e["best"]), colour,
-                              f"{name}, {yr}: {label} = {history.value_text(e['best'])}"
+                              f"{name}, {named[yr]}: {label} = {history.value_text(e['best'])}"
                               f"{', ' + span if span else ''} ({unit})",
                               facts={**base, "value": history.value_text(e["best"]),
                                      "range": span}))
@@ -814,7 +816,7 @@ def main() -> None:
     # written into the prose below — see conversion_scale's docstring.
     scale = conversion_scale(doc)
     other_rows = "\n".join(
-        f'<tr><th scope="row">{r["year"]}</th>'
+        f'<tr><th scope="row">{history.year_label(r)}</th>'
         f'<td class="ref">{group_name(r)} — {r["title"]}'
         f'<span class="ref__meta">{r["journal"]}</span></td>'
         f'<td>{source_link(r)}</td>'
@@ -830,7 +832,7 @@ def main() -> None:
         if r.get("current"):
             tags.append('<span class="tag">current release</span>')
         rows.append(
-            f'<tr><th scope="row">{r["year"]}</th>'
+            f'<tr><th scope="row">{history.year_label(r)}</th>'
             f'<td class="ref">{r["title"]}<span class="ref__meta">{r["journal"]}</span></td>'
             f'<td><a href="https://arxiv.org/abs/{r["arxiv"]}">arXiv:{r["arxiv"]}</a></td>'
             f'<td>{r["table"]}</td><td>{" ".join(tags)}</td></tr>')
@@ -1182,7 +1184,7 @@ to know which value needed the arithmetic.</p>
 
 <div class="table-scroll" style="margin-top:1.4rem">
 <table class="data">
-<caption>{len(mhd.FIELD_DOCS)} columns, one row per (group, year, parameter, ordering)
+<caption>{len(mhd.FIELD_DOCS)} columns, one row per (group, year_label, parameter, ordering)
 point. This table is generated from the exporter's own field list, so it cannot
 describe a column the files do not carry.</caption>
 <thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead>

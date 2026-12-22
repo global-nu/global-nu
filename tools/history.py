@@ -65,6 +65,18 @@ def value_text(v: float) -> str:
     return str(round_value(v))
 
 
+def plot_x(rel: dict) -> float:
+    """Where a release sits on a year axis. Its year, unless the register
+    places it between years (`plot_year`) to keep it off another release of
+    the same group and year."""
+    return rel.get("plot_year", rel["year"])
+
+
+def year_label(rel: dict) -> str:
+    """How a release is named beside its values: its `label`, or its year."""
+    return str(rel.get("label", rel["year"]))
+
+
 def kind_of(entry: dict) -> str:
     """Classify entry: "measurement", "limit", or "" when it is neither
     (including when it is both — the caller distinguishes those cases)."""
