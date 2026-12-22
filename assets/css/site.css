@@ -874,7 +874,7 @@ span.conf-aff--unknown{color:var(--text-mute)}
 /* ---------- cards ---------- */
 .cards{display:grid;gap:clamp(1.1rem,2.2vw,1.7rem);
   grid-template-columns:repeat(auto-fit,minmax(17.5rem,1fr))}
-.cards--2{grid-template-columns:repeat(auto-fit,minmax(21rem,1fr))}
+.cards--2{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(21rem,40%)),1fr))}
 .card{position:relative;display:flex;flex-direction:column;background:var(--surface);
   border:1px solid var(--line);border-radius:var(--r);
   padding:clamp(1.4rem,2.6vw,1.9rem);overflow:hidden;box-shadow:var(--shadow);
@@ -1760,7 +1760,7 @@ main:has(.rp-switch) .section{scroll-margin-top:4.5rem}
    Charts drawn by tools/make_analysis.py (SVG, static) and by
    assets/js/analysis.js (profile explorer). Text in text inks, identity in
    the marks; recessive grid. */
-.anv-svg{display:block;margin:0 auto;font:12px/1.2 var(--sans,inherit);overflow:visible}
+.anv-svg{text-rendering:geometricPrecision;display:block;margin:0 auto;font:12px/1.2 var(--sans,inherit);overflow:visible}
 .anv-svg text{fill:var(--text-soft)}
 .anv-svg .anv-h{fill:var(--text-soft);font-weight:600;font-size:12px}
 .anv-svg .anv-t{fill:var(--text-mute);font-size:11.5px}
@@ -1869,6 +1869,13 @@ table.qr-tab th.qr-io span{display:block;letter-spacing:0}
 table.qr-tab th,table.qr-tab td,table.pe-tab th,table.pe-tab td{white-space:nowrap;word-break:normal;overflow-wrap:normal}
 .relpage .is-scrollable table.qr-tab tr > :first-child,.relpage .is-scrollable table.qr-tab tr > :first-child *,
 .relpage .is-scrollable table.pe-tab tr > :first-child,.relpage .is-scrollable table.pe-tab tr > :first-child *{white-space:nowrap;overflow-wrap:normal;max-width:none;min-width:0}
+/* Table I of the release page: the comment wraps instead of leaving the card,
+   and on a phone the first column breaks between words, not between letters */
+table.data.sens-tab th,table.data.sens-tab td{padding:.55rem .6rem}
+table.data.sens-tab th:first-child,table.data.sens-tab td:first-child{white-space:normal;min-width:9rem}
+table.data.sens-tab th:last-child,table.data.sens-tab td:last-child{white-space:normal;min-width:11rem}
+.relpage .is-scrollable table.sens-tab tr > :first-child,.relpage .is-scrollable table.sens-tab tr > :first-child *{overflow-wrap:normal}
+.relpage .is-scrollable table.sens-tab tr > :first-child{min-width:9rem}
 .pe-c{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 .pe-bf{fill:none;stroke-width:2.2;stroke-linecap:round}
 .pe-chip--off{opacity:.45;cursor:not-allowed}
