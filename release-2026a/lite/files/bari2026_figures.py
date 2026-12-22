@@ -21,7 +21,7 @@ missing from the published data.
 #
 # **Data sets.** Five, in the order of the analysis: each one adds data to the
 # previous one. SolRea = solar + long-baseline reactors (LBrea: KamLAND, SNO+,
-# SK-Gd) + short-baseline reactors (SBrea: Daya Bay, RENO, Double Chooz), the
+# SKrea) + short-baseline reactors (SBrea: Daya Bay, RENO, Double Chooz), the
 # ordering-blind starting point; then JUNO; the accelerators T2K, NOvA, MINOS
 # (ACdis: muon-neutrino disappearance, ACapp: electron-neutrino appearance,
 # AC: both); finally the atmospheric data (Atmos: Super-Kamiokande,
