@@ -140,8 +140,9 @@ class _Log:
         pass
 
 
-def run_fetch(*, api_answers: str | None):
-    """fetch() with the API stubbed to answer, or to refuse."""
+def run_fetch(*, api_answers: str | None, earlier: tuple[str, ...] = ()):
+    """fetch() with the API stubbed to answer, or to refuse; `earlier` are the
+    ids yesterday's cache holds."""
     asked: list[str] = []
 
     def fake_http_get(url, **kw):
@@ -154,7 +155,10 @@ def run_fetch(*, api_answers: str | None):
         return None
 
     stored = {}
-    real_get, real_store = fetch_arxiv.http_get, cache.store
+    real_get, real_store, real_load = fetch_arxiv.http_get, cache.store, cache.load_records
+    yesterday = _dt.date.today() - _dt.timedelta(days=1)
+    cache.load_records = lambda source, day=None: (
+        [{"id": i} for i in earlier] if day == yesterday else [])
     fetch_arxiv.http_get = fake_http_get
     cache.store = lambda source, records, errors=None: stored.update(
         {"source": source, "records": records, "errors": errors})
@@ -162,7 +166,7 @@ def run_fetch(*, api_answers: str | None):
     try:
         recs = fetch_arxiv.fetch(CFG, log)
     finally:
-        fetch_arxiv.http_get, cache.store = real_get, real_store
+        fetch_arxiv.http_get, cache.store, cache.load_records = real_get, real_store, real_load
     return recs, asked, log, stored
 
 
@@ -198,13 +202,23 @@ check("...and only one RSS feed is read, to learn that arXiv did announce "
 # The API answers on a holiday too, with the same rolling window as the day
 # before: only the feeds can tell that nothing was announced.
 FEEDS.update({cat: feed() for cat in FEEDS})
-recs, asked, log, stored = run_fetch(api_answers=API_ATOM.format(published=_now))
+recs, asked, log, stored = run_fetch(api_answers=API_ATOM.format(published=_now),
+                                     earlier=("arxiv:2609.09999",))
+_late = run_fetch(api_answers=API_ATOM.format(published=_now),
+                  earlier=("arxiv:2609.00001",))
 FEEDS.update({"hep-ex": HEP_EX, "hep-ph": HEP_PH})
 check("when the API answers but every feed is empty, the API's records are "
       "kept and the cache says arXiv made no announcement",
       len(recs) == 1
       and fetch_arxiv.NO_ANNOUNCEMENT in (stored.get("errors") or []),
       stored.get("errors"))
+# 15 and 22 December 2026: every feed empty, 41 papers in the API that the
+# day before did not have, and a page saying "nothing below is new today".
+check("empty feeds are NOT a quiet day when the API holds a paper the earlier "
+      "days did not",
+      len(_late[0]) == 1
+      and fetch_arxiv.NO_ANNOUNCEMENT not in (_late[3].get("errors") or []),
+      _late[3].get("errors"))
 
 # --------------------------------------------------------------------- #
 # the API refuses: the feeds answer instead

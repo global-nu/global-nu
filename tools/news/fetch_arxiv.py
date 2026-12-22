@@ -388,6 +388,19 @@ def _announced_nothing(conf: dict, log: logging.Logger) -> bool:
     return True
 
 
+def _unseen(records: list[dict]) -> int | None:
+    """How many of today's records no cache of the last seven days holds;
+    None when there is no earlier cache to compare with.
+
+    An empty feed is not proof of a quiet day: on 15 and 22 December 2026
+    every feed was empty while the API already served that night's papers.
+    """
+    today = _dt.date.today()
+    earlier = {r["id"] for back in range(1, 8)
+               for r in cache.load_records("arxiv", today - _dt.timedelta(days=back))}
+    return sum(r["id"] not in earlier for r in records) if earlier else None
+
+
 def fetch(cfg: dict, log: logging.Logger) -> list[dict]:
     conf = cfg.get("arxiv", {})
     errors: list[str] = []
@@ -487,9 +500,15 @@ def fetch(cfg: dict, log: logging.Logger) -> list[dict]:
             f"scored but were refused for never naming the field)"
             if gated else "no entry matched the keywords inside the window")
     if _announced_nothing(conf, log):
-        errors.append(NO_ANNOUNCEMENT)
-        log.warning("arxiv: the feeds are all empty — arXiv made no "
-                    "announcement today (holiday or weekend)")
+        unseen = _unseen(records)
+        if unseen:
+            log.warning("arxiv: the feeds are all empty, but the API holds %d "
+                        "paper(s) the earlier days did not — not a quiet day",
+                        unseen)
+        else:
+            errors.append(NO_ANNOUNCEMENT)
+            log.warning("arxiv: the feeds are all empty — arXiv made no "
+                        "announcement today (holiday or weekend)")
 
     cache.store("arxiv", records, errors)
     return records
