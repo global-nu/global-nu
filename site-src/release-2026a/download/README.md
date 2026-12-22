@@ -36,7 +36,7 @@ What the tags mean:
 | tag | experiments |
 |---|---|
 | Solar | solar neutrinos: Cl, Ga, Super-Kamiokande, SNO, Borexino |
-| LBrea | long-baseline reactors: KamLAND, SNO+, SK-Gd (reactor antineutrinos in Super-Kamiokande) |
+| LBrea | long-baseline reactors: KamLAND, SNO+, SKrea (reactor antineutrinos in Super-Kamiokande with gadolinium) |
 | SBrea | short-baseline reactors: Daya Bay, RENO, Double Chooz |
 | SolRea | Solar + LBrea + SBrea: the starting point, which does not distinguish the two orderings |
 | JUNO | JUNO, second data release |
@@ -170,5 +170,10 @@ per point of a six-dimensional grid,
 
 ## Citation
 
-Bari Group, release 2026.a, https://home.ba.infn.it/~marrone/juno2026/ — please cite the
-corresponding paper when using these tables.
+If you use these tables, please cite the paper of this release:
+
+F. Capozzi, E. Lisi, F. Marcone, A. Marrone, *Global analysis of neutrino oscillations
+and mass ordering in the light of JUNO*, [arXiv:2612.34662](https://arxiv.org/abs/2612.34662) [hep-ph].
+
+The release page, with figures, updates and the BibTeX entry, is
+https://global-nu.org/results.html
