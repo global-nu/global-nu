@@ -68,6 +68,12 @@ nav:
 # changing this one line is all it takes.
 goatcounter: "global-nu"
 
+# Google Analytics 4: the measurement ID of the property "global-nu.org"
+# (analytics.google.com, account AM_17). It is loaded only after the reader
+# accepts the cookie notice (assets/js/analytics.js). An empty string emits
+# neither the script nor the notice; then also update about.html#privacy.
+google_analytics: "G-P7FR0VKTZ6"
+
 # The citable parameter register: what the schema.org/Dataset block on
 # history.html and the Zenodo deposit both say about it.
 #

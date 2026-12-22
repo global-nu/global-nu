@@ -4,13 +4,13 @@ The site of the Bari global analysis of neutrino oscillation data —
 [global-nu.org](https://global-nu.org).
 
 A static site: HTML, CSS and a little JavaScript, built by `build.py` from
-`site-src/`. No framework, no CDN, no third-party script: fonts, KaTeX and
-every script — including GoatCounter's `count.js`, vendored under
-`site-src/assets/vendor/` — are served from the site itself. One request does
-leave it: GoatCounter's counter sends a single cookieless pageview to
-`global-nu.goatcounter.com`, and one event named after the file when a reader
-downloads one. That is the analytics, and it is the only outbound request a
-page makes.
+`site-src/`. No framework, no CDN: fonts, KaTeX and every script a page needs —
+including GoatCounter's `count.js`, vendored under `site-src/assets/vendor/` —
+are served from the site itself. GoatCounter's counter sends a single cookieless
+pageview to `global-nu.goatcounter.com`, and one event named after the file when
+a reader downloads one. Google Analytics (`google_analytics` in `site.yaml`) is
+the one third-party script: `site-src/assets/js/analytics.js` loads it only
+after the reader accepts the cookie notice, and `about.html#privacy` says so.
 
 ## What is here
 

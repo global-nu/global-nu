@@ -748,6 +748,17 @@ def build_pages(cfg: dict, with_drafts: bool = False) -> tuple[list[str], list[s
         'async src="{{base}}assets/vendor/goatcounter/count.js"></script>'
     ) if gc_code else ""
 
+    # Google Analytics, behind a consent notice: assets/js/analytics.js asks,
+    # and only after "Accept" does it load Google's script. The page itself
+    # still references nothing on another host. Empty ID: no script, no notice.
+    ga_id = (cfg.get("google_analytics") or "").strip()
+    if ga_id:
+        ga_host = re.sub(r"^https?://([^/]+).*$", r"\1", cfg["site_url"])
+        analytics_tpl += (
+            f'\n<script defer src="{{{{base}}}}assets/js/analytics.js" data-ga="{ga_id}" '
+            f'data-path="/" data-host="{ga_host}" '
+            'data-about="{{base}}about.html#privacy"></script>')
+
     pages = [(d, p) for d in content_dirs(with_drafts) for p in sorted(d.rglob("*.md"))
              if not (d == DRAFTS / "content" and p.name in DRAFT_SUPERSEDED)]
     for base_dir, path in pages:
