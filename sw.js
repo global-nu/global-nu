@@ -12,7 +12,7 @@
    - other hosts (INSPIRE, arXiv, the analytics counter): not touched. */
 "use strict";
 
-var VERSION = "114c2a2398";
+var VERSION = "292e6043e5";
 var PRECACHE = [
     "./",
     "index.html",
@@ -30,7 +30,7 @@ var PRECACHE = [
     "assets/js/map.js?v=b6efba93",
     "assets/js/release-layout.js?v=ab32a80c",
     "assets/js/search.js?v=89dd8ef5",
-    "assets/js/site.js?v=34a44baf",
+    "assets/js/site.js?v=7ec1e785",
     "assets/js/svgzoom.js?v=a5080536",
     "assets/fonts/archivo-latin-600-normal.woff2",
     "assets/fonts/archivo-latin-700-normal.woff2",

@@ -243,3 +243,35 @@
     box.querySelector(".app-install__ios").hidden = false;
   }
 })();
+
+/* Count downloads. A click on a link to one of our own files is reported to
+   GoatCounter as an event named after the file, so each file has its own row
+   in the dashboard beside the pages. One listener on the document covers every
+   page, including links added later and the files that the parameter explorer
+   and the conference list build in the browser. It never delays or cancels the
+   click: if the counter is missing or blocked, the download goes on. */
+(function () {
+  "use strict";
+  var FILE = /\.(?:gz|xz|zip|csv|json|txt|md|pdf|ipynb|ics|bib|svg|png)$/i;
+  var RELEASES = /^\/global-nu\/global-nu\/releases\/download\//;
+
+  function fileName(a) {
+    if (a.protocol === "blob:") return a.download;      /* made in the browser */
+    var ours = a.host === location.host ||
+      (a.hostname === "github.com" && RELEASES.test(a.pathname));
+    if (!ours || !(FILE.test(a.pathname) || a.hasAttribute("download"))) return "";
+    return decodeURIComponent(a.pathname.split("/").pop());
+  }
+
+  function onClick(e) {
+    if (e.type === "auxclick" && e.button !== 1) return;  /* middle click only */
+    try {
+      var a = e.target.closest("a[href]");
+      var name = a && fileName(a);
+      if (name && window.goatcounter && window.goatcounter.count)
+        window.goatcounter.count({ path: name, title: "Download: " + name, event: true });
+    } catch (err) { /* counting must never break a download */ }
+  }
+  document.addEventListener("click", onClick, true);
+  document.addEventListener("auxclick", onClick, true);
+})();
