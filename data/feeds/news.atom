@@ -5,118 +5,118 @@
 <subtitle>Summaries written automatically with AI from fetched sources; each links to its source.</subtitle>
 <link rel="alternate" type="text/html" href="https://global-nu.org/news.html"/>
 <link rel="self" type="application/atom+xml" href="https://global-nu.org/data/feeds/news.atom"/>
-<updated>2026-12-24T06:46:33+00:00</updated>
+<updated>2026-12-25T06:46:53+00:00</updated>
 <author><name>global-nu.org, Bari group</name></author>
 <entry>
-<id>https://global-nu.org/news/def75f30233add2b</id>
+<id>https://global-nu.org/news/f9fa8eba1a635d55</id>
+<title>JUNO and mass ordering</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.31365"/>
+<updated>2026-12-25T06:46:53+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. A study combines JUNO and Daya Bay measurements with accelerator and atmospheric data, without using their internal ordering sensitivity. In terms of the difference |Δm²31| − |Δm²32|, the combined best fit lay 0.32σ from normal ordering and 2.69σ from inverted ordering. A separate global three-neutrino analysis of solar, atmospheric, accelerator and reactor data includes new results released in 2026.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/a91e17e4207635b1</id>
+<title>Super-Kamiokande solar neutrinos</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.33844"/>
+<updated>2026-12-25T06:46:53+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The collaboration searched for solar hep neutrinos in the full Super-Kamiokande-IV solar data set of 2970 live days. The signal templates include three-flavour oscillations with parameters measured using 59.1 days of JUNO reactor data. The fit gave a hep flux of 10 (+15, −8) × 10³ cm⁻² s⁻¹ at 68.3% confidence.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/e19cb71114c9bd4e</id>
 <title>IceCube-Gen2 funding</title>
 <link rel="alternate" href="https://icecube.wisc.edu/news/awards/2026/12/the-u-s-national-science-foundation-award-propels-the-next-generation-of-icecube/"/>
-<updated>2026-12-24T06:46:33+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The U.S. National Science Foundation awarded the IceCube Neutrino Observatory a $17.5 million Mid-scale Research Infrastructure-1 award. The money supports the design and development of IceCube-Gen2, the proposed extension of IceCube.</summary>
+<updated>2026-12-25T06:46:53+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The US National Science Foundation has awarded the IceCube Neutrino Observatory a $17.5 million Mid-scale Research Infrastructure-1 grant. It will support the design and development of IceCube-Gen2, the proposed extension of the detector.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/1003ab577950a042</id>
-<title>IceCube Nobel recognition</title>
-<link rel="alternate" href="https://icecube.wisc.edu/news/awards/2026/12/francis-halzen-honored-during-nobel-week-2026/"/>
-<updated>2026-12-24T06:46:33+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Francis Halzen, principal investigator of IceCube, was among the 2026 laureates honoured in Stockholm during Nobel Week. The 2026 Nobel Prize in Physics was awarded "for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin".</summary>
+<id>https://global-nu.org/news/05ff849cba1299a6</id>
+<title>Astrophysical tau neutrinos</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.41336"/>
+<updated>2026-12-25T06:46:53+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Preliminary results on the flavour composition of the diffuse astrophysical flux use 13 years of IceCube double-cascade data, together with through-going tracks and single cascades. The analysis seeks to tag tau-neutrino charged-current interactions through the two cascades produced by tau creation and decay.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/b61768cce0940376</id>
+<id>https://global-nu.org/news/2a6ec43804dc883d</id>
 <title>DUNE construction</title>
 <link rel="alternate" href="https://www.colorado.edu/physics/2026/12/14/cu-physicists-help-build-next-big-particle-physics-experiment-construction-begins-dune"/>
-<updated>2026-12-24T06:46:33+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Construction is underway at the DUNE far site. A University of Colorado team is working on a prototype of the near detector, which will be housed at Fermilab.</summary>
+<updated>2026-12-25T06:46:53+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Construction is under way at the far site. A research team at CU is working on a prototype of the near detector, which will be housed at Fermilab.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/293591f66a7184e5</id>
+<id>https://global-nu.org/news/357038bdd29fd5c5</id>
+<title>KM3NeT muon simulation</title>
+<link rel="alternate" href="https://www.km3net.org/exploiting-daemonflux-in-km3net/"/>
+<updated>2026-12-25T06:46:53+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. A new paper describes the use of Daemonflux, a data-driven model of atmospheric lepton fluxes, in the simulation of atmospheric muons for KM3NeT. It also compares the simulation with data.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/10ebc87119dff39c</id>
+<title>JUNO water purification</title>
+<link rel="alternate" href="https://inspirehep.net/literature/3230793"/>
+<updated>2026-12-25T06:46:53+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. A published paper reports the ultrapure water system for the detector, which requires a ²²⁶Ra concentration below 50 μBq/m³ because water and liquid scintillator are in direct contact during filling. The authors developed a measurement system sensitive down to 3.9 μBq/m³ and optimised the 100 t/h production process.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/1bb7ff9a581ca6a1</id>
 <title>Open-water neutrino detectors</title>
 <link rel="alternate" href="https://www.timberjay.com/stories/seven-neutrino-detectors-deployed,52465"/>
-<updated>2026-12-24T06:46:33+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Fermilab deployed seven of ten neutrino detectors in Lake Vermilion before ending the work for the season. The detectors are now taking data to study the behaviour of accelerator-sourced neutrinos in open water.</summary>
+<updated>2026-12-25T06:46:53+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Fermilab News reports that seven of ten neutrino detectors were deployed in Lake Vermilion before work ended for the season. They are now gathering data to study the behaviour of accelerator-produced neutrinos in open water.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/87b3deaa17694688</id>
-<title>Super-Kamiokande hep search</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.33844"/>
-<updated>2026-12-24T06:46:33+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The Super-Kamiokande Collaboration searched for solar hep neutrinos in the full SK-IV data set of 2970 live days. The fit uses a two-dimensional binned Poisson likelihood in recoil-electron energy and solar angle, with oscillation parameters taken from 59.1 days of JUNO reactor-neutrino data. The profiled likelihood fit with the Feldman-Cousins method gave a hep flux of 10 (+15, -8) x 10^3 cm^-2 s^-1 at 68.3% confidence.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/13e89dbe5eaaea01</id>
-<title>Global fit with JUNO</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.34662"/>
-<updated>2026-12-24T06:46:33+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Capozzi, Lisi, Marcone and collaborators present a global analysis of solar, atmospheric, accelerator and reactor data that includes new results released in 2026. They work in the standard three-neutrino framework and introduce the data sets in sequence, starting from solar, short-baseline and long-baseline reactor data, which constrain theta12, delta m^2, theta13 and |Delta m^2| but not theta23, delta or the ordering.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/5630e1910a8ab997</id>
-<title>Mass ordering from splittings</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.31365"/>
-<updated>2026-12-24T06:46:33+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Li and Liu combine JUNO and Daya Bay measurements with accelerator and atmospheric data, without using the mass-ordering sensitivity internal to each experiment. Projected onto the difference |Delta m^2_31| - |Delta m^2_32|, the combined best fit lies 0.32 sigma from normal ordering and 2.69 sigma from inverted ordering.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/9aed6094146d7847</id>
-<title>KM3NeT atmospheric muons</title>
-<link rel="alternate" href="https://www.km3net.org/exploiting-daemonflux-in-km3net/"/>
-<updated>2026-12-24T06:46:33+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. KM3NeT integrated the data-driven atmospheric lepton flux model Daemonflux into its atmospheric muon simulation. The paper tunes the parameterised simulation and compares it to data.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/25dac208a93f4d76</id>
-<title>IceCube Upgrade optical modules</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.34959"/>
-<updated>2026-12-24T06:46:33+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The Wavelength-shifting Optical Module (WOM) uses wavelength shifting and total internal reflection to raise the photon yield in the UV part of the Cherenkov spectrum. Twelve WOM modules will be deployed in the IceCube Upgrade to improve photon detection efficiency for low-energy analyses. The concept can also be applied at IceCube-Gen2.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/399bde27e1a53ead</id>
-<title>RELICS projected reach</title>
+<id>https://global-nu.org/news/6972e6a501d6b81b</id>
+<title>RELICS projections</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.38669"/>
-<updated>2026-12-24T06:46:33+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. RELICS is a liquid-xenon coherent-scattering experiment at a reactor. For a nominal exposure of about 5 kg yr, the projected median 90% confidence-level upper limit on the neutrino magnetic moment is 5.6 x 10^-11 mu_B. The study also considers millicharged particles, axion-like particles and dark photons.</summary>
+<updated>2026-12-25T06:46:53+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. A sensitivity study considers searches for new physics through electronic recoils in this reactor liquid-xenon experiment. For a nominal exposure of about 5 kg·yr, the projected median 90% confidence-level upper limit on the neutrino magnetic moment is 5.6 × 10⁻¹¹ Bohr magnetons.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/5846ee7c9c82851c</id>
-<title>The paper computes the neutrino emissivity of Delta-direct-Urca processes in neutron stars that contain Delta </title>
-<link rel="alternate" href="https://inspirehep.net/literature/3211621"/>
-<updated>2026-12-24T06:46:33+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The paper computes the neutrino emissivity of Delta-direct-Urca processes in neutron stars that contain Delta isobars. The record states that this contribution had not been explicitly determined before, although nucleonic and hyperonic Urca processes are established as dominant cooling mechanisms. It matters for thermal-evolution models of massive neutron stars.</summary>
+<id>https://global-nu.org/news/3b9c4f2543781490</id>
+<title>Nobel Week</title>
+<link rel="alternate" href="https://icecube.wisc.edu/news/awards/2026/12/francis-halzen-honored-during-nobel-week-2026/"/>
+<updated>2026-12-25T06:46:53+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Francis Halzen, IceCube principal investigator, was among the 2026 Nobel laureates honoured in Stockholm. The physics prize was awarded for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/50aafa4b9f0a252f</id>
-<title>The authors revisit the 7Be electron-capture measurement of the 7Li recoil peak by Smolsky et al., using its w</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3232939"/>
-<updated>2026-12-24T06:46:33+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The authors revisit the 7Be electron-capture measurement of the 7Li recoil peak by Smolsky et al., using its width (FWHM = 6.7 eV, sigma_E = 2.9 eV). They link the neutrino wave-packet extent to the production mechanism and to decoherence of the entangled emitted particles. It is a route to an experimental handle on wave-packet size.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/bca43a23f721d1b3</id>
-<title>The paper proves that every completely positive trace-preserving evolution covariant under rotations of the ma</title>
+<id>https://global-nu.org/news/fe326e379b5d7278</id>
+<title>A no-go theorem shows that two-flavour open-system oscillations cannot reveal a Majorana phase if the evolutio</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3217753"/>
-<updated>2026-12-24T06:46:33+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The paper proves that every completely positive trace-preserving evolution covariant under rotations of the mass-coherence plane is blind to a Majorana phase in two-flavour oscillations. A rate anisotropy in the environment can supply a phase reference, and the paper gives the exact finite-time dependence in that case. It states when decoherence could reveal a Majorana phase.</summary>
+<updated>2026-12-25T06:46:53+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. A no-go theorem shows that two-flavour open-system oscillations cannot reveal a Majorana phase if the evolution is covariant under rotations of the mass-coherence plane. This covers more than unital decoherence, and so restricts which environmental effects could make the phase observable in oscillations.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/6d1fa515e5f53a94</id>
-<title>The author proposes a single nuisance parameter, f_mig, that transfers events between proton-tagged and proton</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3203956"/>
-<updated>2026-12-24T06:46:33+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The author proposes a single nuisance parameter, f_mig, that transfers events between proton-tagged and proton-less topologies in GENIE-based reweighting for liquid-argon analyses. The parameter is presented as a methodological diagnostic and needs no event regeneration. It addresses a missing dial in the standard GENIE Reweight library for analyses split at a tracking threshold of about 35 MeV.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/f64354673357ae28</id>
-<title>The paper asks whether recent cosmological constraints on the sum of neutrino masses, which have reached or fa</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3212605"/>
-<updated>2026-12-24T06:46:33+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The paper asks whether recent cosmological constraints on the sum of neutrino masses, which have reached or fallen below the minimum implied by normal ordering in some analyses, can be reconciled with oscillation data. It tests a mass-varying-neutrino cosmology in which a pseudo-Nambu-Goldstone boson drives late-time acceleration and sets the neutrino masses. It uses CMB, BAO and supernova data.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/a6406eff0b602a59</id>
-<title>The paper studies a gauged U(1) L_mu - L_tau model with an ultralight vector boson that mixes kinetically with</title>
+<id>https://global-nu.org/news/7419adf08c0574bb</id>
+<title>An ultralight gauge boson of an L_μ − L_τ symmetry, kinetically mixed with the photon, generates a matter pote</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3208620"/>
-<updated>2026-12-24T06:46:33+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The paper studies a gauged U(1) L_mu - L_tau model with an ultralight vector boson that mixes kinetically with the photon. This produces an effective matter potential in the Sun that modifies MSW oscillations. It uses solar neutrino measurements from Borexino, SNO and Super-Kamiokande, and discusses prospects for JUNO and XLZD.</summary>
+<updated>2026-12-25T06:46:53+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. An ultralight gauge boson of an L_μ − L_τ symmetry, kinetically mixed with the photon, generates a matter potential in the Sun that modifies flavour conversion. The paper uses solar neutrino measurements to constrain this scenario and considers the prospects for JUNO and XLZD.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/0a1c8a750ad90f54</id>
+<title>Solar neutrino-electron scattering data from PandaX-4T and XENONnT are used to set exclusion limits on anomaly</title>
+<link rel="alternate" href="https://inspirehep.net/literature/3211628"/>
+<updated>2026-12-25T06:46:53+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Solar neutrino-electron scattering data from PandaX-4T and XENONnT are used to set exclusion limits on anomaly-free U(1) dark photon models with kinetic and mass mixing. It shows that dark matter detectors can test new neutrino interactions, with limits that depend on the leptonic charges of each model.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/fbd8befc307b6329</id>
+<title>Charged-current neutrino and antineutrino cross sections are calculated for xenon-129 and xenon-131, including</title>
+<link rel="alternate" href="https://inspirehep.net/literature/3234898"/>
+<updated>2026-12-25T06:46:53+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Charged-current neutrino and antineutrino cross sections are calculated for xenon-129 and xenon-131, including meson-exchange contributions. Directly measured values do not exist, so liquid-xenon detectors have to rely on such calculations.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/b498074b75636ab3</id>
+<title>A single empirical parameter is proposed to move simulated events between samples with and without a tagged pr</title>
+<link rel="alternate" href="https://inspirehep.net/literature/3203956"/>
+<updated>2026-12-25T06:46:53+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. A single empirical parameter is proposed to move simulated events between samples with and without a tagged proton in GENIE-based liquid-argon analyses. The standard reweighting library has no such adjustment, although oscillation analyses increasingly split their data in this way.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/a7229eed78330a4e</id>
+<title>The paper asks whether mass-varying neutrinos, coupled to a scalar field that drives cosmic acceleration, can </title>
+<link rel="alternate" href="https://inspirehep.net/literature/3212605"/>
+<updated>2026-12-25T06:46:53+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The paper asks whether mass-varying neutrinos, coupled to a scalar field that drives cosmic acceleration, can ease the apparent tension between cosmological inferences of the neutrino mass sum and oscillation data. It uses cosmic microwave background, baryon acoustic oscillation and supernova data to reconstruct how the masses evolve.</summary>
 </entry>
 </feed>
