@@ -114,20 +114,21 @@ check("a record starting today's bar left edge aligns with the TODAY line",
       and abs(float(bar_x) - float(today_x.group(1))) < 0.15,
       f"bar x={bar_x}, TODAY line x={today_x and today_x.group(1)}")
 
-# Meetings share a row when their bars and labels do not touch, and never
-# otherwise: one row each made a figure four times the map's height.
+# One row per meeting, however far apart, and the rows run in date order with
+# the concluded ones first: time goes right and down (Antonio, December 2026).
 apart = rec("Far Ahead", "2027-03-01", "2027-03-05")
 near = rec("Also Starts Today", "2026-08-14", "2026-08-16")
-ys = [re.search(r'y="([\d.]+)"', r).group(1)
-      for r in rects(figures.conference_timeline([starts_today, near, apart], [], today=TODAY))]
-check("meetings that overlap get rows of their own; one months later shares",
-      len(ys) == 3 and ys[0] != ys[1] and ys[2] == ys[0], ys)
-ext = [(0, 50), (10, 60), (61, 90), (100, 120), (0, 5)]
-lanes = figures._pack(ext)
-check("no two extents packed in the same row overlap",
-      all(b1 <= a2 or b2 <= a1
-          for i, (a1, b1) in enumerate(ext) for j, (a2, b2) in enumerate(ext)
-          if i < j and lanes[i] == lanes[j]), lanes)
+over = rec("Over", "2026-08-01", "2026-08-03", upcoming=False)
+stair = figures.conference_timeline([starts_today, near, apart], [over], today=TODAY)
+xy = [(float(re.search(r'x="([\d.]+)"', r).group(1)),
+       float(re.search(r'y="([\d.]+)"', r).group(1))) for r in rects(stair)]
+check("every meeting has a row of its own, one row pitch below the last",
+      [b[1] - a[1] for a, b in zip(xy, xy[1:])] == [figures.ROW] * 3, xy)
+check("later meetings are never above or left of earlier ones",
+      xy == sorted(xy), xy)
+names = re.findall(r'<div class="conf-tl__n"[^>]*>([^<]+)</div>', stair)
+check("the names column lists the same meetings in the same order",
+      names == ["Over", "Starts Today", "Also Starts Today", "Far Ahead"], names)
 
 # A record that ended yesterday (closing < today) is drawn muted, not as
 # "ahead" — this is what `recent` records look like once they reach the
@@ -343,7 +344,7 @@ check("with 20 upcoming, all 20 are shown and no selection is claimed",
       and "spread across" not in cap, cap)
 svg20 = render.CONFERENCES_PAGE.read_text(encoding="utf-8")
 check("and the figure really has 24 bars",
-      len(re.findall(r'<g class="conf-bar"', svg20.split('<div class="timeline-scroll">')[1]
+      len(re.findall(r'<g class="conf-bar"', svg20.split('<div class="timeline-scroll"')[1]
                      .split("</svg>")[0])) == 24)
 check("the caption's totals still report the true 20 upcoming and 10 recent",
       "20 upcoming and 10 recent meetings are tracked in full below" in cap, cap)

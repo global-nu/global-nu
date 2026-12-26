@@ -329,7 +329,10 @@ untaggedCard && untaggedCard.querySelectorAll('.conf-aff').length === 0
  * (figures.conf_attrs); when the map has a marker for that conference, the
  * card borrows its coordinates and photo. */
 const ROWS = `
-<figure class="figure"><div class="timeline-scroll"><svg>
+<figure class="figure"><div class="conf-tl">
+<div class="conf-tl__names"><div class="conf-tl__n" data-conf="conf:2812345" data-name="NuFact 2026"
+  data-dates="31 Aug – 5 Sep 2026" data-place="Shanghai" data-url="https://nufact2026.example.org/">NuFact 2026</div></div>
+<div class="timeline-scroll"><svg>
   <g class="conf-bar" data-conf="conf:2812345" data-name="NuFact 2026" data-dates="31 Aug – 5 Sep 2026"
      data-place="Shanghai" data-url="https://nufact2026.example.org/" data-tier="core"
      data-tier-label="Neutrino physics"><rect x="1" y="1" width="9" height="10"/><text>NuFact 2026</text></g>
@@ -338,7 +341,7 @@ const ROWS = `
      data-tier="" data-tier-label=""><rect x="20" y="1" width="9" height="10"/><text>NuTrieste</text></g>
   <g class="conf-bar" data-conf="conf:nomap" data-name="Unplaced Workshop" data-dates="1 Dec 2026"
      data-place="" data-url="" data-tier="" data-tier-label=""><rect x="40" y="1" width="9" height="10"/></g>
-</svg></div></figure>
+</svg></div></div></figure>
 <ul class="list list--news conf-list">
   <li data-conf="conf:erice" data-name="Erice School 2026" data-dates="14–22 Sep 2026"
       data-place="Erice, Italy" data-url="https://erice.example.org/" data-tier="" data-tier-label=""><b>Erice School 2026</b><span>14–22 Sep 2026 · Erice</span><span class="cites"><a href="https://erice.example.org/">Details</a></span></li>
@@ -371,6 +374,12 @@ rc && rc.classList.contains('conf-card--float') && rc.parentNode === dr.body
   ? ok('a card opened outside the map floats in <body>, not inside the map')
   : bad('the row card is not a floating card in <body>');
 
+click(dr, dr.body);
+click(dr, dr.querySelector('.conf-tl__n'));
+rc = dr.querySelector('.conf-card');
+rc && /NuFact 2026/.test(rc.textContent)
+  ? ok('a name in the left column opens the card too')
+  : bad('a timeline name did not open its card');
 click(dr, dr.querySelector('.conf-bar[data-conf="conf:trieste-photo"] text'));
 rc = dr.querySelector('.conf-card');
 dr.querySelectorAll('.conf-card').length === 1 && rc && /Neutrino Physics in Trieste/.test(rc.textContent)

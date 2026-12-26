@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The conference timeline scrolls sideways, and does not dwarf the map above it.
+"""The conference timeline scrolls sideways, and its names line up with its bars.
 
     ./.venv/bin/python3 tools/tests/test_timeline_proportion.py
 
@@ -18,13 +18,12 @@ being useless. So the checks below measure what a browser actually laid out:
 that the drawing overflows its scroll box, and that a screenful really is
 about four months.
 
-The second is the older bug this file was written for. Task 6's browser pass
-found `.figure svg{width:100%}` stretching the then-520x326 strip to fill a
-~1064px card, computing a 667px-tall drawing — nearly three times the map's
-239px on the same page. Keeping the drawing at its own size settles that too
-(a fixed scale cannot stretch), but the assertion stays: it is cheap, and it
-is the one that fails if some future rule starts scaling this figure by its
-card again.
+The second is the names column. It is HTML beside an svg, so nothing but the
+two row heights agreeing (ROW * UNIT_PX in figures.py, .conf-tl__n in
+site.css) keeps a name next to its own bar: one pixel of difference a row and
+the fiftieth name labels somebody else's meeting. It is measured at desktop
+and phone width. The figure is as tall as the list is long, on purpose
+(Antonio, December 2026), so its height is no longer compared with the map's.
 
 Nothing in the JS suite catches either one, and nothing could: jsdom does not
 lay out CSS, so `width:100%` and `width:auto` are indistinguishable to it —
@@ -59,10 +58,7 @@ PAGE = SITE / "conferences.html"
 # smaller type, so the months-visible check below is asserted here only.
 VIEWPORT = {"width": 1280, "height": 900}
 
-# Broken (drawing scaled to its card): measured 2.79x. Fixed: measured 0.94x.
-# 2.0 sits with real margin on both sides — the test is asking "does the
-# timeline still dwarf the map", not "is the ratio some exact number".
-MAX_HEIGHT_RATIO = 2.0
+PHONE = {"width": 390, "height": 844}
 
 # Four months, give or take the length of the months in view. The window is
 # wide because this asserts the DESIGN (a screenful is a few months, not a
@@ -94,30 +90,32 @@ else:
         page.wait_for_selector(".figure .timeline-scroll svg")
 
         timeline_svg = page.query_selector(".figure .timeline-scroll svg")
-        map_svg = page.query_selector(".confmap-figure svg")
-
         check("timeline svg found in the rendered page", timeline_svg is not None)
-        check("map svg found in the rendered page", map_svg is not None)
 
-        if timeline_svg is not None and map_svg is not None:
-            timeline_box = timeline_svg.bounding_box()
-            map_box = map_svg.bounding_box()
-
-            check(
-                "both figures render with non-zero size",
-                bool(timeline_box and map_box and timeline_box["height"] > 0 and map_box["height"] > 0),
-                f"timeline={timeline_box}  map={map_box}",
-            )
-
-            if timeline_box and map_box and map_box["height"] > 0:
-                ratio = timeline_box["height"] / map_box["height"]
-                check(
-                    f"timeline svg height stays within {MAX_HEIGHT_RATIO}x the map svg's "
-                    f"height at {VIEWPORT['width']}px (measured {ratio:.2f}x)",
-                    ratio <= MAX_HEIGHT_RATIO,
-                    f"timeline height={timeline_box['height']:.1f}px, "
-                    f"map height={map_box['height']:.1f}px, ratio={ratio:.2f}",
-                )
+        for size in (PHONE, VIEWPORT):
+            page.set_viewport_size(size)
+            page.reload()
+            today = page.evaluate("""() => {
+                const box = document.querySelector('.timeline-scroll');
+                return {x: box.dataset.todayX - box.scrollLeft, w: box.clientWidth};
+            }""")
+            check(f"at {size['width']}px the timeline opens with today in view",
+                  0 <= today["x"] <= today["w"] / 2, str(today))
+            rows = page.evaluate("""() => {
+                const mid = e => { const r = e.getBoundingClientRect();
+                                   return (r.top + r.bottom) / 2; };
+                const id = e => e.getAttribute('data-conf');
+                const names = [...document.querySelectorAll('.conf-tl__n')];
+                const bars = [...document.querySelectorAll('.conf-tl .conf-bar')];
+                return {n: names.length, bars: bars.length,
+                        same: names.every((e, i) => bars[i] && id(e) === id(bars[i])),
+                        off: Math.max(...names.map((e, i) =>
+                            Math.abs(mid(e) - mid(bars[i].querySelector('rect')))))};
+            }""")
+            check(f"at {size['width']}px each of the {rows['n']} names stands beside "
+                  f"its own bar (worst offset {rows['off']:.1f}px)",
+                  rows["n"] > 0 and rows["n"] == rows["bars"] and rows["same"]
+                  and rows["off"] < 2, str(rows))
 
         # The drawing must overflow its scroll box — that is the feature.
         geom = page.evaluate("""() => {
@@ -145,4 +143,4 @@ print()
 if problems:
     print(f"  ! {len(problems)} of {checks} checks failed")
     sys.exit(1)
-print(f"all {checks} checks pass — the timeline scrolls at its own scale, and does not dwarf the map above it")
+print(f"all {checks} checks pass — the timeline scrolls at its own scale, and every name stands beside its bar")

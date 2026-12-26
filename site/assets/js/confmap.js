@@ -13,7 +13,7 @@
  * IIFE, "use strict", var, no build step, no dependency, and every
  * enhancement guarded so a missing API disables the one thing that needs it
  * rather than taking the rest down. It touches the map (`.confmap-figure`),
- * the conference timeline (`.timeline-scroll`) and the conference lists
+ * the conference timeline (`.conf-tl`) and the conference lists
  * (`.conf-list`) — all three open the same card, see wireRows — and does
  * nothing at all if the page has none of them, because this file is loaded
  * only by conferences.md but must survive being loaded anywhere else too.
@@ -63,6 +63,17 @@
       wireTip(fig, stage, svg, pins);
     }
     wireRows(card, svg);
+    showToday();
+  }
+
+  /* On a phone the first weeks of the timeline are all it can show, and they
+   * belong to the meetings just concluded. Where today's line would start out
+   * past the middle of the box, the view opens on it instead, with a strip of
+   * the past left in sight. The position comes from figures.py. */
+  function showToday() {
+    var box = document.querySelector(".conf-tl .timeline-scroll");
+    var x = box ? parseFloat(box.getAttribute("data-today-x")) : NaN;
+    if (box && x > box.clientWidth / 2) box.scrollLeft = x - 26;
   }
 
   function ensureStage(svg) {
@@ -449,7 +460,7 @@
    * middle- or modifier-click on the link is left alone, so "open in a new
    * tab" still works. */
   function wireRows(card, svg) {
-    var hosts = document.querySelectorAll(".timeline-scroll, .conf-list");
+    var hosts = document.querySelectorAll(".conf-tl, .conf-list");
     if (!hosts.length) return;
     var SEL = ".conf-bar[data-name], .conf-tl__n[data-name], li[data-name]";
 
@@ -505,9 +516,9 @@
     for (i = 0; i < hosts.length; i++) {
       hosts[i].addEventListener("click", onClick);
       // Keyboard: a list row with a "Details" link is already reachable, and
-      // Enter on the link fires the click above. A timeline bar (its label
-      // travels with it inside the same <g>) and a row with no URL are not,
-      // so they become buttons here — and only here, for the same reason the
+      // Enter on the link fires the click above. A timeline bar and a row with
+      // no URL are not, so they become buttons here (the timeline's names
+      // repeat their bars, and would only double the tab stops) — and only here, for the same reason the
       // map's markers do (see wireCard).
       els = hosts[i].querySelectorAll(".conf-bar[data-name], li[data-name]");
       for (j = 0; j < els.length; j++) {

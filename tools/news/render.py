@@ -847,17 +847,15 @@ def conferences(records: list[dict], log: logging.Logger,
         # The scroll is not discoverable on its own: a drawing wider than its
         # card looks like a drawing that was cut off, and nothing on the page
         # says otherwise. One clause is cheaper than a scrollbar nobody sees.
-        caption += (f". The next four months are shown — scroll the figure "
-                   f"sideways for the rest of the year. "
+        caption += (f". One row per meeting, in date order — scroll the "
+                   f"figure sideways for later dates. "
                    f"{len(upcoming)} upcoming and {len(recent)} recent "
                    f"meeting{'' if len(upcoming) + len(recent) == 1 else 's'} "
                    f"are tracked in full below.")
         timeline_block = f"""
 <figure class="figure">
 <h4>Timeline</h4>
-<div class="timeline-scroll">
 {timeline}
-</div>
 <p class="cap">{caption}</p>
 </figure>
 """

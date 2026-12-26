@@ -383,6 +383,19 @@ h4{font-weight:700;font-size:1.02rem}
 .figure .timeline-scroll{overflow-x:auto;overscroll-behavior-x:contain}
 .figure .timeline-scroll svg{width:auto;max-width:none;min-width:0;
   height:auto;display:block;margin-inline:0}
+/* The meetings' names, in a column that stays put while the calendar scrolls.
+   A name must be exactly as tall as a row of the drawing (ROW * UNIT_PX in
+   tools/news/figures.py) or names and bars drift apart row after row. */
+.conf-tl{display:flex;align-items:flex-start}
+.conf-tl__names{flex:0 0 auto;width:14.5rem;border-right:1px solid var(--line)}
+.conf-tl__n{height:24px;line-height:24px;padding-right:.7rem;font-size:.79rem;
+  color:var(--text-soft);text-align:right;white-space:nowrap;overflow:hidden;
+  text-overflow:ellipsis}
+.conf-tl .timeline-scroll{flex:1 1 auto;min-width:0}
+@media (max-width:40rem){
+  .conf-tl__names{width:8.5rem}
+  .conf-tl__n{font-size:.72rem;padding-right:.5rem}
+}
 .legend{display:flex;gap:1.1rem;font-family:var(--mono);font-size:.8rem;
   color:var(--text-mute);margin-top:.7rem;flex-wrap:wrap}
 .legend i{display:inline-block;width:1.6rem;height:2px;vertical-align:middle;

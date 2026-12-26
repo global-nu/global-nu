@@ -79,9 +79,12 @@ def conf_attrs(conf: dict) -> str:
 # --------------------------------------------------------------------------- #
 # the conference timeline
 # --------------------------------------------------------------------------- #
-# Small on purpose: this sits above the two lists that are the point of the
-# page, and a reader who scrolled here for "what's next" should not have to
-# scroll past a tall figure to reach it.
+# One row per meeting, in date order, so time runs both ways: to the right along
+# the axis and down the rows. The names stand in a column of their own on the
+# left, outside the part that scrolls, as on Antonio's home page. For four days
+# in December 2026 meetings months apart shared a row, which made the figure
+# four times shorter; Antonio found it confusing and asked for this back. The
+# height is the price of the diagonal and is accepted.
 #
 # The figure is WIDER than the space it is given, and scrolls sideways inside
 # it (.figure .timeline-scroll in site.css). That is the whole geometry here:
@@ -100,14 +103,15 @@ def conf_attrs(conf: dict) -> str:
 # on screen (a percentage width, say, so a card of any size shows exactly four
 # months) scales the type and the row pitch with it, and a 14-row strip on a
 # 1064px card came back 666px tall — the full-screen figure this page has
-# fought twice already. A fixed unit scale cannot do that: the figure is
-# ~390px tall on every screen, and a wider card simply shows more calendar.
+# fought twice already. A fixed unit scale cannot do that: a row is
+# ROW * UNIT_PX px tall on every screen, and a wider card simply shows more
+# calendar.
 #
 # 875 units at UNIT_PX puts four months in ~1050px, which is about the card
 # width on a 1280px screen. A narrower card therefore shows less than four
 # months rather than shrinking the type to fit — the same trade .table-scroll
 # makes, and the reason the drawing scrolls at all.
-ROW = 20
+ROW = 20               # .conf-tl__n in site.css is ROW * UNIT_PX px tall
 PAD_TOP = 26
 PAD_BOTTOM = 20
 VIEW = 875             # viewBox units to MONTHS_VISIBLE months
@@ -224,46 +228,15 @@ def _spread(entries: list[tuple[dict, _dt.date, _dt.date]], limit: int,
     return [entries[i] for i in sorted(picked[:limit])]
 
 
-def _label(c: dict, x1: float, w: float, width: float
-           ) -> tuple[str, str, str, float, tuple[float, float]]:
-    """Name, place, text anchor, text x and the horizontal extent of the bar
-    together with its label."""
-    name = _short(c, 30)
-    place = _trim(c.get("extra", {}).get("place", ""), 24)
-    room = _text_w(name, 10.5) + (_text_w(place, 9) + 6 if place else 0)
-    if x1 + w + 8 + room <= width:
-        return name, place, "start", x1 + w + 8, (x1, x1 + w + 8 + room)
-    # No room to the right (a meeting at the very end of the span): the label
-    # reads back towards the bar instead of off the edge.
-    return name, place, "end", x1 - 8, (x1 - 8 - room, x1 + w)
-
-
-def _pack(extents: list[tuple[float, float]], gap: float = 14) -> list[int]:
-    """A row for each extent: the first one where it overlaps nothing.
-
-    One row per meeting made a figure as tall as the list is long, and left
-    most of every screenful empty: the bars run down a diagonal. Meetings
-    months apart can share a row.
-    """
-    rows: list[list[tuple[float, float]]] = []
-    out = []
-    for a, b in extents:
-        for i, row in enumerate(rows):
-            if all(b + gap <= lo or a >= hi + gap for lo, hi in row):
-                break
-        else:
-            i = len(rows)
-            rows.append([])
-        rows[i].append((a, b))
-        out.append(i)
-    return out
-
-
 def conference_timeline(upcoming: list[dict], recent: list[dict],
                         today: _dt.date | None = None,
                         max_rows: int = 14,
                         log: logging.Logger | None = None) -> str:
-    """A Gantt-style strip: one bar per conference, with a line for today.
+    """A Gantt-style chart: one row per conference, with a line for today.
+
+    Returns a column of names and, beside it, the drawing in its scroll box.
+    Rows are in date order whatever their tense, so the concluded ones come
+    first and the bars step down as time moves right.
 
     Reading a list of date ranges is work; seeing which one is next, which is
     running and which has just finished is immediate. That is the whole point
@@ -303,6 +276,7 @@ def conference_timeline(upcoming: list[dict], recent: list[dict],
     entries = entries + rec[:max(0, max_rows - len(entries))]
     if not entries:
         return ""
+    entries.sort(key=lambda entry: entry[1:])
 
     lo = min(s for _, s, _ in entries)
     hi = max(e for _, _, e in entries)
@@ -331,12 +305,22 @@ def conference_timeline(upcoming: list[dict], recent: list[dict],
 
     # A one-day meeting still needs a mark, hence the 4 units.
     spans = [(x_of(s), max(x_of(e) - x_of(s), 4.0)) for _, s, e in entries]
-    labels = [_label(c, x1, w, width)
-              for (c, _s, _e2), (x1, w) in zip(entries, spans)]
-    rows = _pack([lab[4] for lab in labels])
-    height = PAD_TOP + ROW * (max(rows) + 1) + PAD_BOTTOM
+    height = PAD_TOP + ROW * len(entries) + PAD_BOTTOM
 
+    # The names, one per row, in the same order as the bars. A bar's centre is
+    # 9 units into its row and a name's is ROW / 2, hence the 1 unit less.
     parts = [
+        '<div class="conf-tl">',
+        f'<div class="conf-tl__names" '
+        f'style="padding-top:{(PAD_TOP - 1) * UNIT_PX:g}px">',
+    ]
+    for c, _start, _end in entries:
+        faded = "" if c.get("extra", {}).get("upcoming") else ' style="opacity:.55"'
+        parts.append(f'<div class="conf-tl__n"{faded}{conf_attrs(c)}>'
+                     f'{_e(_short(c, 30))}</div>')
+    parts += [
+        '</div>',
+        f'<div class="timeline-scroll" data-today-x="{x_of(today) * UNIT_PX:.0f}">',
         # The width/height attributes ARE the size this figure renders at: the
         # CSS hands it back its intrinsic size instead of stretching it to the
         # card (see .figure .timeline-scroll svg in site.css), because a
@@ -395,7 +379,7 @@ def conference_timeline(upcoming: list[dict], recent: list[dict],
         f'font-family:var(--display,sans-serif)">TODAY</text>')
 
     for i, (c, start, end) in enumerate(entries):
-        y = PAD_TOP + rows[i] * ROW
+        y = PAD_TOP + i * ROW
         extra = c.get("extra", {})
         ahead = bool(extra.get("upcoming"))
         running = bool(extra.get("in_progress"))
@@ -416,9 +400,10 @@ def conference_timeline(upcoming: list[dict], recent: list[dict],
         tail = ((f" — {aff['label']}" if aff.get("label") else "")
                 + (f" ({aff['why']})" if aff.get("why") else ""))
 
-        # The bar and its label sit in one <g class="conf-bar"> carrying the
-        # card's data (conf_attrs): a click on either opens the same card the
-        # map does (confmap.js, wireRows).
+        # The bar and the place beside it sit in one <g class="conf-bar">
+        # carrying the card's data (conf_attrs): a click on either, or on the
+        # name in the left column, opens the same card the map does
+        # (confmap.js, wireRows).
         parts.append(f'<g class="conf-bar"{conf_attrs(c)}>')
         parts.append(
             f'<rect x="{x1:.1f}" y="{y + 4}" width="{w:.1f}" height="10" rx="5" '
@@ -426,26 +411,20 @@ def conference_timeline(upcoming: list[dict], recent: list[dict],
             f'{_e(_short(c, 40))}: {start.isoformat()} → {end.isoformat()}'
             f'{_e(state)}{_e(tail)}</title></rect>')
 
-        # The name travels WITH the bar, rather than sitting in a fixed column
-        # down the left. In a drawing that scrolls, that column is the first
-        # thing to leave the screen — a reader who swipes to next spring would
-        # be looking at unlabelled bars — and it was never legible for long
-        # names anyway: at 122 units it clipped "CZ+SK HEP Workshop" to
-        # "Z+SK HEP Workshop". Beside the bar there is as much room as the
-        # calendar leaves.
-        name, place, anchor, text_x, _extent = labels[i]
-        label = (f'<tspan style="fill:var(--text-soft);font-size:10.5px">'
-                 f'{_e(name)}</tspan>')
+        place = _trim(extra.get("place", ""), 30)
         if place:
-            label += (f'<tspan dx="6" style="fill:var(--text-mute);'
-                      f'font-size:9px">{_e(place)}</tspan>')
-        parts.append(
-            f'<text x="{text_x:.1f}" y="{y + 12.5}" text-anchor="{anchor}" '
-            f'style="opacity:{opacity};font-family:var(--body,sans-serif)">'
-            f'{label}</text>')
+            # A meeting at the very end of the span has no room to its right:
+            # its place reads back towards the bar instead of off the edge.
+            anchor, text_x = "start", x1 + w + 8
+            if text_x + _text_w(place, 9.5) > width:
+                anchor, text_x = "end", x1 - 8
+            parts.append(
+                f'<text x="{text_x:.1f}" y="{y + 12.5}" text-anchor="{anchor}" '
+                f'style="fill:var(--text-mute);font-size:9.5px;opacity:{opacity};'
+                f'font-family:var(--body,sans-serif)">{_e(place)}</text>')
         parts.append('</g>')
 
-    parts.append("</svg>")
+    parts += ["</svg>", "</div>", "</div>"]
     return "\n".join(parts)
 
 
