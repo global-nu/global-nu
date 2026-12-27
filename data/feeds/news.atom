@@ -5,118 +5,118 @@
 <subtitle>Summaries written automatically with AI from fetched sources; each links to its source.</subtitle>
 <link rel="alternate" type="text/html" href="https://global-nu.org/news.html"/>
 <link rel="self" type="application/atom+xml" href="https://global-nu.org/data/feeds/news.atom"/>
-<updated>2026-12-26T06:47:07+00:00</updated>
+<updated>2026-12-27T06:46:12+00:00</updated>
 <author><name>global-nu.org, Bari group</name></author>
 <entry>
-<id>https://global-nu.org/news/1d474fc37fe99f6b</id>
+<id>https://global-nu.org/news/efe1a70423ada816</id>
 <title>JUNO and mass ordering</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.31365"/>
-<updated>2026-12-26T06:47:07+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. A preprint by Li and Liu combines JUNO and Daya Bay measurements with accelerator and atmospheric data, without using the internal mass-ordering sensitivity of those data. In terms of the difference |Δm²31|−|Δm²32|, the combined best fit lies 0.32σ from normal ordering and 2.69σ from inverted ordering. Separately, Capozzi, Lisi, Marcone and co-authors present a global three-neutrino analysis that includes new results released in 2026.</summary>
+<updated>2026-12-27T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Li and Liu combine JUNO and Daya Bay measurements with accelerator and atmospheric data, without using the internal ordering sensitivity of the latter two. Projected onto the difference |Δm²31| − |Δm²32|, the combined best fit lies 0.32σ from normal ordering and 2.69σ from inverted ordering.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/94504612f29170d1</id>
-<title>JUNO water purity</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3230793"/>
-<updated>2026-12-26T06:47:07+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Direct contact between water and liquid scintillator during detector filling sets a requirement of less than 50 μBq/m³ of radium-226 in the ultrapure water. A published paper reports a measurement system sensitive down to 3.9 μBq/m³ and an optimised 100 t/h water production process.</summary>
+<id>https://global-nu.org/news/614d19ac766bbe2d</id>
+<title>Global oscillation fit</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.34662"/>
+<updated>2026-12-27T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Capozzi, Lisi, Marcone and co-authors present a three-neutrino analysis of solar, atmospheric, accelerator and reactor data, including results released in 2026, in the light of JUNO. They first combine solar and reactor data, which constrain θ12, δm², θ13 and |Δm²| but not θ23, δ or the mass ordering, and then introduce further data sets in sequence.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/e41c790451ec245c</id>
-<title>Super-Kamiokande hep search</title>
+<id>https://global-nu.org/news/0a7e66b5b1328f23</id>
+<title>Solar hep neutrinos</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.33844"/>
-<updated>2026-12-26T06:47:07+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The collaboration reports a search for solar hep neutrinos in the full Super-Kamiokande-IV solar data set of 2970 live days. The fitted flux is 10 (+15, −8) × 10³ cm⁻² s⁻¹ at 68.3% confidence.</summary>
+<updated>2026-12-27T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The Super-Kamiokande Collaboration reports a search using the full SK-IV solar data set of 2970 live days. A profiled likelihood fit with the Feldman-Cousins method gives a hep flux of 10 (+15, −8) × 10³ cm⁻² s⁻¹ at 68.3% confidence.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/1d6145bbdbaf0ec0</id>
-<title>IceCube tau neutrinos</title>
+<id>https://global-nu.org/news/7dd1c59879b41d24</id>
+<title>Astrophysical tau neutrinos</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.41336"/>
-<updated>2026-12-26T06:47:07+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Preliminary results on the flavour composition of the diffuse astrophysical flux use 13 years of double-cascade data, combined with through-going tracks and single cascades. The analysis tags tau-neutrino charged-current interactions through the two cascades produced at tau creation and decay.</summary>
+<updated>2026-12-27T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. IceCube authors present preliminary results on the flavour composition of the diffuse astrophysical flux, using 13 years of double cascade data together with through-going tracks and single cascades. The analysis tags tau neutrino charged-current interactions through their double-cascade topology.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/ff54515aa17b6f48</id>
 <title>IceCube-Gen2 funding</title>
 <link rel="alternate" href="https://icecube.wisc.edu/news/awards/2026/12/the-u-s-national-science-foundation-award-propels-the-next-generation-of-icecube/"/>
-<updated>2026-12-26T06:47:07+00:00</updated>
+<updated>2026-12-27T06:46:12+00:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. The US National Science Foundation has awarded the IceCube Neutrino Observatory $17.5 million through its Mid-scale Research Infrastructure-1 programme. The award supports the design and development of IceCube-Gen2, the proposed extension of the detector.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/960c50cc73bda982</id>
-<title>Nobel Week</title>
+<id>https://global-nu.org/news/e8a21edb91bb5f78</id>
+<title>Nobel Prize celebrations</title>
 <link rel="alternate" href="https://icecube.wisc.edu/news/awards/2026/12/francis-halzen-honored-during-nobel-week-2026/"/>
-<updated>2026-12-26T06:47:07+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Francis Halzen, IceCube principal investigator, was among the 2026 laureates honoured in Stockholm. The Nobel Prize in Physics was awarded for decisive contributions to the observatory and the discovery of high-energy neutrinos of astrophysical origin.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/5cabbbac095f8bc8</id>
-<title>KM3NeT atmospheric muons</title>
-<link rel="alternate" href="https://www.km3net.org/exploiting-daemonflux-in-km3net/"/>
-<updated>2026-12-26T06:47:07+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. A new paper from the collaboration integrates Daemonflux, a data-driven model of atmospheric lepton fluxes, into the KM3NeT atmospheric muon simulation and compares the result with data.</summary>
+<updated>2026-12-27T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Francis Halzen, IceCube principal investigator, was among those honoured in Stockholm during Nobel Week. The 2026 physics prize was awarded for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin.</summary>
 </entry>
 <entry>
 <id>https://global-nu.org/news/5a8dd08bb7fec3b2</id>
 <title>DUNE construction</title>
 <link rel="alternate" href="https://www.colorado.edu/physics/2026/12/14/cu-physicists-help-build-next-big-particle-physics-experiment-construction-begins-dune"/>
-<updated>2026-12-26T06:47:07+00:00</updated>
+<updated>2026-12-27T06:46:12+00:00</updated>
 <summary type="text">AI-generated summary of the linked source; may contain errors. Construction is under way at the far site. A University of Colorado team is working on a prototype of the near detector, which will be housed at Fermilab.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/0b8d366a04488a6e</id>
-<title>Open-water detectors</title>
+<id>https://global-nu.org/news/9c55b455118cbdf0</id>
+<title>Open-water detector deployment</title>
 <link rel="alternate" href="https://www.timberjay.com/stories/seven-neutrino-detectors-deployed,52465"/>
-<updated>2026-12-26T06:47:07+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Fermilab deployed seven of ten neutrino detectors in Lake Vermilion before ending work for the season. The deployed detectors are now taking data to study how accelerator-produced neutrinos behave in open water.</summary>
+<updated>2026-12-27T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Fermilab reports that seven of ten neutrino detectors were deployed in Lake Vermilion before work ended for the season. The detectors are now taking data to study accelerator-produced neutrinos in open water.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/fbbda40ef4d98234</id>
+<id>https://global-nu.org/news/4fa2e1287358a52e</id>
+<title>Atmospheric muon simulation</title>
+<link rel="alternate" href="https://www.km3net.org/exploiting-daemonflux-in-km3net/"/>
+<updated>2026-12-27T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. A new KM3NeT paper integrates Daemonflux, a data-driven model of the atmospheric lepton flux, into the collaboration's atmospheric muon simulation and compares the simulation with data.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/f4305a878823be94</id>
 <title>RELICS projections</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.38669"/>
-<updated>2026-12-26T06:47:07+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. A preprint studies how this liquid-xenon reactor experiment could probe physics beyond the Standard Model through electronic recoils. For an exposure of about 5 kg·yr, the projected median 90% confidence-level upper limit on the neutrino magnetic moment is 5.6 × 10⁻¹¹ Bohr magnetons.</summary>
+<updated>2026-12-27T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. A study of the liquid-xenon reactor experiment RELICS examines its reach for new physics through electronic recoils. For a nominal exposure of about 5 kg·yr, the projected median 90% confidence-level upper limit on the neutrino magnetic moment is 5.6 × 10⁻¹¹ Bohr magnetons.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/63de727326313154</id>
-<title>Otsuka proves that in two-flavour oscillations, open-system evolution that is covariant under rotations of the</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3217753"/>
-<updated>2026-12-26T06:47:07+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Otsuka proves that in two-flavour oscillations, open-system evolution that is covariant under rotations of the mass-coherence plane is exactly blind to the Majorana phase. The theorem states a condition under which decoherence cannot be used to reveal that phase.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/0342f2ec0b2d3e98</id>
-<title>Ray and co-authors revisit a high-precision measurement of the lithium-7 recoil peak following electron captur</title>
+<id>https://global-nu.org/news/999c2a99cd7bde8a</id>
+<title>Ray and co-authors use the width of the ⁷Li recoil peak, measured with high precision after electron capture d</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3232939"/>
-<updated>2026-12-26T06:47:07+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Ray and co-authors revisit a high-precision measurement of the lithium-7 recoil peak following electron capture in beryllium-7, with the aim of determining the spatial extent of the neutrino wave packet. The size of the wave packet is tied to how the neutrino is produced and subsequently decoheres.</summary>
+<updated>2026-12-27T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Ray and co-authors use the width of the ⁷Li recoil peak, measured with high precision after electron capture decay of ⁷Be, to determine the spatial extent of the neutrino wave packet. That extent is set by the production mechanism and subsequent decoherence, so it bears on the quantum description of propagating neutrinos.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/54a514f5f23128e9</id>
-<title>Kasurinen, Pirinen and Suhonen calculate charged-current neutrino and antineutrino cross sections on xenon-129</title>
+<id>https://global-nu.org/news/84e49e53420d4716</id>
+<title>Kasurinen, Pirinen and Suhonen calculate charged-current neutrino and antineutrino cross sections on ¹²⁹Xe and</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3234898"/>
-<updated>2026-12-26T06:47:07+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Kasurinen, Pirinen and Suhonen calculate charged-current neutrino and antineutrino cross sections on xenon-129 and xenon-131, including meson-exchange contributions. Such calculations are needed for liquid-xenon detectors because directly measured cross sections do not exist.</summary>
+<updated>2026-12-27T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Kasurinen, Pirinen and Suhonen calculate charged-current neutrino and antineutrino cross sections on ¹²⁹Xe and ¹³¹Xe, including meson-exchange contributions. Calculations are needed because no directly measured cross sections exist for these detector materials.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/ec63360e8fc46e59</id>
-<title>Rodrigues and co-authors study whether mass-varying neutrinos, coupled to a scalar field that drives late-time</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3212605"/>
-<updated>2026-12-26T06:47:07+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Rodrigues and co-authors study whether mass-varying neutrinos, coupled to a scalar field that drives late-time cosmic acceleration, can ease the possible tension between cosmological bounds on the sum of neutrino masses and oscillation data. They reconstruct the evolution of the neutrino mass from cosmic microwave background, baryon acoustic oscillation and supernova data.</summary>
+<id>https://global-nu.org/news/3f92c3059a61b70e</id>
+<title>Otsuka proves that, in two-flavour oscillations, any completely positive trace-preserving evolution covariant </title>
+<link rel="alternate" href="https://inspirehep.net/literature/3217753"/>
+<updated>2026-12-27T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Otsuka proves that, in two-flavour oscillations, any completely positive trace-preserving evolution covariant under rotations of the mass-coherence plane is exactly blind to the Majorana phase. The result delimits the kinds of decoherence through which such a phase could be observed.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/700ebd1d5e4d865d</id>
-<title>Lopes considers a gauged Lμ−Lτ model in which an ultralight vector boson, through kinetic mixing with the phot</title>
+<id>https://global-nu.org/news/132d60ecded6f87a</id>
+<title>Lopes studies an ultralight gauge boson of the Lμ − Lτ symmetry which, through kinetic mixing with the photon,</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3208620"/>
-<updated>2026-12-26T06:47:07+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Lopes considers a gauged Lμ−Lτ model in which an ultralight vector boson, through kinetic mixing with the photon, generates an effective matter potential inside the Sun. This modifies solar flavour conversion, so solar neutrino measurements can be used to constrain the model.</summary>
+<updated>2026-12-27T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Lopes studies an ultralight gauge boson of the Lμ − Lτ symmetry which, through kinetic mixing with the photon, creates an additional matter potential in the Sun and so modifies flavour conversion. The paper uses solar neutrino measurements from Borexino, SNO and Super-Kamiokande and considers prospects for JUNO and XLZD.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/105e8c8a1d51fe36</id>
-<title>Ma and Wang model neutrino and cascade gamma-ray production near the supermassive black hole in NGC 1068, usin</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3215537"/>
-<updated>2026-12-26T06:47:07+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Ma and Wang model neutrino and cascade gamma-ray production near the supermassive black hole in NGC 1068, using multimessenger data including updated IceCube measurements. The work addresses the physical conditions needed to produce neutrinos in this extragalactic source.</summary>
+<id>https://global-nu.org/news/b048287a638af193</id>
+<title>Rodrigues and co-authors ask whether a mass-varying neutrino model can ease the possible tension between cosmo</title>
+<link rel="alternate" href="https://inspirehep.net/literature/3212605"/>
+<updated>2026-12-27T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Rodrigues and co-authors ask whether a mass-varying neutrino model can ease the possible tension between cosmological limits on the sum of neutrino masses and oscillation data. A pseudo-Nambu-Goldstone boson drives late-time acceleration and controls the neutrino masses, whose evolution is reconstructed from cosmic microwave background, baryon acoustic oscillation and supernova data.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/221d8726d35b6d17</id>
+<title>Viaux proposes a single empirical nuisance parameter that moves simulated neutrino-argon events between proton</title>
+<link rel="alternate" href="https://inspirehep.net/literature/3203956"/>
+<updated>2026-12-27T06:46:12+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Viaux proposes a single empirical nuisance parameter that moves simulated neutrino-argon events between proton-tagged and proton-less samples, a transfer for which the standard GENIE reweighting library has no control. This is relevant to liquid-argon oscillation analyses that split their data by these topologies.</summary>
 </entry>
 </feed>
