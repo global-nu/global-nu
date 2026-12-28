@@ -25,28 +25,26 @@ katex: false
 <span aria-hidden="true">⚠</span>
 <div><b>This page is generated automatically by a script from the arXiv API,
 and may contain errors.</b>
-<span class="stamp">Last successful update: 27 December 2026, 07:46 CET</span></div>
+<span class="stamp">Last successful update: 28 December 2026, 07:46 CET</span></div>
 </div>
 <p class="digest-dates small"><b>This edition:</b> preprints first submitted 21 Dec 2026 – 24 Dec 2026. Each entry gives its own dates: first submission, latest update when there is one, and announcement when the source states it. arXiv announces submissions on its own schedule, so the newest of these may not have been announced yet.</p>
 <!-- QUIET:BEGIN -->
 <p class="small muted"><b>arXiv made no announcement for
-27 December 2026.</b> Its listing feeds are empty, as they are at weekends and on
+28 December 2026.</b> Its listing feeds are empty, as they are at weekends and on
 <a href="https://info.arxiv.org/help/availability.html">arXiv's announcement
 holidays</a>, so nothing below is new today: the list will change with the
 next announcement.</p>
 <!-- QUIET:END -->
 
 <div class="section-head"><h2>Experimental</h2>
-<p>7 preprints</p></div>
+<p>5 preprints</p></div>
 
 <ul class="list list--news">
 <li><b><a href="https://arxiv.org/abs/2612.35062">Electron neutrinos from a nearby supernova: Spectral reconstruction and mass ordering sensitivity with a ton-scale GAGG detector</a></b><span>Takashi Iida · first submitted 21 Dec 2026</span><span class="tags"><span class="tag">hep-ex</span><span class="tag">astro-ph.HE</span><span class="tag">astro-ph.IM</span></span></li>
-<li><b><a href="https://arxiv.org/abs/2612.33844">Search for solar hep neutrinos with the Super-Kamiokande-IV dataset</a></b><span>The Super-Kamiokande Collaboration, Y. Wu, K. Abe et al. · first submitted 21 Dec 2026 · updated 23 Dec 2026</span><span class="tags"><span class="tag">hep-ex</span></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.39909">A Low Radioactive Background Design Implementation Framework</a></b><span>John L. Orrell · first submitted 23 Dec 2026</span><span class="tags"><span class="tag">physics.ins-det</span><span class="tag">hep-ex</span><span class="tag">nucl-ex</span></span><span class="cites"><a href="https://doi.org/10.1063/5.0360949">DOI</a></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.38669">Projected Sensitivities to New Physics in RELICS with Electronic Recoils</a></b><span>Yuyong Yue, Huayu Dai, Chang Cai et al. · first submitted 23 Dec 2026</span><span class="tags"><span class="tag">hep-ex</span><span class="tag">hep-ph</span></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.37319">Reconstruction of photophilic axion-like particle decays with the SplitCal electromagnetic calorimeter</a></b><span>Walter Marcello Bonivento, Matei Climescu, Kirill Skovpen et al. · first submitted 22 Dec 2026</span><span class="tags"><span class="tag">hep-ex</span></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.37467">Fast Machine Learning for Science: A Community Vision</a></b><span>Javier Duarte, Ryan Kastner, Thea Aarrestad et al. · first submitted 22 Dec 2026 · updated 24 Dec 2026</span><span class="tags"><span class="tag">physics.ins-det</span><span class="tag">astro-ph.IM</span><span class="tag">hep-ex</span></span></li>
-<li><b><a href="https://arxiv.org/abs/2612.33909">Search for the lepton-flavor violating decays τ⁻→ℓ⁻η at Belle II</a></b><span>Belle II Collaboration, M. Abumusabh, I. Adachi et al. · first submitted 21 Dec 2026</span><span class="tags"><span class="tag">hep-ex</span></span></li>
 </ul>
 
 
@@ -55,7 +53,7 @@ next announcement.</p>
 ::: section alt
 
 <div class="section-head"><h2>Theory</h2>
-<p>101 preprints</p></div>
+<p>96 preprints</p></div>
 
 <ul class="list list--news">
 <li><b><a href="https://arxiv.org/abs/2612.37631">Bounds on 3+1 active-sterile neutrino oscillations in very low reheating scenarios</a></b><span>Nicola Barbieri, Thejs Brinckmann, Mario Fernández Navarro et al. · first submitted 22 Dec 2026</span><span class="tags"><span class="tag">astro-ph.CO</span><span class="tag">hep-ph</span></span></li>
@@ -91,7 +89,6 @@ next announcement.</p>
 <li><b><a href="https://arxiv.org/abs/2612.36068">Quantum stress of an axion fluid</a></b><span>Jai-chan Hwang, Donghui Jeong, Hyerim Noh · first submitted 22 Dec 2026</span><span class="tags"><span class="tag">gr-qc</span><span class="tag">astro-ph.CO</span><span class="tag">hep-ph</span></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.35603">Improving searches for off-axis beam-produced dark matter at ICARUS</a></b><span>Lua F. T. Airoldi, Kevin J. Kelly, Pedro A. N. Machado et al. · first submitted 21 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span><span class="tag">hep-ex</span></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.35436">The Lightest (Cannot Quite) Weigh the Heaviest: Dark Matter Halo Masses from the CνB</a></b><span>Pietro Ghedini, Stefano Gariazzo · first submitted 21 Dec 2026</span><span class="tags"><span class="tag">astro-ph.CO</span><span class="tag">hep-ph</span></span></li>
-<li><b><a href="https://arxiv.org/abs/2612.33807">Universal correlations for supernova explosions of single and binary-stripped stars</a></b><span>Kanji Mori, Fabian R. N. Schneider, Takashi J. Moriya et al. · first submitted 21 Dec 2026</span><span class="tags"><span class="tag">astro-ph.SR</span><span class="tag">astro-ph.HE</span></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.40949">Probing CPT Violation in the Leptonic CP Phase with Disappearance Data Alone: Effective-Splitting Structure, Matter Effects and Prospects at DUNE and Hyper-Kamiokande</a></b><span>Baktiar Wasir Farooq, Khushi Pandey, Bipin Singh Koranga · first submitted 24 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.37796">Gamma rays from dark matter annihilation in the triaxial halo of the Milky Way</a></b><span>Margherita Scuderi, Silvia Manconi, Marco Cirelli · first submitted 22 Dec 2026</span><span class="tags"><span class="tag">astro-ph.HE</span><span class="tag">astro-ph.GA</span><span class="tag">hep-ph</span></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.37781">A universal Boltzmann solver for the early Universe</a></b><span>Jack D. Shergold, Jonas Spinner · first submitted 22 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span></span></li>
@@ -103,7 +100,6 @@ next announcement.</p>
 <li><b><a href="https://arxiv.org/abs/2612.35092">Probing ultra-heavy dark matter with PANOSETI: Prospects for dwarf spheroidal searches</a></b><span>Sruthiranjani Ravikularaman · first submitted 21 Dec 2026</span><span class="tags"><span class="tag">astro-ph.HE</span></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.35035">Radiative Axion Decay in Strongly Magnetized Neutron Stars at Finite Density and Temperature</a></b><span>Claudio Corianò, Leonardo Torcellini · first submitted 21 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span><span class="tag">astro-ph.HE</span><span class="tag">astro-ph.SR</span></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.34687">Annual modulation to discriminate velocity-dependent interactions in sub-GeV dark matter direct detection</a></b><span>David Alonso-González, David Cerdeño · first submitted 21 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span></span></li>
-<li><b><a href="https://arxiv.org/abs/2612.34064">Freeze-in Dark Matter as Late-Time Heat Engine for Neutron Stars</a></b><span>Maxim Pospelov, Samya Roychowdhury · first submitted 21 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.41196">Exothermic Scalar Dark Matter from A₄×U(1)_D Symmetry Breaking</a></b><span>An Liu, Hong-Hao Zhang · first submitted 24 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span><span class="tag">astro-ph.CO</span></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.40811">Linear perturbations, fifth-force bounds and structure growth in axion-monopole interacting dark energy</a></b><span>Devaraja Mallesha Naik, Emmanuel N. Saridakis · first submitted 24 Dec 2026</span><span class="tags"><span class="tag">astro-ph.CO</span><span class="tag">hep-th</span></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.40078">Flavour mixing anomalies and the Born rule</a></b><span>Antony Valentini · first submitted 23 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span><span class="tag">hep-th</span><span class="tag">quant-ph</span></span></li>
@@ -130,7 +126,6 @@ next announcement.</p>
 <li><b><a href="https://arxiv.org/abs/2612.34752">ALP-photon coupling constraints from three-year LHAASO observations of Mrk 421</a></b><span>Yugen Lin, Lin-Qing Gao, Jun-Guang Guo et al. · first submitted 21 Dec 2026</span><span class="tags"><span class="tag">hep-ph</span><span class="tag">astro-ph.HE</span></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.34694">Galactic-center counterpart of galaxy-cluster ∼70 GeV WIMP annihilation lines</a></b><span>Uri Keshet · first submitted 21 Dec 2026</span><span class="tags"><span class="tag">astro-ph.HE</span><span class="tag">hep-ph</span></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.34368">Carpe Diem! 28 Hours of Roman Observations of the Large Magellanic Cloud: Eight Microlensing Candidates and Dark Matter Constraints</a></b><span>David Rubin, Istvan Szapudi · first submitted 21 Dec 2026</span><span class="tags"><span class="tag">astro-ph.CO</span><span class="tag">gr-qc</span></span></li>
-<li><b><a href="https://arxiv.org/abs/2612.33782">Self-Interacting Dark Matter in the First Billion Years</a></b><span>Tyler B. Smith, Michael Ryan, Maya Silverman et al. · first submitted 21 Dec 2026</span><span class="tags"><span class="tag">astro-ph.CO</span><span class="tag">astro-ph.GA</span></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.41105">A Macroscopic Thermodynamic Representation of Dynamical Dark Energy: Bayesian Constraints from Late-Time Data and Planck Distance Priors</a></b><span>Lázaro L. Sales, Amilcar R. Queiroz, K. E. L. de Farias et al. · first submitted 24 Dec 2026</span><span class="tags"><span class="tag">astro-ph.CO</span></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.39005">High-Energy Astrophysical Tests of Lorentz Symmetry</a></b><span>Rafael Alves Batista · first submitted 23 Dec 2026</span><span class="tags"><span class="tag">astro-ph.HE</span><span class="tag">gr-qc</span><span class="tag">hep-ph</span></span><span class="cites"><a href="https://doi.org/10.53941/pac.2026.100004">DOI</a></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.38932">Radial stability and nonlinear dynamics of two-fluid neutron stars across multiple turning points</a></b><span>Asim Kumar Saha, Ritabrata Das, Ritam Mallick · first submitted 23 Dec 2026</span><span class="tags"><span class="tag">astro-ph.HE</span></span></li>
@@ -157,8 +152,6 @@ next announcement.</p>
 <li><b><a href="https://arxiv.org/abs/2612.34501">SKA weak lensing IV. Self-calibration of multiplicative shear systematics with SKA and Stage-IV optical surveys</a></b><span>Roberto Ingrao, Stefano Camera, Ian Harrison · first submitted 21 Dec 2026</span><span class="tags"><span class="tag">astro-ph.CO</span></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.34287">The Frontier-E Simulation: Exascale Hydrodynamics for Cosmological Surveys</a></b><span>Nicholas Frontiere, J. D. Emberson, Michael Buehlmann et al. · first submitted 21 Dec 2026</span><span class="tags"><span class="tag">astro-ph.CO</span><span class="tag">astro-ph.GA</span></span></li>
 <li><b><a href="https://arxiv.org/abs/2612.34172">Mass Modeling of MaNGA-Selected Dwarf Galaxies</a></b><span>Chengzhang Jiang, Gabriela Canalizo, Haibo Yu · first submitted 21 Dec 2026</span><span class="tags"><span class="tag">astro-ph.GA</span><span class="tag">astro-ph.CO</span></span></li>
-<li><b><a href="https://arxiv.org/abs/2612.33964">Holographic warm inflation: an explicit model and its confrontation with the CMB</a></b><span>Rudnei O. Ramos · first submitted 21 Dec 2026</span><span class="tags"><span class="tag">hep-th</span><span class="tag">astro-ph.CO</span><span class="tag">hep-ph</span></span></li>
-<li><b><a href="https://arxiv.org/abs/2612.33824">A photohadronic interpretation of the MAGIC spectrum of GRB 201216C</a></b><span>Sarira Sahu, D. I. Páez-Sánchez, L. Salvador Miranda et al. · first submitted 21 Dec 2026</span><span class="tags"><span class="tag">astro-ph.HE</span></span></li>
 </ul>
 
 

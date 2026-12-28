@@ -193,17 +193,6 @@
 <summary type="text">Vector boson mediation between visible and dark sectors is a popular theoretical proposal awaiting experimental tests. These tests are made possible by two potential enhancements on the thermally averaged annihilation cross section $\langleσv_{\rm rel}\rangle$ as the universe cools down. One is the resonance enhancement in the limit $2m_χ\simeq m_V$, and another is the Sommerfeld enhancement for the regime $m_χ\gg m_V$ and $α_χ\gg v_{\rm rel}$. Here, $m_χ$ and $m_V$ are masses of dark matter (DM) and vector boson mediator, respectively, while $α_χ$ corresponds to $ g_χ^2/(4π)$ with $g_χ$ the DM coupling to vector boson mediator. Using ANTARES and IceCube published upper bounds on $\langleσ(χ\barχ \to ν\barν) v_{\rm rel}\rangle$ from their searches for $χ\barχ \to ν\barν$ in the galactic halo and ANTARES upper bounds on $\langle σ(χ\barχ \to VV \to ν_μ\barν_μν_μ\barν_μ)v_{\rm rel}\rangle$ from their search for neutrino signature produced in the same region, we derive constraints on dark-sector mass and coupling parameters.</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2612.33844</id>
-<title>Search for solar $\textit{hep}$ neutrinos with the Super-Kamiokande-IV dataset</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.33844"/>
-<updated>2026-12-23T00:00:00Z</updated>
-<author><name>The Super-Kamiokande Collaboration</name></author>
-<author><name>Y. Wu</name></author>
-<author><name>K. Abe et al.</name></author>
-<category term="hep-ex"/>
-<summary type="text">We report a search for solar $\textit{hep}$ neutrinos using the full Super-Kamiokande-IV solar neutrino data set, corresponding to 2970 live days. The analysis uses a two-dimensional binned Poisson likelihood in reconstructed recoil-electron energy and solar angle, with separate $^{8}\mathrm{B}$ and $\textit{hep}$ templates. The signal templates include standard three-flavor oscillation effects using the precise oscillation parameters measured with 59.1 days of JUNO reactor-neutrino data. Using the Feldman-Cousins method, the frequentist profiled likelihood ratio fit gives $Φ_{hep}=10^{+15}_{-8} \times 10^{3} \mathrm{cm}^{-2}\mathrm{s}^{-1}$ at 68.3% confidence. The one-sided 90% confidence level (C.L.) upper limit is $Φ_{hep}&lt;29 \times 10^{3} \mathrm{cm}^{-2}\mathrm{s}^{-1}$. The observed excess over the zero-flux hypothesis has a one-sided Gaussian-equivalent significance of $0.8σ$. The Bayesian 68.3% highest-posterior-density credible intervals (90% upper limits) are $[0,21]$ ($&lt;32$) for SK-IV alone and $[4.8,20]$ ($&lt;24$) for the combined SK-IV and SNO analysis, in units of $10^3 \mathrm{cm}^{-2}\mathrm{s}^{-1}$. The estimated uncertainty is dominated by the detector energy …</summary>
-</entry>
-<entry>
 <id>https://arxiv.org/abs/2612.40851</id>
 <title>Planck-Scale Higgs Criticality Points to a TeV-Scale $B-L$ Sector and Resonant Leptogenesis</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.40851"/>
@@ -394,18 +383,6 @@
 <summary type="text">The gravitational potential of the Milky Way modifies the local distribution of relic neutrinos, making the expected signal from the Cosmic Neutrino Background (C$ν$B) sensitive to the properties of the galactic dark matter halo. Since such dependence is primarily affected by the mass of the Milky Way, $M_\mathrm{MW}$, we aim to use a direct detection experiment in order to constrain it. Focusing on a PTOLEMY-like experiment, we investigate the sensitivity to the halo mass under different assumptions on the detector energy resolution, target mass and neutrino mass. Although the neutrino clustering exhibits a clear dependence on the Milky Way halo mass, we find that obtaining constraints on it is difficult because an observation of multiple neutrino capture peaks is required in order to break the degeneracies with other parameters. In the most optimistic case identified in our analysis, we find that a bigger and more precise PTOLEMY-like experiment could obtain an indication of a positive neutrino measurement of the Milky Way halo mass, while a claim for a measurement would require an even better experimental setup. Such constraint would be not competitive with existing …</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2612.33807</id>
-<title>Universal correlations for supernova explosions of single and binary-stripped stars</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.33807"/>
-<updated>2026-12-21T00:00:00Z</updated>
-<author><name>Kanji Mori</name></author>
-<author><name>Fabian R. N. Schneider</name></author>
-<author><name>Takashi J. Moriya et al.</name></author>
-<category term="astro-ph.SR"/>
-<category term="astro-ph.HE"/>
-<summary type="text">Recent surveys of massive stars have revealed that the majority of these stars form binary systems. We investigate the nature of supernova explosions of stars that have experienced binary mass exchange. We perform two-dimensional neutrino-radiation hydrodynamic simulations for the core collapse of single and binary-stripped stars. We select stars with initial masses of 13--65$M_\odot$ and simulate the core collapse of eight models for single stars and nine models for binary-stripped stars. We find universal correlations applicable to both single and binary stars, between the compactness parameter of the progenitor star and explosion outcomes such as the explosion energy, the neutron star mass, and the neutrino signals. This universality originates from a correlation between the compactness parameter and the mass accretion rate, which holds for both single and binary-stripped stars. In addition, we present a fitting formula for the neutron star mass as a function of the compactness parameter and the carbon-oxygen core mass of the progenitors. Binary evolution primarily changes the mapping among initial mass, CO core mass, and pre-supernova structure, whereas the mapping from core …</summary>
-</entry>
-<entry>
 <id>https://arxiv.org/abs/2612.40949</id>
 <title>Probing CPT Violation in the Leptonic CP Phase with Disappearance Data Alone: Effective-Splitting Structure, Matter Effects and Prospects at DUNE and Hyper-Kamiokande</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.40949"/>
@@ -538,16 +515,6 @@
 <author><name>David Cerdeño</name></author>
 <category term="hep-ph"/>
 <summary type="text">The annual modulation of the event rate is one of the most distinctive signatures of particle dark matter (DM) in direct detection. Since the time-dependent component is only a small fraction of the total rate, for heavy WIMP searches the signal is limited by the gradual increase in exposure of future detectors. In contrast, for sub-GeV DM the gain in sensitivity comes from a reduction of the experimental threshold and large interaction cross sections are still allowed. Future low-threshold experiments might be able to observe tens of thousands of events. We show that, in this regime, the time dependence of the signal can be used to gain information about the DM interaction, and to identify operators of the non-relativistic effective field theory that explicitly depend on the DM velocity. We illustrate this with the operator $\mathcal{O}_8$, which can dominate when the DM couples axially to a vector mediator. Although this operator can mimic the recoil spectrum of the standard spin-independent interaction, $\mathcal{O}_1$, the two interactions predict very different annual modulation signatures. Using SuperCDMS SNOLAB and its proposed zero-voltage upgrades, we show that the time …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.34064</id>
-<title>Freeze-in Dark Matter as Late-Time Heat Engine for Neutron Stars</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.34064"/>
-<updated>2026-12-21T00:00:00Z</updated>
-<author><name>Maxim Pospelov</name></author>
-<author><name>Samya Roychowdhury</name></author>
-<category term="hep-ph"/>
-<summary type="text">Present-day neutron stars (NS) can contain an abundant but extremely weakly-coupled population of $\sim {\cal O}(1-100)\,{\rm MeV}$ dark matter (DM) particles $χ$ produced in the same core-collapse supernova event that gave birth to a NS. Building on our previous work, we analyze the case of freeze-in dark matter connected to the Standard Model via a massive dark photon. The effective coupling constant that regulates dark matter abundance is very small, e.g. $α_{\rm FI} \sim \mathcal{O}(10^{-26})$, but even that range can be probed by the late-time annihilation of DM and resulting energy injection that raises the observable NS temperature. The production of DM is enhanced when $m_{V}$ is close to the plasma frequency ($\sim 20$ MeV), in which case the $\mathcal{O}(10^{-3})$ number of $χ$ particles per baryon can be produced. Using the observational limit on PSR J2144-3933, we derive new constraint on dark photon and dark matter parameter space beyond the reach of other probes, including direct and indirect detection, laboratory beam dumps and supernovae energy loss to DM.</summary>
 </entry>
 <entry>
 <id>https://arxiv.org/abs/2612.41196</id>
@@ -875,18 +842,6 @@
 <summary type="text">Primordial black holes (PBHs) that contribute to dark matter can be detected through gravitational microlensing when they temporarily brighten a background star. The Nancy Grace Roman Space Telescope observed the Large Magellanic Cloud (LMC) at a two-minute cadence for 6.9 and 21.2 hours in November 2026. October images extend the baseline for most stars. We fit all accepted images of each star within a visit simultaneously, allowing the stellar flux and sky to vary while modeling persistent light from neighboring sources ("scene-modeling" photometry). We obtain and search 1.81 million F146 light curves. Eight events favor a finite-source lens over simple stellar-variability models. The highest-ranked source may be a foreground brown dwarf. We estimate detection efficiency by injecting events into the light curves. If we set aside the possible foreground source and attribute the other seven events to PBHs of mass M = 1.35x10^-9 Msol, where our sensitivity is greatest, we estimate f ~= 1.8% for the PBH fraction of Galactic halo dark matter. However, the observed duration and amplification distributions are in tension with those expected for PBHs of this mass with standard halo …</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2612.33782</id>
-<title>Self-Interacting Dark Matter in the First Billion Years</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.33782"/>
-<updated>2026-12-21T00:00:00Z</updated>
-<author><name>Tyler B. Smith</name></author>
-<author><name>Michael Ryan</name></author>
-<author><name>Maya Silverman et al.</name></author>
-<category term="astro-ph.CO"/>
-<category term="astro-ph.GA"/>
-<summary type="text">We present a suite of dark-matter-only cosmological $N$-body simulations studying the effects of dark matter self-interactions in the first billion years of the Universe's history. We simulate Cold Dark Matter (CDM) and two Self-Interacting Dark Matter (SIDM) cosmologies, one with a constant cross section of $70$~cm$^2$/g and one with a velocity-dependent cross section with $σ_0 = 147$~cm$^2$/g and $w = 24$~km/s. Large scale structure is largely consistent across the three models, with the halo mass functions agreeing within $10\%$. Self-interactions instead primarily impact halo internal structure and substructure, as early as $z \approx 15$. SIDM halos are systematically rounder and develop isothermal cores, and the subhalo abundance is depleted compared to CDM for halos with masses in the range of $10^9$--$10^{10}$~\Msun. Studying the gravothermal evolution of our halos, we find none that have begun to core collapse by $z=6$, even though analytic estimates flag up to roughly 10\% of our best-resolved halos ($&gt;10^5$ particles) as collapse candidates. The rapid, merger-dominated assembly of early halos is likely slowing down the gravothermal evolution in these halos, and our …</summary>
-</entry>
-<entry>
 <id>https://arxiv.org/abs/2612.41105</id>
 <title>A Macroscopic Thermodynamic Representation of Dynamical Dark Energy: Bayesian Constraints from Late-Time Data and Planck Distance Priors</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.41105"/>
@@ -1202,38 +1157,5 @@
 <category term="astro-ph.GA"/>
 <category term="astro-ph.CO"/>
 <summary type="text">Dark matter is an essential building block driving the evolution of the universe, yet its nature remains elusive. Circular velocity curves provides excellent probes to the underlying dark matter distribution, especially for dwarf galaxies, which tend to be dark-matter-dominated. We present a sample of 216 MaNGA-selected rotating bulgeless dwarf galaxies ($M_{*}\le10^{9.8}M_{\odot}$), including 19 hosting active black holes, to investigate the dark matter density profile using uniformly reduced H$α$ circular velocity curves. We test various dark matter models, namely contracted cold dark matter (CDM), CDM with baryonic feedback (DC14), and self-interacting dark matter (SIDM). The contracted CDM model yields a worse fit compared to the DC14 and the SIDM models, which perform comparably. However, the DC14 model requires concentrations systemically larger than predicted by the cosmological median concentration--mass relation with some galaxies deviating by more than 3$σ$, while the SIDM model follows the relation closely. We rule out large-scale environment as the origin of these elevated DC14 concentrations. The inferred inner slope of the dark matter density profile is …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.33964</id>
-<title>Holographic warm inflation: an explicit model and its confrontation with the CMB</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.33964"/>
-<updated>2026-12-21T00:00:00Z</updated>
-<author><name>Rudnei O. Ramos</name></author>
-<category term="hep-th"/>
-<category term="astro-ph.CO"/>
-<category term="hep-ph"/>
-<summary type="text">Warm inflation requires a sustained transfer of energy from the inflaton to a thermal bath without spoiling the flatness of the inflaton potential, a requirement that has made explicit microscopic realizations difficult. Sundrum and Xu have recently proposed that the bath can be a strongly coupled conformal field theory with a five-dimensional gravity dual, to which the inflaton couples derivatively, through a chemical potential for a global charge. We construct an explicit realization of this idea and study its background and perturbation dynamics. The holographic sector is fixed by a consistent truncation of type IIB supergravity, in which the bath is the charged black brane of minimal gauged supergravity and the charge is an $R$-symmetry; four-dimensional gravity is induced as in the Randall--Sundrum II setup, and the inflaton is an $R$-axion with a Kaloper--Sorbo monodromy potential. We compute the finite-frequency spectral function that controls friction and noise holographically and derive the closed four-dimensional equations for the inflaton, the bath energy density and its charge, together with their linear perturbations. A numerical study of the background and …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.33909</id>
-<title>Search for the lepton-flavor violating decays $τ^-\to\ell^-η$ at Belle II</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.33909"/>
-<updated>2026-12-21T00:00:00Z</updated>
-<author><name>Belle II Collaboration</name></author>
-<author><name>M. Abumusabh</name></author>
-<author><name>I. Adachi et al.</name></author>
-<category term="hep-ex"/>
-<summary type="text">We present a search for the lepton flavor violating decay $τ^{-} \to \ell^{-}η$, where $\ell^{-}$ represents either $e^{-}$ or $μ^{-}$. We use $428~\mathrm{fb^{-1}}$ of data collected by the Belle II detector at the SuperKEKB asymmetric-energy $e^{+}e^{-}$ collider. The $η$ mesons are reconstructed through the decay channels $η\to γγ$ and $η\to π^{+}π^{-}π^{0}$. We find no excess above background. We calculate the upper limits at the $90\%$ confidence level using the observed data. The observed upper limits on the branching fractions are $\mathcal{B}(τ^{-} \to e^{-}η) &lt; 1.0\times10^{-7}$ and $\mathcal{B}(τ^{-} \to μ^{-}η) &lt; 4.7\times10^{-8}$. The latter is the most stringent limit to date for the muon mode.</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.33824</id>
-<title>A photohadronic interpretation of the MAGIC spectrum of GRB 201216C</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.33824"/>
-<updated>2026-12-21T00:00:00Z</updated>
-<author><name>Sarira Sahu</name></author>
-<author><name>D. I. Páez-Sánchez</name></author>
-<author><name>L. Salvador Miranda et al.</name></author>
-<category term="astro-ph.HE"/>
-<summary type="text">Gamma-ray bursts (GRBs) are among the most energetic explosions in the universe, and recent observations by ground-based Cherenkov detectors have confirmed their ability to emit photons in the very high energy (VHE) regime. We apply the photohadronic model to explain the VHE gamma-ray spectrum of GRB 201216C at z = 1.1, the most distant VHE source detected so far by the MAGIC telescopes. The observed spectrum is analyzed using three well-known extragalactic background light (EBL) models to account for the severe attenuation of TeV photons at cosmological distances. In all three cases, the model provides an excellent description of the observed spectrum, with a photon spectral index $δ= 3.0$ that corresponds to the low-emission (baseline) state of the underlying VHE emission. The photohadronic interpretation matches the successes achieved for previous VHE bursts and offers a physically robust alternative with only two free parameters ($F_0$ and $δ$) compared to leptonic scenarios. We also examine the consistency of the VHE interpretation with lower-energy GBM and LAT flux constraints; their differing observation windows make this a conditional consistency check rather than a …</summary>
 </entry>
 </feed>
