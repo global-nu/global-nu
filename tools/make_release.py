@@ -8,7 +8,7 @@ One source, site-src/data/releases.yaml plus site-src/data/release-2026a.yaml
 (the release with its own page, which also names the current values; with
 --drafts, the unpublished overlay drafts/data/releases.yaml as well), and from it:
 
-  page fragments   release-panel, release-changes, results-current,
+  page fragments   release-headline, release-panel, release-changes, results-current,
                    table-<id>, files-<id>, data-current, data-releases,
                    current-ranges.svg
                    -> site-src/data/figures/   (public)
@@ -40,6 +40,7 @@ import hashlib
 import html
 import io
 import json
+import re
 import shutil
 import sys
 import zipfile
@@ -259,11 +260,10 @@ def orderings(rel: dict, p: str) -> list[str]:
 # --------------------------------------------------------------------------- #
 # home: the release panel and the four actions
 # --------------------------------------------------------------------------- #
-def panel(D: dict) -> str:
-    cur = D["current"]
-    rels = D["rels"]
+def identity(D: dict) -> tuple[str, str, str]:
+    """(kind, name, where published) of the current release, for the home."""
+    cur, rels = D["current"], D["rels"]
     srcs = [rels[r] for r in sources_of(D)]
-    ordrel = rels[cur["ordering_from"]]
     kind = "full release" if not mixed(D) and srcs[0]["kind"] == "full" else "partial update"
     if mixed(D):
         newest = max(srcs, key=lambda r: str(r.get("date")))
@@ -276,6 +276,45 @@ def panel(D: dict) -> str:
         ident = esc(r["label"])
         date = (arxiv_html(r) if (r.get("arxiv") or r.get("arxiv_expected"))
                 else esc(r.get("date_note") or r.get("date", "")))
+    return kind, ident, date
+
+
+def headline(D: dict) -> str:
+    """Home, first screen: the mass-ordering result and the four actions."""
+    cur, rels = D["current"], D["rels"]
+    srcs = [rels[r] for r in sources_of(D)]
+    ordrel = rels[cur["ordering_from"]]
+    kind, ident, date = identity(D)
+    # the significance is set larger, wherever the sentence puts it
+    pref = re.sub(r"(\d+(?:\.\d+)?σ)", r"<b>\1</b>", esc(ordrel["ordering_preference"]))
+    order_src = f' <span class="headline__from">from {rel_link(ordrel)}</span>' if mixed(D) else ""
+    dl = download_target(D)
+    if not mixed(D) and own_page(srcs[0]):
+        # the release has its own full page: point at what physicists use there
+        actions = ('<a class="btn" href="results.html">Full results</a>\n'
+                   '  <a class="btn btn--ghost" href="results.html#data">Download Δχ² tables</a>\n'
+                   '  <a class="btn btn--ghost" href="results.html#sinossi-sezione">Figures: 1D and 2D</a>\n'
+                   '  <a class="btn btn--ghost" href="results.html#chi2-6d-sezione">Δχ² explorer, 6D</a>')
+    else:
+        actions = (f'<a class="btn" href="results.html">Full results</a>\n'
+                   f'  <a class="btn btn--ghost" href="{dl}" download>Download current release</a>\n'
+                   '  <a class="btn btn--ghost" href="about.html#cite" data-copy-cite="current">Copy citation</a>\n'
+                   '  <a class="btn btn--ghost" href="history.html">Parameter history</a>')
+    return f'''<div class="headline">
+<p class="headline__rel"><strong>{ident}</strong> <span class="headline__kind">{kind}</span> <span>{date}</span></p>
+<p class="headline__res">{pref}</p>
+<p class="headline__chi">Δχ²(IO−NO) = {esc(ordrel["chi2_io_minus_no"])}{order_src}</p>
+<div class="headline__actions">
+  {actions}
+</div>
+</div>'''
+
+
+def panel(D: dict) -> str:
+    cur = D["current"]
+    rels = D["rels"]
+    srcs = [rels[r] for r in sources_of(D)]
+    ident = identity(D)[1]
 
     glance = {}
     gpath = (ROOT / "drafts" / "data" / "glance.json") if srcs[0].get("draft") else OWN_GLANCE
@@ -288,7 +327,7 @@ def panel(D: dict) -> str:
         io_e = entry(rel, p, "IO")
         u = plain_unit(D, p)
         io_txt = ("same in IO" if same_both(rel, p)
-                  else f'IO {show(D, p, "IO", plain(D, p, io_e["best"]))}')
+                  else f'<b>IO</b> {esc(show(D, p, "IO", plain(D, p, io_e["best"])))}')
         src_dd = f'<dd class="relcell__src">{badge(rel)}</dd>' if mixed(D) else ""
         cells.append(
             f'<div class="relcell" data-param="{p}">'
@@ -297,7 +336,7 @@ def panel(D: dict) -> str:
             + (f'<span class="relcell__err">{glance[p]["err"]}</span>' if p in glance else "")
             + '</dd>'
             + (f'<dd class="relcell__curve">{glance[p]["svg"]}</dd>' if p in glance else "")
-            + f'<dd class="relcell__io">{esc(io_txt)}</dd>{src_dd}</div>')
+            + f'<dd class="relcell__io">{io_txt}</dd>{src_dd}</div>')
 
     banner = ""
     if mixed(D):
@@ -313,38 +352,16 @@ def panel(D: dict) -> str:
         draft = ('<p class="relpanel__draft" role="note"><strong>Draft — not published.</strong> '
                  'Bari Release 2026.a is shown here for local review only; its paper is in preparation.</p>')
 
-    order_txt = (f'{esc(ordrel["ordering_preference"])} · Δχ²(IO−NO) = '
-                 f'{esc(ordrel["chi2_io_minus_no"])}')
-    order_src = f' <span class="relpanel__from">from {rel_link(ordrel)}</span>' if mixed(D) else ""
-
-    dl = download_target(D)
-    if not mixed(D) and own_page(srcs[0]):
-        # the release has its own full page: point at what physicists use there
-        actions = ('<a class="btn" href="results.html">Full results</a>\n'
-                   '  <a class="btn btn--ghost" href="results.html#sinossi-sezione">Figures: 1D and 2D</a>\n'
-                   '  <a class="btn btn--ghost" href="results.html#chi2-6d-sezione">Δχ² explorer, 6D</a>\n'
-                   '  <a class="btn btn--ghost" href="results.html#data">Download the Δχ² tables</a>')
-    else:
-        actions = (f'<a class="btn" href="results.html">Full results</a>\n'
-                   f'  <a class="btn btn--ghost" href="{dl}" download>Download current release</a>\n'
-                   '  <a class="btn btn--ghost" href="about.html#cite" data-copy-cite="current">Copy citation</a>\n'
-                   '  <a class="btn btn--ghost" href="history.html">Parameter history</a>')
     return f'''<section class="relpanel" id="current-results" aria-labelledby="cr-h">
 <div class="relpanel__head">
-  <p class="kicker">Current results</p>
-  <h2 id="cr-h">{ident}</h2>
-  <p class="relpanel__meta"><span class="tag tag--kind">{kind}</span><span>{date}</span></p>
+  <h2 id="cr-h">The six oscillation parameters</h2>
+  <p class="relpanel__note">{ident} · best fit ± 1σ for normal ordering (NO), and the inverted-ordering (IO) best fit</p>
 </div>
 {draft}{banner}
-<p class="relpanel__note">Best fit, normal ordering (NO); the inverted-ordering (IO) value below each.</p>
 <dl class="relgrid{" relgrid--curves" if glance else ""}">
 {chr(10).join(cells)}
 </dl>
 {'<p class="relpanel__legend"><i class="lno"></i>NO <i class="lio"></i>IO · Nσ = √Δχ² up to 5σ, both orderings on the common scale (guides at 1σ and 3σ); shaded: the 1σ range (NO). Profiles of the final combination.</p>' if glance else ""}
-<p class="relpanel__order">{order_txt}{order_src}</p>
-<div class="relpanel__actions">
-  {actions}
-</div>
 <template id="cite-current">{esc(citation_text(D))}</template>
 </section>'''
 
@@ -984,6 +1001,7 @@ def data_releases(D: dict) -> str:
 def write_fragments(D: dict, out: Path) -> list[str]:
     out.mkdir(parents=True, exist_ok=True)
     frags = {
+        "release-headline.html": headline(D),
         "release-panel.html": panel(D),
         "release-changes.html": changes(D),
         "current-ranges.svg": ranges_svg(D),

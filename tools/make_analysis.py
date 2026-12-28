@@ -314,6 +314,30 @@ def svg_combos(rows: list[dict], compact: bool = False) -> str:
     return "".join(o)
 
 
+def svg_combos_narrow(rows: list[dict]) -> str:
+    """The same bars for a phone: each label on its own line above its bar, so
+    the text keeps a readable size at 340px. The dot matrix is left out: the
+    labels say the same thing."""
+    W, rowh, top = 340, 46, 4
+    x0, scale = 2, 46.0                    # 46 units per σ: 3.9σ leaves room for Δχ²
+    H = top + rowh * len(rows) + 2
+    o = [f'<svg class="anv-svg fig-narrow" viewBox="0 0 {W} {H}" role="img" '
+         'aria-label="Preference for normal ordering (Nσ) with all data and with groups of '
+         'data removed" style="width:100%;height:auto">']
+    for r, row in enumerate(rows):
+        y, n = top + r * rowh, row["n"]
+        if n < 0:
+            raise SystemExit("svg_combos_narrow draws NO preferences only")
+        strong = "" if row["out"] else " anv-strong"
+        w = max(n * scale, 1.5)
+        o.append(f'<text x="{x0}" y="{y + 13}" class="anv-l{strong}">{html.escape(row["label"])}</text>'
+                 f'<rect x="{x0}" y="{y + 20}" width="{w:.1f}" height="16" rx="4" class="anv-no"/>'
+                 f'<text x="{x0 + w + 8:.1f}" y="{y + 32.5}" class="anv-v">NO {fmt_sigma(n)}'
+                 f'<tspan class="anv-t" dx="6">&Delta;&chi;&sup2; {row["printed"]}</tspan></text>')
+    o.append("</svg>")
+    return "".join(o)
+
+
 def svg_paths(paths) -> str:
     """Δχ²(IO−NO) after each step of the four paths of Table III."""
     W, H = 720, 360
@@ -391,7 +415,8 @@ def home_ordering(rows: list[dict]) -> str:
 <p><a class="btn btn--ghost" href="results.html#s-where-the-ordering-comes-from">The four paths, and every combination &rarr;</a></p>
 </div>
 <figure class="figure" style="margin:0">
-{svg_combos(rows[:5], compact=True)}
+{svg_combos(rows[:5], compact=True).replace('class="anv-svg"', 'class="anv-svg fig-wide"', 1)}
+{svg_combos_narrow(rows[:5])}
 </figure>
 </div>
 """

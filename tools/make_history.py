@@ -522,6 +522,21 @@ def plot_tint() -> str:
             f'height="{H - PAD_B - PAD_T + 4}" rx="6" fill="currentColor" opacity=".035"/>')
 
 
+def year_ticks(years: list[float], sx) -> list[str]:
+    """One tick label per release year. Those that would touch at phone size,
+    where the labels are enlarged, carry `yr-x` and are hidden there: counted
+    from the newest year back, so the latest release is always labelled."""
+    ticks = [y for y in years if y == int(y)]
+    kept: list[float] = []
+    for y in reversed(ticks):
+        if not kept or sx(kept[-1]) - sx(y) >= 26:
+            kept.append(y)
+    return [f'<text x="{sx(y):.1f}" y="{H - PAD_B + 18}" text-anchor="middle" '
+            f'font-size="10.5" fill="currentColor" opacity=".85"'
+            f'{"" if y in kept else " class=" + chr(34) + "yr-x" + chr(34)}>{str(y)[2:]}</text>'
+            for y in ticks]
+
+
 def compare_panel(pname: str, meta: dict, releases: list[dict]) -> str:
     """One parameter, normal ordering, the three groups against each other.
 
@@ -584,9 +599,7 @@ def compare_panel(pname: str, meta: dict, releases: list[dict]) -> str:
                    'stroke="currentColor" stroke-width="1" stroke-dasharray="3 5" opacity=".18"/>')
         out.append(f'<text x="{PAD_L - 8}" y="{yy + 3.5:.1f}" text-anchor="end" font-size="10.5" '
                    f'fill="currentColor" opacity=".85">{v:.3g}</text>')
-    for yr in (y for y in years if y == int(y)):
-        out.append(f'<text x="{sx(yr):.1f}" y="{H - PAD_B + 18}" text-anchor="middle" '
-                   f'font-size="10.5" fill="currentColor" opacity=".85">{str(yr)[2:]}</text>')
+    out += year_ticks(years, sx)
 
     label, unit = meta["label"], meta["unit"]
     # A small horizontal offset per group so coincident years stay readable.
@@ -727,9 +740,7 @@ def panel(pname: str, meta: dict, releases: list[dict]) -> str:
                    'stroke="currentColor" stroke-width="1" stroke-dasharray="3 5" opacity=".18"/>')
         out.append(f'<text x="{PAD_L - 8}" y="{yy + 3.5:.1f}" text-anchor="end" font-size="10.5" '
                    f'fill="currentColor" opacity=".85">{v:.3g}</text>')
-    for yr in (y for y in years if y == int(y)):
-        out.append(f'<text x="{sx(yr):.1f}" y="{H - PAD_B + 18}" text-anchor="middle" '
-                   f'font-size="10.5" fill="currentColor" opacity=".85">{str(yr)[2:]}</text>')
+    out += year_ticks(years, sx)
 
     label = meta["label"]
     unit = meta["unit"]
@@ -895,10 +906,9 @@ scripts:
   <div class="wrap hero__in">
     <p class="kicker">Parameter history</p>
     <h1>Bari, NuFit and Valencia, on the same axes</h1>
-    <p class="lede">How the oscillation parameters have moved across three
-    independent global analyses, and, in finer grain, across every published
-    update of the Bari fit: best fit and 3σ range, for both mass orderings.
-    No point is interpolated, rescaled or read off a figure.</p>
+    <p class="lede">Best fits and 3σ ranges of three independent global
+    analyses, and of every published update of the Bari fit. No point is
+    interpolated or read off a figure.</p>
   </div>
 </section>
 
@@ -910,20 +920,9 @@ scripts:
 </div>
 
 <div class="method-sum">
-<p><strong>Reading the comparison.</strong> The three analyses quote the
-atmospheric splitting in different conventions: this site uses
-Δm² = m₃² − ½(m₁² + m₂²), NuFit reports Δm²₃ℓ and Valencia |Δm²₃₁|. Their
-Δm² values are therefore converted to ours before they are plotted, by a shift
-of δm²/2 computed from each paper's own δm². The converted intervals include
-the uncertainty of δm², added in quadrature to each half-width. The correlation
-between δm² and Δm² is published by no group, so it is not included: on the
-{scale['year']} Bari release it could move the error by up to
-±{abs(scale['corr_swing_pct']):.1f}%, against {scale['error_inflation_pct']:+.2f}% from
-the uncertainty of δm² alone. NuFit prints the CP phase in degrees; it is
-plotted as δ/π = δ[°]/180, an exact rescaling, with ranges that run past 360°
-kept as printed (they read as [a, b] mod 2). Every other parameter is plotted
-exactly as printed.</p>
-<a class="btn btn--sm btn--ghost" href="#method">Read the full conversion and uncertainty treatment</a>
+<p><strong>Δm² is converted to our convention,</strong> m₃² − ½(m₁² + m₂²),
+for NuFit and Valencia; NuFit's δ is rescaled from degrees to δ/&#8288;π. Everything
+else is plotted as printed. <a href="#method">Conversion and uncertainties</a></p>
 </div>
 
 <link rel="stylesheet" href="assets/css/explorer.css">

@@ -291,6 +291,8 @@ h4{font-weight:700;font-size:1.02rem}
 .nav-sub::before{content:"";position:absolute;left:0;right:0;top:-.8rem;height:.8rem}
 .nav-item:hover > .nav-sub,.nav-item.is-open > .nav-sub{display:block}
 .nav-item.is-esc:not(.is-open) > .nav-sub{display:none}
+/* a short list of pages, without a card, is only as wide as it needs */
+@media (min-width:72.01rem){.nav-sub:not(:has(.nav-sub__feat)){min-width:11rem;width:max-content}}
 .nav-sub a{display:block;padding:.5rem .7rem;border-radius:.45rem;color:var(--text-soft)}
 .nav-sub a:hover{background:var(--surface);color:var(--text)}
 .nav-sub a[aria-current="page"]{box-shadow:none;color:var(--text);font-weight:600}
@@ -1345,9 +1347,10 @@ a.card:hover .card__go{color:var(--text)}
   figure.figure svg text[text-anchor=end]{transform-origin:right center}
   figure.figure svg text[text-anchor=middle]{transform-origin:center}
   figure.figure--wide svg text{scale:1.2}
-  /* history panels: one tick per release year, so consecutive years
-     ("24 25 26") touch above 1.15 at phone width */
-  .panels figure.figure svg text{scale:1.15}
+  /* history panels: consecutive years ("24 25 26") would touch, so the ones
+     without room are hidden (year_ticks in tools/make_history.py) */
+  .panels figure.figure svg text{scale:1.6}
+  .panels figure.figure svg text.yr-x{display:none}
   .hero figure.figure svg text{scale:none}
   figure.map-figure svg text,figure.confmap-figure svg text,
   figure.figure .timeline-scroll svg text{scale:none}
@@ -1377,8 +1380,6 @@ a.card:hover .card__go{color:var(--text)}
 .relpanel__head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1rem}
 .relpanel__head .kicker{margin:0}
 .relpanel__head h2{font-size:clamp(1.2rem,1rem + .9vw,1.6rem);flex:1 1 20rem}
-.relpanel__meta{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin:.4rem 0 0;
-  font-family:var(--mono);font-size:.82rem;color:var(--text-soft);width:100%}
 .tag--kind{color:var(--text);border-color:var(--line-strong)}
 .relpanel__banner{margin:1rem 0 0;padding:.7rem .9rem;border-radius:var(--r-sm);
   border:1px solid color-mix(in srgb,var(--warn) 55%,transparent);
@@ -1387,7 +1388,7 @@ a.card:hover .card__go{color:var(--text)}
 .relpanel__draft{margin:1rem 0 0;padding:.7rem .9rem;border-radius:var(--r-sm);
   border:1px dashed var(--warn);color:var(--text-soft);font-size:.92rem}
 .relpanel__draft strong{color:var(--warn)}
-.relpanel__note{margin:1rem 0 .5rem;font-size:.85rem;color:var(--text-soft)}
+.relpanel__note{margin:0 0 .8rem;font-size:.92rem;color:var(--text-soft)}
 .relgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;margin:0}
 @media (max-width:56rem){.relgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .relcell{background:var(--bg);border:1px solid var(--line);border-radius:var(--r-sm);
@@ -1397,16 +1398,13 @@ a.card:hover .card__go{color:var(--text)}
 .relcell dd{margin:0}
 .relcell__v{font-family:var(--mono);font-size:clamp(1.25rem,1.05rem + .8vw,1.6rem);
   font-weight:600;color:var(--text);letter-spacing:-.01em}
-.relcell__io{font-family:var(--mono);font-size:.8rem;color:var(--text-soft)}
+.relcell__io{font-family:var(--mono);font-size:.95rem;color:var(--text)}
+.relcell__io b{color:var(--gl-io,var(--io));font-weight:600}
 .relcell__src{margin-top:.25rem}
 .srcbadge{display:inline-block;font-family:var(--mono);font-size:.72rem;
   border-radius:999px;padding:.1rem .55rem;border:1px solid var(--line-strong);
   color:var(--text-soft);white-space:nowrap}
 .srcbadge.src--new{border-color:var(--accent);color:var(--accent)}
-.relpanel__order{margin:.9rem 0 0;font-family:var(--mono);font-size:.85rem;color:var(--text)}
-.relpanel__from{color:var(--text-soft)}
-.relpanel__actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
-.relpanel__actions .btn{min-height:44px;display:inline-flex;align-items:center}
 
 /* what changed */
 .home-changes{display:grid;gap:1.6rem;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:start}
@@ -1505,7 +1503,6 @@ table.data--summary td.srccell{font-family:var(--body)}
 .autogen--draft{border-color:var(--warn)}
 .hero--compact .hero__in{padding-block:clamp(1.4rem,3vw,2.2rem)}
 .hero--compact h1{font-size:clamp(1.7rem,1.2rem + 2vw,2.6rem)}
-.relpanel__head h2{flex:1 1 auto}
 .ordtag{display:none;font-family:var(--mono);font-size:.72rem;font-weight:600;margin-left:.35rem}
 .ordtag.ord--no{color:var(--no)}
 .ordtag.ord--io{color:var(--io)}
@@ -1520,15 +1517,7 @@ table.data--summary td.srccell{font-family:var(--body)}
 }
 .srcbadge{text-transform:none;letter-spacing:0}
 a.srcbadge:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
-/* Phones: the four actions come straight after the panel's heading, before
-   the banner and the six values, so they are reached in the first screen. */
 @media (max-width:44rem){
-  .relpanel{display:flex;flex-direction:column}
-  .relpanel>*{order:2}
-  .relpanel__head{order:0}
-  .relpanel__actions{order:1;display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:.9rem}
-  .relpanel__actions .btn{justify-content:center;text-align:center;padding-inline:.6rem;font-size:.84rem}
-  .relpanel__note{margin-top:1.1rem}
   .hero--compact .kicker{display:none}
   .hero--compact .lede{font-size:1rem;margin-top:.5rem}
   .relcell{padding:.55rem .65rem}
@@ -1613,20 +1602,54 @@ a.srcbadge:hover{text-decoration:none;border-color:var(--accent);color:var(--acc
 .brand__text b{font-family:var(--body);font-weight:500;letter-spacing:.015em;color:var(--logo-nu);font-size:1.12rem}
 .brand__text span{font-family:var(--body);font-size:.74rem;font-weight:400;letter-spacing:0;color:var(--text-mute)}
 @media (max-width:44rem){.brand__text span{display:none}.brand__mark{width:2.3rem}}
-/* Home: the logo, large and centred. */
-.hero--logo .hero__in{text-align:center;padding-block:clamp(2rem,5vw,3.6rem) clamp(1.6rem,4vw,2.6rem)}
-.hero-logo{width:min(15rem,52vw);height:auto;display:block;margin:0 auto}
+/* Home, first screen: logo and title on the left, the mass-ordering result
+   and the actions on the right; the six parameters follow at once. */
+.hero--home .hero__in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);
+  grid-template-areas:"head res" "lede res";grid-template-rows:auto 1fr;
+  column-gap:clamp(2rem,5vw,4.5rem);row-gap:1rem;align-items:start;
+  padding-block:clamp(1.8rem,3.4vw,2.8rem)}
+.hero-head{grid-area:head}
+.hero--home .lede{grid-area:lede;margin:0;font-size:1.08rem}
+.headline{grid-area:res;align-self:center}
+.hero-brand{display:flex;align-items:center;gap:.9rem;margin-bottom:1.1rem}
+.hero-logo{width:7.4rem;height:auto;display:block;flex:none}
 .hero-logo__word{font-family:var(--body);font-weight:500;letter-spacing:.015em;color:var(--logo-nu);
-  font-size:clamp(2rem,1.4rem + 2.6vw,3.2rem);margin:.2rem 0 .6rem;line-height:1.1}
-.hero--logo h1{font-size:clamp(1.15rem,1rem + .8vw,1.55rem);font-weight:600;color:var(--text-soft);letter-spacing:0}
-.hero--logo .lede{margin-inline:auto}
+  font-size:2.1rem;margin:0;line-height:1}
+.hero--home h1{font-size:clamp(1.6rem,1rem + 2.35vw,2.85rem);margin:0;text-wrap:balance}
+.headline{background:var(--surface);border:1px solid var(--line-strong);border-radius:var(--r);
+  padding:clamp(1.1rem,2.2vw,1.7rem);box-shadow:var(--shadow)}
+.headline p{margin:0}
+.headline__rel{display:flex;flex-wrap:wrap;gap:.2rem .9rem;font-size:.92rem;color:var(--text-soft)}
+.headline__rel strong{color:var(--text)}
+.headline .headline__res{margin-top:.7rem;font-family:var(--display);font-weight:700;letter-spacing:-.02em;
+  line-height:1.1;font-size:clamp(1.55rem,1.15rem + 1vw,1.98rem);color:var(--no);text-wrap:balance}
+.headline__res b{font-weight:800;font-size:1.3em;white-space:nowrap}
+.headline .headline__chi{margin-top:.4rem;font-family:var(--mono);font-size:.95rem;color:var(--text)}
+.headline__from{color:var(--text-soft)}
+.headline__actions{display:grid;grid-template-columns:1fr 1fr;gap:.55rem;margin-top:1.2rem}
+.headline__actions .btn{min-height:44px;display:flex;align-items:center;justify-content:center;
+  text-align:center;padding-inline:.6rem}
+@media (max-width:56rem){
+  .hero--home .hero__in{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "res" "lede"}
+}
+@media (max-width:44rem){
+  .hero--home .hero__in{padding-block:1rem 1.4rem;row-gap:.9rem}
+  .hero-brand{gap:.6rem;margin-bottom:.6rem}
+  .hero-logo{width:4.6rem}
+  .hero-logo__word{font-size:1.45rem}
+  .headline .headline__res{margin-top:.45rem}
+  .headline__actions{gap:.5rem;margin-top:.9rem}
+  .headline__actions .btn{font-size:.84rem;padding-inline:.3rem}
+  .headline__kind{display:none}
+  .hero--home .lede{font-size:1rem}
+}
 /* Home panel: the Nσ curves of the release page, same colours as its figures. */
 .relgrid--curves{--gl-no:#4d84ff;--gl-io:#ff5a5a}
 :root[data-theme="light"] .relgrid--curves{--gl-no:#1f4dbf;--gl-io:#c81919}
 @media (prefers-color-scheme:light){:root:not([data-theme="dark"]) .relgrid--curves{--gl-no:#1f4dbf;--gl-io:#c81919}}
-.relcell__err{font-size:.72rem;font-weight:500;color:var(--text-soft);margin-left:.4rem}
+.relcell__err{font-size:.92rem;font-weight:500;color:var(--text-soft);margin-left:.4rem}
 .relcell__err .ae{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1.05}
-.relcell__err sup,.relcell__err sub{font-size:.68rem;vertical-align:baseline}
+.relcell__err sup,.relcell__err sub{font-size:.84rem;vertical-align:baseline}
 .relcell__curve{margin:.3rem 0 .2rem}
 .relcell__curve svg{width:100%;height:46px;display:block;overflow:visible}
 .relcell__curve .gb{fill:var(--gl-no);opacity:.16}
@@ -1892,3 +1915,11 @@ table.data.sens-tab th:last-child,table.data.sens-tab td:last-child{white-space:
 .pe-c{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 .pe-bf{fill:none;stroke-width:2.2;stroke-linecap:round}
 .pe-chip--off{opacity:.45;cursor:not-allowed}
+
+/* A chart drawn twice, for wide screens and for phones (home page). */
+figure.figure svg.fig-narrow{display:none}
+@media (max-width:40rem){
+  figure.figure svg.fig-wide{display:none}
+  figure.figure svg.fig-narrow{display:block;width:100%;height:auto}
+  figure.figure svg.fig-narrow text{scale:none}
+}

@@ -9,8 +9,10 @@ description: >-
 katex: false
 jsonld: site
 ---
-<section class="hero hero--logo">
+<section class="hero hero--home">
   <div class="wrap hero__in">
+    <div class="hero-head">
+    <div class="hero-brand">
     <svg class="hero-logo" viewBox="10 26 120 52" role="img" aria-label="global-nu logo: the letter ν continuing into an oscillation">
       <defs><linearGradient id="hero-wave" gradientUnits="userSpaceOnUse" x1="56" y1="0" x2="126" y2="0">
         <stop offset="0" style="stop-color:var(--logo-nu)"/><stop offset=".45" style="stop-color:var(--logo-w1)"/><stop offset="1" style="stop-color:var(--logo-w2)"/>
@@ -22,7 +24,12 @@ jsonld: site
       </g>
     </svg>
     <p class="hero-logo__word">global-nu</p>
+    </div>
     <h1>Global analyses of neutrino oscillation data</h1>
+    </div>
+
+<!--include:release-headline-->
+
     <p class="lede">The Bari group's global analysis, published openly: best fits,
     allowed ranges and Δχ² profiles for both mass orderings, with the figures
     and the data behind them.</p>

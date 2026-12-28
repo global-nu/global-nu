@@ -144,9 +144,11 @@ def accuracy(e: dict, pname: str, rule: str = "papers") -> float | None:
 SIMBOLO_UN_ORDINAMENTO = {"Dm2": "Δm²"}
 
 
-def precision_svg(meta: dict, bari: list[dict]) -> str:
-    W, H = 760, 330
-    L, R, T, B = 52, 128, 18, 38
+def precision_svg(meta: dict, bari: list[dict], narrow: bool = False) -> str:
+    """`narrow`: the same curves drawn for a phone, in a viewBox about as wide
+    as the screen, so the labels are read at the size they are given."""
+    W, H = (350, 330) if narrow else (760, 330)
+    L, R, T, B = (36, 66, 12, 26) if narrow else (52, 128, 18, 38)
     series = []
     for i, pname in enumerate(PARAMS):
         pts = []
@@ -188,7 +190,14 @@ def precision_svg(meta: dict, bari: list[dict]) -> str:
             out.append(f'<text x="{L-8}" y="{yy+3.5:.1f}" text-anchor="end" font-size="11" '
                        f'fill="currentColor" opacity=".85">{gv}%</text>')
     named = {history.plot_x(r): history.year_label(r) for r in bari}
-    for y in (y for y in years if y == int(y)):
+    ticks = [y for y in years if y == int(y)]
+    if narrow:                            # from the newest back, those with room
+        kept = [ticks[-1]]
+        for y in reversed(ticks[:-1]):
+            if sx(kept[-1]) - sx(y) >= 34:
+                kept.append(y)
+        ticks = kept[::-1]
+    for y in ticks:
         out.append(f'<text x="{sx(y):.1f}" y="{H-B+18}" text-anchor="middle" font-size="11" '
                    f'fill="currentColor" opacity=".85">{y}</text>')
 
@@ -214,7 +223,7 @@ def precision_svg(meta: dict, bari: list[dict]) -> str:
     for i in range(1, len(ends)):
         if ends[i][1] - ends[i - 1][1] < MIN_GAP:
             ends[i][1] = ends[i - 1][1] + MIN_GAP
-    lx = W - R + 26
+    lx = W - R + (16 if narrow else 26)
     for ex, ey, label, colour in ends:
         out.append(f'<line x1="{ex + 6:.1f}" y1="{ey:.1f}" x2="{lx - 6:.1f}" y2="{ey:.1f}" '
                    f'stroke="{colour}" stroke-width="1" opacity=".45"/>')
@@ -222,13 +231,14 @@ def precision_svg(meta: dict, bari: list[dict]) -> str:
                    f'font-weight="600" fill="{colour}">{label}</text>')
 
     last = max(bari, key=history.plot_x)
-    if last.get("label"):                 # drawn between years, so it has no tick
+    if last.get("label") and not narrow:  # drawn between years, so it has no tick
         out.append(f'<text x="{W - 8}" y="{H - 4}" text-anchor="end" font-size="10.5" '
                    f'fill="currentColor" opacity=".8">last point: release {last["label"]} '
                    f'({last["table"]} of its paper)</text>')
 
     body = "\n".join(out)
-    return (f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="1σ accuracy of each '
+    return (f'<svg class="fig-{"narrow" if narrow else "wide"}" viewBox="0 0 {W} {H}" '
+            'role="img" aria-label="1σ accuracy of each '
             'oscillation parameter, by year of publication, on a logarithmic scale">\n'
             f'{body}\n</svg>')
 
@@ -541,7 +551,8 @@ def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     written = []
 
-    (OUT / "precision.svg").write_text(precision_svg(meta, bari), encoding="utf-8")
+    (OUT / "precision.svg").write_text(
+        precision_svg(meta, bari) + "\n" + precision_svg(meta, bari, narrow=True), encoding="utf-8")
     written.append("precision")
     (OUT / "ranges.svg").write_text(ranges_svg(meta, bari), encoding="utf-8")
     written.append("ranges")

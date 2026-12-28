@@ -45,14 +45,18 @@ nav:
     label: Data
   - url: resources.html
     label: Resources
+  # The pages rebuilt every day, under one entry; the parent opens the digest.
+  - url: digest.html
+    label: Updates
+    children:
+      - url: digest.html
+        label: arXiv digest
+      - url: news.html
+        label: News
+      - url: conferences.html
+        label: Conferences
   - url: search.html
     label: Search
-  - url: digest.html
-    label: arXiv digest
-  - url: news.html
-    label: News
-  - url: conferences.html
-    label: Conferences
   - url: about.html
     label: About
 

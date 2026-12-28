@@ -18,10 +18,9 @@ scripts:
   <div class="wrap hero__in">
     <p class="kicker">Parameter history</p>
     <h1>Bari, NuFit and Valencia, on the same axes</h1>
-    <p class="lede">How the oscillation parameters have moved across three
-    independent global analyses, and, in finer grain, across every published
-    update of the Bari fit: best fit and 3σ range, for both mass orderings.
-    No point is interpolated, rescaled or read off a figure.</p>
+    <p class="lede">Best fits and 3σ ranges of three independent global
+    analyses, and of every published update of the Bari fit. No point is
+    interpolated or read off a figure.</p>
   </div>
 </section>
 
@@ -33,20 +32,9 @@ scripts:
 </div>
 
 <div class="method-sum">
-<p><strong>Reading the comparison.</strong> The three analyses quote the
-atmospheric splitting in different conventions: this site uses
-Δm² = m₃² − ½(m₁² + m₂²), NuFit reports Δm²₃ℓ and Valencia |Δm²₃₁|. Their
-Δm² values are therefore converted to ours before they are plotted, by a shift
-of δm²/2 computed from each paper's own δm². The converted intervals include
-the uncertainty of δm², added in quadrature to each half-width. The correlation
-between δm² and Δm² is published by no group, so it is not included: on the
-2026.a Bari release it could move the error by up to
-±2.9%, against +0.04% from
-the uncertainty of δm² alone. NuFit prints the CP phase in degrees; it is
-plotted as δ/π = δ[°]/180, an exact rescaling, with ranges that run past 360°
-kept as printed (they read as [a, b] mod 2). Every other parameter is plotted
-exactly as printed.</p>
-<a class="btn btn--sm btn--ghost" href="#method">Read the full conversion and uncertainty treatment</a>
+<p><strong>Δm² is converted to our convention,</strong> m₃² − ½(m₁² + m₂²),
+for NuFit and Valencia; NuFit's δ is rescaled from degrees to δ/&#8288;π. Everything
+else is plotted as printed. <a href="#method">Conversion and uncertainties</a></p>
 </div>
 
 <link rel="stylesheet" href="assets/css/explorer.css">
@@ -88,15 +76,15 @@ exactly as printed.</p>
 <text x="117.4" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">04</text>
 <text x="150.7" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">06</text>
 <text x="234.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">11</text>
-<text x="250.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">12</text>
+<text x="250.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">12</text>
 <text x="267.5" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">13</text>
 <text x="317.5" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">16</text>
-<text x="334.2" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">17</text>
+<text x="334.2" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">17</text>
 <text x="350.9" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">18</text>
-<text x="384.2" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">20</text>
+<text x="384.2" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">20</text>
 <text x="400.9" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">21</text>
 <text x="451.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">24</text>
-<text x="467.6" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">25</text>
+<text x="467.6" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">25</text>
 <text x="484.3" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">26</text>
 <line x1="229.9" y1="182.7" x2="229.9" y2="99.6" stroke="var(--grp-bari)" stroke-width="7" stroke-linecap="round" opacity=".2"/><line x1="229.9" y1="182.7" x2="229.9" y2="99.6" stroke="var(--grp-bari)" stroke-width="1.6" stroke-linecap="round"/>
 <line x1="246.6" y1="182.7" x2="246.6" y2="99.6" stroke="var(--grp-bari)" stroke-width="7" stroke-linecap="round" opacity=".2"/><line x1="246.6" y1="182.7" x2="246.6" y2="99.6" stroke="var(--grp-bari)" stroke-width="1.6" stroke-linecap="round"/>
@@ -164,15 +152,15 @@ exactly as printed.</p>
 <line x1="54" y1="16.0" x2="506" y2="16.0" stroke="currentColor" stroke-width="1" stroke-dasharray="3 5" opacity=".18"/>
 <text x="46" y="19.5" text-anchor="end" font-size="10.5" fill="currentColor" opacity=".85">3.49</text>
 <text x="69.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">04</text>
-<text x="219.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">12</text>
+<text x="219.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">12</text>
 <text x="237.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">13</text>
 <text x="294.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">16</text>
-<text x="312.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">17</text>
+<text x="312.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">17</text>
 <text x="331.6" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">18</text>
-<text x="369.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">20</text>
+<text x="369.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">20</text>
 <text x="387.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">21</text>
 <text x="444.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">24</text>
-<text x="462.9" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">25</text>
+<text x="462.9" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">25</text>
 <text x="481.6" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">26</text>
 <line x1="214.8" y1="126.1" x2="214.8" y2="89.6" stroke="var(--grp-bari)" stroke-width="7" stroke-linecap="round" opacity=".2"/><line x1="214.8" y1="126.1" x2="214.8" y2="89.6" stroke="var(--grp-bari)" stroke-width="1.6" stroke-linecap="round"/>
 <line x1="233.6" y1="122.7" x2="233.6" y2="90.5" stroke="var(--grp-bari)" stroke-width="7" stroke-linecap="round" opacity=".2"/><line x1="233.6" y1="122.7" x2="233.6" y2="90.5" stroke="var(--grp-bari)" stroke-width="1.6" stroke-linecap="round"/>
@@ -234,15 +222,15 @@ exactly as printed.</p>
 <text x="69.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">04</text>
 <text x="106.5" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">06</text>
 <text x="200.3" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">11</text>
-<text x="219.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">12</text>
+<text x="219.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">12</text>
 <text x="237.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">13</text>
 <text x="294.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">16</text>
-<text x="312.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">17</text>
+<text x="312.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">17</text>
 <text x="331.6" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">18</text>
-<text x="369.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">20</text>
+<text x="369.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">20</text>
 <text x="387.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">21</text>
 <text x="444.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">24</text>
-<text x="462.9" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">25</text>
+<text x="462.9" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">25</text>
 <text x="481.6" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">26</text>
 <line x1="196.1" y1="165.5" x2="196.1" y2="57.9" stroke="var(--grp-bari)" stroke-width="7" stroke-linecap="round" opacity=".2"/><line x1="196.1" y1="165.5" x2="196.1" y2="57.9" stroke="var(--grp-bari)" stroke-width="1.6" stroke-linecap="round"/>
 <line x1="214.8" y1="165.5" x2="214.8" y2="57.9" stroke="var(--grp-bari)" stroke-width="7" stroke-linecap="round" opacity=".2"/><line x1="214.8" y1="165.5" x2="214.8" y2="57.9" stroke="var(--grp-bari)" stroke-width="1.6" stroke-linecap="round"/>
@@ -310,15 +298,15 @@ exactly as printed.</p>
 <text x="106.5" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">06</text>
 <text x="144.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">08</text>
 <text x="200.3" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">11</text>
-<text x="219.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">12</text>
+<text x="219.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">12</text>
 <text x="237.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">13</text>
 <text x="294.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">16</text>
-<text x="312.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">17</text>
+<text x="312.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">17</text>
 <text x="331.6" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">18</text>
-<text x="369.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">20</text>
+<text x="369.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">20</text>
 <text x="387.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">21</text>
 <text x="444.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">24</text>
-<text x="462.9" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">25</text>
+<text x="462.9" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">25</text>
 <text x="481.6" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">26</text>
 <line x1="196.1" y1="196.6" x2="196.1" y2="45.9" stroke="var(--grp-bari)" stroke-width="7" stroke-linecap="round" opacity=".2"/><line x1="196.1" y1="196.6" x2="196.1" y2="45.9" stroke="var(--grp-bari)" stroke-width="1.6" stroke-linecap="round"/>
 <line x1="214.8" y1="140.9" x2="214.8" y2="90.4" stroke="var(--grp-bari)" stroke-width="7" stroke-linecap="round" opacity=".2"/><line x1="214.8" y1="140.9" x2="214.8" y2="90.4" stroke="var(--grp-bari)" stroke-width="1.6" stroke-linecap="round"/>
@@ -383,15 +371,15 @@ exactly as printed.</p>
 <text x="69.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">04</text>
 <text x="106.5" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">06</text>
 <text x="200.3" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">11</text>
-<text x="219.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">12</text>
+<text x="219.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">12</text>
 <text x="237.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">13</text>
 <text x="294.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">16</text>
-<text x="312.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">17</text>
+<text x="312.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">17</text>
 <text x="331.6" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">18</text>
-<text x="369.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">20</text>
+<text x="369.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">20</text>
 <text x="387.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">21</text>
 <text x="444.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">24</text>
-<text x="462.9" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">25</text>
+<text x="462.9" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">25</text>
 <text x="481.6" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">26</text>
 <line x1="196.1" y1="192.5" x2="196.1" y2="53.8" stroke="var(--grp-bari)" stroke-width="7" stroke-linecap="round" opacity=".2"/><line x1="196.1" y1="192.5" x2="196.1" y2="53.8" stroke="var(--grp-bari)" stroke-width="1.6" stroke-linecap="round"/>
 <line x1="214.8" y1="196.6" x2="214.8" y2="55.2" stroke="var(--grp-bari)" stroke-width="7" stroke-linecap="round" opacity=".2"/><line x1="214.8" y1="196.6" x2="214.8" y2="55.2" stroke="var(--grp-bari)" stroke-width="1.6" stroke-linecap="round"/>
@@ -580,13 +568,13 @@ here: the comparison above converts first, and states the conversion.</p>
 <text x="46" y="19.5" text-anchor="end" font-size="10.5" fill="currentColor" opacity=".85">8.33</text>
 <text x="70.4" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">06</text>
 <text x="172.6" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">11</text>
-<text x="193.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">12</text>
+<text x="193.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">12</text>
 <text x="213.5" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">13</text>
 <text x="274.9" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">16</text>
-<text x="295.3" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">17</text>
+<text x="295.3" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">17</text>
 <text x="315.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">18</text>
 <text x="377.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">21</text>
-<text x="459.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">25</text>
+<text x="459.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">25</text>
 <text x="479.4" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">26</text>
 <line x1="315.8" y1="196.6" x2="315.8" y2="69.9" stroke="var(--no)" stroke-width="7" stroke-linecap="round" opacity=".2"/><line x1="315.8" y1="196.6" x2="315.8" y2="69.9" stroke="var(--no)" stroke-width="1.6" stroke-linecap="round"/>
 <line x1="489.6" y1="155.8" x2="489.6" y2="99.2" stroke="var(--no)" stroke-width="7" stroke-linecap="round" opacity=".2"/><line x1="489.6" y1="155.8" x2="489.6" y2="99.2" stroke="var(--no)" stroke-width="1.6" stroke-linecap="round"/>
@@ -637,10 +625,10 @@ sources in the table below.</p>
 <text x="46" y="19.5" text-anchor="end" font-size="10.5" fill="currentColor" opacity=".85">2.74</text>
 <text x="70.4" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">06</text>
 <text x="172.6" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">11</text>
-<text x="193.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">12</text>
+<text x="193.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">12</text>
 <text x="213.5" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">13</text>
 <text x="274.9" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">16</text>
-<text x="295.3" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">17</text>
+<text x="295.3" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">17</text>
 <text x="315.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">18</text>
 <text x="377.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">21</text>
 <text x="459.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">25</text>
@@ -703,13 +691,13 @@ sources in the table below.</p>
 <text x="46" y="19.5" text-anchor="end" font-size="10.5" fill="currentColor" opacity=".85">3.72</text>
 <text x="70.4" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">06</text>
 <text x="172.6" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">11</text>
-<text x="193.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">12</text>
+<text x="193.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">12</text>
 <text x="213.5" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">13</text>
 <text x="274.9" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">16</text>
-<text x="295.3" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">17</text>
+<text x="295.3" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">17</text>
 <text x="315.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">18</text>
 <text x="377.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">21</text>
-<text x="459.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">25</text>
+<text x="459.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">25</text>
 <text x="479.4" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">26</text>
 <line x1="315.8" y1="174.4" x2="315.8" y2="54.6" stroke="var(--no)" stroke-width="7" stroke-linecap="round" opacity=".2"/><line x1="315.8" y1="174.4" x2="315.8" y2="54.6" stroke="var(--no)" stroke-width="1.6" stroke-linecap="round"/>
 <line x1="489.6" y1="139.2" x2="489.6" y2="90.5" stroke="var(--no)" stroke-width="7" stroke-linecap="round" opacity=".2"/><line x1="489.6" y1="139.2" x2="489.6" y2="90.5" stroke="var(--no)" stroke-width="1.6" stroke-linecap="round"/>
@@ -761,10 +749,10 @@ sources in the table below.</p>
 <text x="70.4" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">06</text>
 <text x="111.3" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">08</text>
 <text x="172.6" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">11</text>
-<text x="193.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">12</text>
+<text x="193.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">12</text>
 <text x="213.5" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">13</text>
 <text x="274.9" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">16</text>
-<text x="295.3" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">17</text>
+<text x="295.3" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">17</text>
 <text x="315.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">18</text>
 <text x="377.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">21</text>
 <text x="459.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">25</text>
@@ -829,10 +817,10 @@ sources in the table below.</p>
 <text x="46" y="19.5" text-anchor="end" font-size="10.5" fill="currentColor" opacity=".85">7.03</text>
 <text x="70.4" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">06</text>
 <text x="172.6" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">11</text>
-<text x="193.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">12</text>
+<text x="193.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">12</text>
 <text x="213.5" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">13</text>
 <text x="274.9" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">16</text>
-<text x="295.3" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">17</text>
+<text x="295.3" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85" class="yr-x">17</text>
 <text x="315.8" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">18</text>
 <text x="377.1" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">21</text>
 <text x="459.0" y="234" text-anchor="middle" font-size="10.5" fill="currentColor" opacity=".85">25</text>
