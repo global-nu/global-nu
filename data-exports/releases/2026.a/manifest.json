@@ -53,8 +53,8 @@
  "files": [
   {
    "path": "citation.bib",
-   "bytes": 347,
-   "sha256": "e0ad8377847b5ef7d4db70aef75ef54b6da7877c787b3478f02e62ae3f61ebe9"
+   "bytes": 342,
+   "sha256": "46b2d8f8e94798082c77324e0c6806cfe8d36b9ebc8219c266c2f1b981863693"
   },
   {
    "path": "parameters.csv",

@@ -13,8 +13,8 @@
 # `exact`: the unrounded values of the release (bestfit_ranges_FIT.json, data
 # set ALL), for derived quantities only (the percent widths of the home chart).
 #
-# Every page, the BibTeX and the CSV/JSON take the arXiv number from `arxiv:`
-# (and, if wanted, the INSPIRE record from `bibtex:`).
+# Every page and the CSV/JSON take the arXiv number from `arxiv:`; the BibTeX
+# everywhere on the site is the INSPIRE record in `bibtex:`.
 
 releases:
   - id: bari-2026a
@@ -34,7 +34,18 @@ releases:
     chi2_io_minus_no: "+15.34"
     ordering_preference: "Normal ordering favoured at 3.9σ"
     package: "data/releases/2026.a/"
-    bibtex: null                      # null: generated from the fields above
+    # INSPIRE record, fetched 2026-12-28 from
+    # https://inspirehep.net/api/literature?q=arxiv:2612.34662&format=bibtex
+    bibtex: |
+      @article{Capozzi:2026uaf,
+          author = "Capozzi, Francesco and Lisi, Eligio and Marcone, Francesco and Marrone, Antonio",
+          title = "{Global analysis of neutrino oscillations and mass ordering in the light of JUNO}",
+          eprint = "2612.34662",
+          archivePrefix = "arXiv",
+          primaryClass = "hep-ph",
+          month = "12",
+          year = "2026"
+      }
     profiles:
       dir: site-src/release-2026a/download
       files:

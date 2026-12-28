@@ -180,13 +180,15 @@ def reference() -> None:
         page = (SITE / name).read_text(encoding="utf-8")
         check(f"{name} links the paper on arXiv",
               link in page or f'https://arxiv.org/abs/{REL["arxiv"]}' in page)
-    for where, text in (("results.html", html.unescape(res)),
-                        ("citation.bib", (SITE / "data/releases/2026.a/citation.bib")
-                         .read_text(encoding="utf-8"))):
-        bib = re.search(r"@article\{BariRelease2026a,.*?\n\}", text, re.S)
-        check(f"{where}: BibTeX @article with the paper's eprint",
-              bool(bib) and all(x in bib.group(0) for x in (
-                  f'eprint = "{REL["arxiv"]}"', 'archivePrefix = "arXiv"', 'primaryClass = "hep-ph"')))
+    record = (REL["bibtex"] or "").strip()
+    check("release-2026a.yaml holds the INSPIRE record of the paper",
+          record.startswith("@article{Capozzi:2026uaf,") and all(x in record for x in (
+              f'eprint = "{REL["arxiv"]}"', 'archivePrefix = "arXiv"', 'primaryClass = "hep-ph"')))
+    for name in ("index.html", "results.html", "about.html", "data/current/citation.bib",
+                 "data/releases/2026.a/citation.bib", "data/releases/latest/citation.bib"):
+        text = html.unescape((SITE / name).read_text(encoding="utf-8"))
+        check(f"{name}: carries the INSPIRE BibTeX, no provisional key",
+              bool(record) and record in text and "BariRelease2026a" not in text)
     check("no page or data file still says 'to appear on arXiv'",
           not [p for p in SITE.rglob("*") if p.suffix in (".html", ".bib", ".md", ".atom", ".json", ".csv")
                and "lite" not in p.parts

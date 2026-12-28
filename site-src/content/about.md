@@ -94,9 +94,9 @@ the 2025 full release:</p>
   primaryClass  = {hep-ph}
 }</code></pre>
 <p class="small" style="margin-top:.7rem">The INSPIRE record carries the
-authoritative key and an always-current BibTeX entry:
-<a href="https://inspirehep.net/literature?q=arxiv:2503.07752">look it up on
-INSPIRE</a> (2025 release).</p>
+authoritative key and an always-current BibTeX entry: look it up on INSPIRE for
+<a href="https://inspirehep.net/literature?q=arxiv:2612.34662">Release 2026.a</a> and
+<a href="https://inspirehep.net/literature?q=arxiv:2503.07752">the 2025 release</a>.</p>
 </div>
 
 <div class="callout" style="margin-top:1.3rem">
