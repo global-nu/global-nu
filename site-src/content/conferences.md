@@ -26,7 +26,7 @@ scripts:
 <span aria-hidden="true">⚠</span>
 <div><b>This page is generated automatically by a script from the conference indexers' APIs,
 and may contain errors. No model is involved.</b>
-<span class="stamp">Last successful update: 30 December 2026, 07:46 CET</span></div>
+<span class="stamp">Last successful update: 31 December 2026, 07:46 CET</span></div>
 </div>
 
 <form class="conf-filters" id="conf-filters" hidden aria-label="Filter the meetings">
@@ -102,265 +102,265 @@ and may contain errors. No model is involved.</b>
 <div class="conf-tl__n" data-conf="conf:3216033" data-name="MITP Topical Workshop: &quot;Final-State Interactions in Neutrino–Nucleus Scattering: Theory-Experiment Synergies&quot;" data-dates="20–24 September 2027" data-place="Mainz, Germany" data-url="https://indico.mitp.uni-mainz.de/event/495/" data-tier="core" data-tier-label="Neutrino physics">MITP Topical Workshop:…</div>
 <div class="conf-tl__n" data-conf="conf:3209504" data-name="6th Astro-COLIBRI Multi-Messenger Astrophysics workshop" data-dates="4–8 October 2027" data-place="Paris-Saclay, France" data-url="https://inspirehep.net/conferences/3209504" data-tier="related" data-tier-label="Astroparticle &amp; underground">6th Astro-COLIBRI…</div>
 </div>
-<div class="timeline-scroll" data-today-x="312">
-<svg viewBox="0 0 2936 1166" role="img" width="3523" height="1399" aria-label="Timeline of upcoming and recently concluded neutrino conferences, scrollable sideways from today to a year ahead" xmlns="http://www.w3.org/2000/svg">
+<div class="timeline-scroll" data-today-x="324">
+<svg viewBox="0 0 2968 1166" role="img" width="3562" height="1399" aria-label="Timeline of upcoming and recently concluded neutrino conferences, scrollable sideways from today to a year ahead" xmlns="http://www.w3.org/2000/svg">
 <title>Conference timeline</title>
 <text x="2.0" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Nov</text>
-<line x1="50.6" y1="14" x2="50.6" y2="1151" style="stroke:var(--line);stroke-width:1"/>
-<text x="53.6" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Dec</text>
-<line x1="274.8" y1="14" x2="274.8" y2="1151" style="stroke:var(--line);stroke-width:1"/>
-<text x="277.8" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Jan &#x27;27</text>
-<line x1="499.0" y1="14" x2="499.0" y2="1151" style="stroke:var(--line);stroke-width:1"/>
-<text x="502.0" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Feb</text>
-<line x1="701.4" y1="14" x2="701.4" y2="1151" style="stroke:var(--line);stroke-width:1"/>
-<text x="704.4" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Mar</text>
-<line x1="925.6" y1="14" x2="925.6" y2="1151" style="stroke:var(--line);stroke-width:1"/>
-<text x="928.6" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Apr</text>
-<line x1="1142.6" y1="14" x2="1142.6" y2="1151" style="stroke:var(--line);stroke-width:1"/>
-<text x="1145.6" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">May</text>
-<line x1="1366.7" y1="14" x2="1366.7" y2="1151" style="stroke:var(--line);stroke-width:1"/>
-<text x="1369.7" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Jun</text>
-<line x1="1583.7" y1="14" x2="1583.7" y2="1151" style="stroke:var(--line);stroke-width:1"/>
-<text x="1586.7" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Jul</text>
-<line x1="1807.9" y1="14" x2="1807.9" y2="1151" style="stroke:var(--line);stroke-width:1"/>
-<text x="1810.9" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Aug</text>
-<line x1="2032.0" y1="14" x2="2032.0" y2="1151" style="stroke:var(--line);stroke-width:1"/>
-<text x="2035.0" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Sep</text>
-<line x1="2249.0" y1="14" x2="2249.0" y2="1151" style="stroke:var(--line);stroke-width:1"/>
-<text x="2252.0" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Oct</text>
-<line x1="2473.1" y1="14" x2="2473.1" y2="1151" style="stroke:var(--line);stroke-width:1"/>
-<text x="2476.1" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Nov</text>
-<line x1="2690.1" y1="14" x2="2690.1" y2="1151" style="stroke:var(--line);stroke-width:1"/>
-<text x="2693.1" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Dec</text>
-<line x1="2914.3" y1="14" x2="2914.3" y2="1151" style="stroke:var(--line);stroke-width:1"/>
-<text x="2917.3" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Jan &#x27;28</text>
-<line x1="260.3" y1="8" x2="260.3" y2="1151" style="stroke:var(--accent);stroke-width:1.5;stroke-dasharray:3 3"/>
-<text x="260.3" y="1163" text-anchor="middle" style="fill:var(--accent);font-size:9px;letter-spacing:.08em;font-family:var(--display,sans-serif)">TODAY</text>
+<line x1="51.0" y1="14" x2="51.0" y2="1151" style="stroke:var(--line);stroke-width:1"/>
+<text x="54.0" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Dec</text>
+<line x1="277.1" y1="14" x2="277.1" y2="1151" style="stroke:var(--line);stroke-width:1"/>
+<text x="280.1" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Jan &#x27;27</text>
+<line x1="503.1" y1="14" x2="503.1" y2="1151" style="stroke:var(--line);stroke-width:1"/>
+<text x="506.1" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Feb</text>
+<line x1="707.3" y1="14" x2="707.3" y2="1151" style="stroke:var(--line);stroke-width:1"/>
+<text x="710.3" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Mar</text>
+<line x1="933.3" y1="14" x2="933.3" y2="1151" style="stroke:var(--line);stroke-width:1"/>
+<text x="936.3" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Apr</text>
+<line x1="1152.1" y1="14" x2="1152.1" y2="1151" style="stroke:var(--line);stroke-width:1"/>
+<text x="1155.1" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">May</text>
+<line x1="1378.1" y1="14" x2="1378.1" y2="1151" style="stroke:var(--line);stroke-width:1"/>
+<text x="1381.1" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Jun</text>
+<line x1="1596.9" y1="14" x2="1596.9" y2="1151" style="stroke:var(--line);stroke-width:1"/>
+<text x="1599.9" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Jul</text>
+<line x1="1822.9" y1="14" x2="1822.9" y2="1151" style="stroke:var(--line);stroke-width:1"/>
+<text x="1825.9" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Aug</text>
+<line x1="2049.0" y1="14" x2="2049.0" y2="1151" style="stroke:var(--line);stroke-width:1"/>
+<text x="2052.0" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Sep</text>
+<line x1="2267.7" y1="14" x2="2267.7" y2="1151" style="stroke:var(--line);stroke-width:1"/>
+<text x="2270.7" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Oct</text>
+<line x1="2493.8" y1="14" x2="2493.8" y2="1151" style="stroke:var(--line);stroke-width:1"/>
+<text x="2496.8" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Nov</text>
+<line x1="2712.5" y1="14" x2="2712.5" y2="1151" style="stroke:var(--line);stroke-width:1"/>
+<text x="2715.5" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Dec</text>
+<line x1="2938.5" y1="14" x2="2938.5" y2="1151" style="stroke:var(--line);stroke-width:1"/>
+<text x="2941.5" y="11" style="fill:var(--text-mute);font-size:9.5px;font-family:var(--display,sans-serif)">Jan &#x27;28</text>
+<line x1="269.8" y1="8" x2="269.8" y2="1151" style="stroke:var(--accent);stroke-width:1.5;stroke-dasharray:3 3"/>
+<text x="269.8" y="1163" text-anchor="middle" style="fill:var(--accent);font-size:9px;letter-spacing:.08em;font-family:var(--display,sans-serif)">TODAY</text>
 <g class="conf-bar" data-conf="nu:20261129-xix-tonale-winter-school-on-cosmology-2026" data-name="Theory for Observers &amp; Observations for Theorists" data-dates="29 November – 5 December 2026" data-place="Passo del Tonale, Trento, Italy" data-url="https://indico.physi.uni-heidelberg.de/event/1349/" data-tier="adjacent" data-tier-label="Adjacent fields">
-<rect x="36.2" y="30" width="43.4" height="10" rx="5" style="fill:var(--dec-3);opacity:.55"><title>XIX Tonale Winter School on Cosmology…: 2026-11-29 → 2026-12-05 · concluded — Adjacent fields (name names “cosmology”)</title></rect>
-<text x="87.5" y="38.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:.55;font-family:var(--body,sans-serif)">Passo del Tonale, Trento…</text>
+<rect x="36.5" y="30" width="43.8" height="10" rx="5" style="fill:var(--dec-3);opacity:.55"><title>XIX Tonale Winter School on Cosmology…: 2026-11-29 → 2026-12-05 · concluded — Adjacent fields (name names “cosmology”)</title></rect>
+<text x="88.2" y="38.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:.55;font-family:var(--body,sans-serif)">Passo del Tonale, Trento…</text>
 </g>
 <g class="conf-bar" data-conf="nu:20261130-3rd-ai-infn-advanced-hackathon" data-name="Advanced Artificial Intelligence Hackathon" data-dates="30 November – 3 December 2026" data-place="Ferrara" data-url="https://agenda.infn.it/event/53025/" data-tier="unknown" data-tier-label="Not classified">
-<rect x="43.4" y="50" width="21.7" height="10" rx="5" style="fill:var(--text-mute);opacity:.55"><title>3rd AI-INFN Advanced Hackathon: 2026-11-30 → 2026-12-03 · concluded — Not classified (nothing in the record to judge by)</title></rect>
-<text x="73.1" y="58.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:.55;font-family:var(--body,sans-serif)">Ferrara</text>
+<rect x="43.8" y="50" width="21.9" height="10" rx="5" style="fill:var(--text-mute);opacity:.55"><title>3rd AI-INFN Advanced Hackathon: 2026-11-30 → 2026-12-03 · concluded — Not classified (nothing in the record to judge by)</title></rect>
+<text x="73.6" y="58.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:.55;font-family:var(--body,sans-serif)">Ferrara</text>
 </g>
 <g class="conf-bar" data-conf="nu:20261202-infn-in2p3-bi-national-conference-on-detector-r-d" data-name="INFN-IN2P3 bi-national conference on detector R&amp;D" data-dates="2–4 December 2026" data-place="Laboratori Nazionali di Frascati" data-url="https://agenda.infn.it/event/52777/" data-tier="adjacent" data-tier-label="Adjacent fields">
-<rect x="57.9" y="70" width="14.5" height="10" rx="5" style="fill:var(--dec-3);opacity:.55"><title>INFN-IN2P3 bi-national conference on…: 2026-12-02 → 2026-12-04 · concluded — Adjacent fields (title names “detector”)</title></rect>
-<text x="80.3" y="78.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:.55;font-family:var(--body,sans-serif)">Laboratori Nazionali di…</text>
+<rect x="58.3" y="70" width="14.6" height="10" rx="5" style="fill:var(--dec-3);opacity:.55"><title>INFN-IN2P3 bi-national conference on…: 2026-12-02 → 2026-12-04 · concluded — Adjacent fields (title names “detector”)</title></rect>
+<text x="80.9" y="78.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:.55;font-family:var(--body,sans-serif)">Laboratori Nazionali di…</text>
 </g>
 <g class="conf-bar" data-conf="nu:20261214-nudm-2026" data-name="4th International Conference on Neutrinos and Dark Matter" data-dates="14–17 December 2026" data-place="Aswan, Egypt" data-url="https://indico.cern.ch/event/1609263/" data-tier="core" data-tier-label="Neutrino physics">
-<rect x="144.6" y="90" width="21.7" height="10" rx="5" style="fill:var(--dec-2);opacity:.55"><title>NuDM-2026: 2026-12-14 → 2026-12-17 · concluded — Neutrino physics (title names “neutrinos”)</title></rect>
-<text x="174.3" y="98.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:.55;font-family:var(--body,sans-serif)">Aswan, Egypt</text>
+<rect x="145.8" y="90" width="21.9" height="10" rx="5" style="fill:var(--dec-2);opacity:.55"><title>NuDM-2026: 2026-12-14 → 2026-12-17 · concluded — Neutrino physics (title names “neutrinos”)</title></rect>
+<text x="175.7" y="98.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:.55;font-family:var(--body,sans-serif)">Aswan, Egypt</text>
 </g>
 <g class="conf-bar" data-conf="conf:3199757" data-name="Theory meeting experiments: particle astrophysics and cosmology" data-dates="4–10 January 2027" data-place="Quy Nhon, Vietnam" data-url="http://vietnam.in2p3.fr/2027/tmex/" data-tier="related" data-tier-label="Astroparticle &amp; underground">
-<rect x="296.5" y="110" width="43.4" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>TMEX: 2027-01-04 → 2027-01-10 — Astroparticle &amp; underground (title names “particle astrophysics”)</title></rect>
-<text x="347.9" y="118.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Quy Nhon, Vietnam</text>
+<rect x="299.0" y="110" width="43.8" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>TMEX: 2027-01-04 → 2027-01-10 — Astroparticle &amp; underground (title names “particle astrophysics”)</title></rect>
+<text x="350.7" y="118.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Quy Nhon, Vietnam</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270111-tfi-2027" data-name="GGI Lectures on the Theory of Fundamental Interactions" data-dates="11–29 January 2027" data-place="Galileo Galilei Institute (GGI), Florence, Italy" data-url="https://www.ggi.infn.it/single-school.php?id=572" data-tier="unknown" data-tier-label="Not classified">
-<rect x="347.1" y="130" width="130.2" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>TFI 2027: 2027-01-11 → 2027-01-29 — Not classified (nothing in the record to judge by)</title></rect>
-<text x="485.3" y="138.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Galileo Galilei Institute…</text>
+<rect x="350.0" y="130" width="131.2" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>TFI 2027: 2027-01-11 → 2027-01-29 — Not classified (nothing in the record to judge by)</title></rect>
+<text x="489.2" y="138.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Galileo Galilei Institute…</text>
 </g>
 <g class="conf-bar" data-conf="indico:cern:1746125" data-name="Here comes the Sun" data-dates="13–15 January 2027" data-place="Instituto de Astrofísica de Canarias" data-url="https://indico.cern.ch/event/1746125/" data-tier="unknown" data-tier-label="Not classified">
-<rect x="361.6" y="150" width="14.5" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>Here comes the Sun: 2027-01-13 → 2027-01-15 — Not classified (nothing in the record to judge by)</title></rect>
-<text x="384.0" y="158.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Instituto de Astrofísica de…</text>
+<rect x="364.6" y="150" width="14.6" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>Here comes the Sun: 2027-01-13 → 2027-01-15 — Not classified (nothing in the record to judge by)</title></rect>
+<text x="387.2" y="158.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Instituto de Astrofísica de…</text>
 </g>
 <g class="conf-bar" data-conf="conf:3175323" data-name="Cross Sections for Cosmic Rays at CERN" data-dates="13–15 January 2027" data-place="Prevessin (CERN), Switzerland" data-url="https://indico.cern.ch/event/1686265/" data-tier="related" data-tier-label="Astroparticle &amp; underground">
-<rect x="361.6" y="170" width="14.5" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>XSCRC2027: 2027-01-13 → 2027-01-15 — Astroparticle &amp; underground (title names “cosmic rays”)</title></rect>
-<text x="384.0" y="178.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Prevessin (CERN), Switzerland</text>
+<rect x="364.6" y="170" width="14.6" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>XSCRC2027: 2027-01-13 → 2027-01-15 — Astroparticle &amp; underground (title names “cosmic rays”)</title></rect>
+<text x="387.2" y="178.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Prevessin (CERN), Switzerland</text>
 </g>
 <g class="conf-bar" data-conf="indico:indico.global:18356" data-name="5th ThaisCube Workshop" data-dates="14–17 January 2027" data-place="Chiang Mai" data-url="https://indico.global/event/18356/" data-tier="unknown" data-tier-label="Not classified">
-<rect x="368.8" y="190" width="21.7" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>5th ThaisCube Workshop: 2027-01-14 → 2027-01-17 — Not classified (nothing in the record to judge by)</title></rect>
-<text x="398.5" y="198.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Chiang Mai</text>
+<rect x="371.9" y="190" width="21.9" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>5th ThaisCube Workshop: 2027-01-14 → 2027-01-17 — Not classified (nothing in the record to judge by)</title></rect>
+<text x="401.8" y="198.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Chiang Mai</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270118-hepnp-2027" data-name="10th International Conference on High Energy, Particles and Nuclear Physics in the LHC Era" data-dates="18–22 January 2027" data-place="Valparaiso, Chile" data-url="https://indico.hpc.utfsm.cl/event/2/" data-tier="broad" data-tier-label="Particle physics at large">
-<rect x="397.7" y="210" width="28.9" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>HEPNP 2027: 2027-01-18 → 2027-01-22 — Particle physics at large (title names “high energy”)</title></rect>
-<text x="434.7" y="218.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Valparaiso, Chile</text>
+<rect x="401.0" y="210" width="29.2" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>HEPNP 2027: 2027-01-18 → 2027-01-22 — Particle physics at large (title names “high energy”)</title></rect>
+<text x="438.2" y="218.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Valparaiso, Chile</text>
 </g>
 <g class="conf-bar" data-conf="conf:3226183" data-name="&quot;Quantum Phenomenology at Colliders Workshop (QPC27)&quot;" data-dates="20–22 January 2027" data-place="Upton, United States" data-url="https://www.bnl.gov/qpc27/" data-tier="broad" data-tier-label="Particle physics at large">
-<rect x="412.2" y="230" width="14.5" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>QIS; HEP: 2027-01-20 → 2027-01-22 — Particle physics at large (title names “phenomenology”)</title></rect>
-<text x="434.7" y="238.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Upton, United States</text>
+<rect x="415.6" y="230" width="14.6" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>QIS; HEP: 2027-01-20 → 2027-01-22 — Particle physics at large (title names “phenomenology”)</title></rect>
+<text x="438.2" y="238.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Upton, United States</text>
 </g>
 <g class="conf-bar" data-conf="conf:3195468" data-name="Saas Fee Advanced Doctoral Workshop 2027" data-dates="24–29 January 2027" data-place="Saas Fee, Switzerland" data-url="https://saasfee2027.ch/" data-tier="related" data-tier-label="Astroparticle &amp; underground">
-<rect x="441.1" y="250" width="36.2" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>Dark Matter: 2027-01-24 → 2027-01-29 — Astroparticle &amp; underground (name names “dark matter”)</title></rect>
-<text x="485.3" y="258.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Saas Fee, Switzerland</text>
+<rect x="444.8" y="250" width="36.5" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>Dark Matter: 2027-01-24 → 2027-01-29 — Astroparticle &amp; underground (name names “dark matter”)</title></rect>
+<text x="489.2" y="258.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Saas Fee, Switzerland</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270124-moriond-cosmology-2027" data-name="61th Rencontres de Moriond: Cosmology" data-dates="24–31 January 2027" data-place="La Thuile, Aosta Valley, Italy" data-url="https://moriond.in2p3.fr/2027/Cosmology/" data-tier="broad" data-tier-label="Particle physics at large">
-<rect x="441.1" y="270" width="50.6" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>Moriond Cosmology 2027: 2027-01-24 → 2027-01-31 — Particle physics at large (series “Moriond”)</title></rect>
-<text x="499.7" y="278.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">La Thuile, Aosta Valley, Italy</text>
+<rect x="444.8" y="270" width="51.0" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>Moriond Cosmology 2027: 2027-01-24 → 2027-01-31 — Particle physics at large (series “Moriond”)</title></rect>
+<text x="503.8" y="278.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">La Thuile, Aosta Valley, Italy</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270125-cosmofondue27" data-name="Cosmological Fundamental Observables and Novel Discoveries in Universe Evolution" data-dates="25–29 January 2027" data-place="CERN, Geneva, Switzerland" data-url="https://indico.cern.ch/e/cosmofondue27" data-tier="adjacent" data-tier-label="Adjacent fields">
-<rect x="448.3" y="290" width="28.9" height="10" rx="5" style="fill:var(--dec-3);opacity:1"><title>CosmoFONDUE27: 2027-01-25 → 2027-01-29 — Adjacent fields (title names “cosmological”)</title></rect>
-<text x="485.3" y="298.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">CERN, Geneva, Switzerland</text>
+<rect x="452.1" y="290" width="29.2" height="10" rx="5" style="fill:var(--dec-3);opacity:1"><title>CosmoFONDUE27: 2027-01-25 → 2027-01-29 — Adjacent fields (title names “cosmological”)</title></rect>
+<text x="489.2" y="298.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">CERN, Geneva, Switzerland</text>
 </g>
 <g class="conf-bar" data-conf="indico:indico.global:19171" data-name="Joe Formaggio (MIT): Neutrino mass measurements" data-dates="28 January 2027" data-place="" data-url="https://indico.global/event/19171/" data-tier="core" data-tier-label="Neutrino physics">
-<rect x="470.0" y="310" width="4.0" height="10" rx="5" style="fill:var(--dec-2);opacity:1"><title>Joe Formaggio (MIT): Neutrino mass…: 2027-01-28 → 2027-01-28 — Neutrino physics (title names “neutrino”)</title></rect>
+<rect x="474.0" y="310" width="4.0" height="10" rx="5" style="fill:var(--dec-2);opacity:1"><title>Joe Formaggio (MIT): Neutrino mass…: 2027-01-28 → 2027-01-28 — Neutrino physics (title names “neutrino”)</title></rect>
 </g>
 <g class="conf-bar" data-conf="indico:ph:7983" data-name="Future Cosmic Neutrino Experiments" data-dates="15–17 February 2027" data-place="Max Planck Institut for Plasma Physics" data-url="https://indico.ph.tum.de/event/7983/" data-tier="core" data-tier-label="Neutrino physics">
-<rect x="600.2" y="330" width="14.5" height="10" rx="5" style="fill:var(--dec-2);opacity:1"><title>Future Cosmic Neutrino Experiments: 2027-02-15 → 2027-02-17 — Neutrino physics (title names “neutrino”)</title></rect>
-<text x="622.7" y="338.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Max Planck Institut for…</text>
+<rect x="605.2" y="330" width="14.6" height="10" rx="5" style="fill:var(--dec-2);opacity:1"><title>Future Cosmic Neutrino Experiments: 2027-02-15 → 2027-02-17 — Neutrino physics (title names “neutrino”)</title></rect>
+<text x="627.8" y="338.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Max Planck Institut for…</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270215-neutel-2027" data-name="XXII International Workshop on Neutrino Telescopes" data-dates="15–19 February 2027" data-place="Padova, Italy" data-url="https://agenda.infn.it/event/53541/" data-tier="core" data-tier-label="Neutrino physics">
-<rect x="600.2" y="350" width="28.9" height="10" rx="5" style="fill:var(--dec-2);opacity:1"><title>NeuTel 2027: 2027-02-15 → 2027-02-19 — Neutrino physics (series “Neutel”)</title></rect>
-<text x="637.1" y="358.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Padova, Italy</text>
+<rect x="605.2" y="350" width="29.2" height="10" rx="5" style="fill:var(--dec-2);opacity:1"><title>NeuTel 2027: 2027-02-15 → 2027-02-19 — Neutrino physics (series “Neutel”)</title></rect>
+<text x="642.4" y="358.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Padova, Italy</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270215-quantum-sensing-simulation-and-computation" data-name="TH Institute" data-dates="15–26 February 2027" data-place="CERN, Geneva, Switzerland" data-url="https://indico.cern.ch/event/1739438/" data-tier="unknown" data-tier-label="Not classified">
-<rect x="600.2" y="370" width="79.5" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>Quantum Sensing, Simulation, and…: 2027-02-15 → 2027-02-26 — Not classified (nothing in the record to judge by)</title></rect>
-<text x="687.8" y="378.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">CERN, Geneva, Switzerland</text>
+<rect x="605.2" y="370" width="80.2" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>Quantum Sensing, Simulation, and…: 2027-02-15 → 2027-02-26 — Not classified (nothing in the record to judge by)</title></rect>
+<text x="693.4" y="378.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">CERN, Geneva, Switzerland</text>
 </g>
 <g class="conf-bar" data-conf="indico:cern:1757789" data-name="2027 CAU Beyond the Standard Model Focus Workshop" data-dates="16–19 February 2027" data-place="Chung-Ang University" data-url="https://indico.cern.ch/event/1757789/" data-tier="unknown" data-tier-label="Not classified">
-<rect x="607.4" y="390" width="21.7" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>2027 CAU Beyond the Standard Model…: 2027-02-16 → 2027-02-19 — Not classified (nothing in the record to judge by)</title></rect>
-<text x="637.1" y="398.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Chung-Ang University</text>
+<rect x="612.5" y="390" width="21.9" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>2027 CAU Beyond the Standard Model…: 2027-02-16 → 2027-02-19 — Not classified (nothing in the record to judge by)</title></rect>
+<text x="642.4" y="398.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Chung-Ang University</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270217-4th-workshop-on-quantum-computing-infn" data-name="4th Workshop on Quantum Computing @ INFN" data-dates="17–19 February 2027" data-place="Bologna" data-url="https://agenda.infn.it/event/53380/" data-tier="unknown" data-tier-label="Not classified">
-<rect x="614.7" y="410" width="14.5" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>4th Workshop on Quantum Computing @ INFN: 2027-02-17 → 2027-02-19 — Not classified (nothing in the record to judge by)</title></rect>
-<text x="637.1" y="418.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Bologna</text>
+<rect x="619.8" y="410" width="14.6" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>4th Workshop on Quantum Computing @ INFN: 2027-02-17 → 2027-02-19 — Not classified (nothing in the record to judge by)</title></rect>
+<text x="642.4" y="418.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Bologna</text>
 </g>
 <g class="conf-bar" data-conf="indico:ihep:31667" data-name="The 29th JUNO Collaboration Meeting" data-dates="22–26 February 2027" data-place="IHEP" data-url="https://indico.ihep.ac.cn/event/31667/" data-tier="unknown" data-tier-label="Not classified">
-<rect x="650.8" y="430" width="28.9" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>The 29th JUNO Collaboration Meeting: 2027-02-22 → 2027-02-26 — Not classified (nothing in the record to judge by)</title></rect>
-<text x="687.8" y="438.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">IHEP</text>
+<rect x="656.2" y="430" width="29.2" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>The 29th JUNO Collaboration Meeting: 2027-02-22 → 2027-02-26 — Not classified (nothing in the record to judge by)</title></rect>
+<text x="693.4" y="438.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">IHEP</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270228-la-thuile-2027" data-name="XXXX edition of Les Rencontres de Physique de La Vallée d&#x27;Aoste" data-dates="28 February – 6 March 2027" data-place="La Thuile, Aosta Valley, Italy" data-url="https://agenda.infn.it/e/lathuile2027" data-tier="unknown" data-tier-label="Not classified">
-<rect x="694.2" y="450" width="43.4" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>La Thuile 2027: 2027-02-28 → 2027-03-06 — Not classified (nothing in the record to judge by)</title></rect>
-<text x="745.6" y="458.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">La Thuile, Aosta Valley, Italy</text>
+<rect x="700.0" y="450" width="43.8" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>La Thuile 2027: 2027-02-28 → 2027-03-06 — Not classified (nothing in the record to judge by)</title></rect>
+<text x="751.8" y="458.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">La Thuile, Aosta Valley, Italy</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270301-cosmology-on-the-steep-rise" data-name="Cosmology on the steep rise" data-dates="1–5 March 2027" data-place="Bolzano, Italy" data-url="https://www.sexten-cfa.eu/event/csr27/" data-tier="adjacent" data-tier-label="Adjacent fields">
-<rect x="701.4" y="470" width="28.9" height="10" rx="5" style="fill:var(--dec-3);opacity:1"><title>Cosmology on the steep rise: 2027-03-01 → 2027-03-05 — Adjacent fields (title names “cosmology”)</title></rect>
-<text x="738.4" y="478.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Bolzano, Italy</text>
+<rect x="707.3" y="470" width="29.2" height="10" rx="5" style="fill:var(--dec-3);opacity:1"><title>Cosmology on the steep rise: 2027-03-01 → 2027-03-05 — Adjacent fields (title names “cosmology”)</title></rect>
+<text x="744.5" y="478.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Bolzano, Italy</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270301-theoretical-aspects-of-astroparticle-physics-cosmology-and-gravitati" data-name="International PhD School" data-dates="1–12 March 2027" data-place="Galileo Galilei Institute (GGI), Florence, Italy" data-url="https://agenda.infn.it/event/54324" data-tier="related" data-tier-label="Astroparticle &amp; underground">
-<rect x="701.4" y="490" width="79.5" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>Theoretical Aspects of Astroparticle…: 2027-03-01 → 2027-03-12 — Astroparticle &amp; underground (name names “astroparticle”)</title></rect>
-<text x="789.0" y="498.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Galileo Galilei Institute…</text>
+<rect x="707.3" y="490" width="80.2" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>Theoretical Aspects of Astroparticle…: 2027-03-01 → 2027-03-12 — Astroparticle &amp; underground (name names “astroparticle”)</title></rect>
+<text x="795.5" y="498.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Galileo Galilei Institute…</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270307-moriond-ew-2027" data-name="61th Rencontres de Moriond: Electroweak Interactions &amp; Unified Theories" data-dates="7–14 March 2027" data-place="La Thuile, Aosta Valley, Italy" data-url="https://moriond.in2p3.fr/2027/EW/" data-tier="broad" data-tier-label="Particle physics at large">
-<rect x="744.8" y="510" width="50.6" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>Moriond EW 2027: 2027-03-07 → 2027-03-14 — Particle physics at large (series “Moriond”)</title></rect>
-<text x="803.5" y="518.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">La Thuile, Aosta Valley, Italy</text>
+<rect x="751.0" y="510" width="51.0" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>Moriond EW 2027: 2027-03-07 → 2027-03-14 — Particle physics at large (series “Moriond”)</title></rect>
+<text x="810.1" y="518.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">La Thuile, Aosta Valley, Italy</text>
 </g>
 <g class="conf-bar" data-conf="indico:indico.global:20120" data-name="CMS Masterclasses 2027 at MBI in Vienna" data-dates="12 March 2027" data-place="Postsparkasse" data-url="https://indico.global/event/20120/" data-tier="unknown" data-tier-label="Not classified">
-<rect x="781.0" y="530" width="4.0" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>CMS Masterclasses 2027 at MBI in Vienna: 2027-03-12 → 2027-03-12 — Not classified (nothing in the record to judge by)</title></rect>
-<text x="793.0" y="538.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Postsparkasse</text>
+<rect x="787.5" y="530" width="4.0" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>CMS Masterclasses 2027 at MBI in Vienna: 2027-03-12 → 2027-03-12 — Not classified (nothing in the record to judge by)</title></rect>
+<text x="799.5" y="538.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Postsparkasse</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270314-moriond-gravitation-2027" data-name="61th Rencontres de Moriond: Gravitation" data-dates="14–21 March 2027" data-place="La Thuile, Aosta Valley, Italy" data-url="https://moriond.in2p3.fr/2027/Gravitation/moriond-gravitation-2027.html" data-tier="broad" data-tier-label="Particle physics at large">
-<rect x="795.5" y="550" width="50.6" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>Moriond Gravitation 2027: 2027-03-14 → 2027-03-21 — Particle physics at large (series “Moriond”)</title></rect>
-<text x="854.1" y="558.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">La Thuile, Aosta Valley, Italy</text>
+<rect x="802.1" y="550" width="51.0" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>Moriond Gravitation 2027: 2027-03-14 → 2027-03-21 — Particle physics at large (series “Moriond”)</title></rect>
+<text x="861.1" y="558.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">La Thuile, Aosta Valley, Italy</text>
 </g>
 <g class="conf-bar" data-conf="indico:in2p3:41667" data-name="Masterclasse KM3NeT" data-dates="18 March 2027" data-place="" data-url="https://indico.in2p3.fr/event/41667/" data-tier="unknown" data-tier-label="Not classified">
-<rect x="824.4" y="570" width="4.0" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>Masterclasse KM3NeT: 2027-03-18 → 2027-03-18 — Not classified (nothing in the record to judge by)</title></rect>
+<rect x="831.2" y="570" width="4.0" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>Masterclasse KM3NeT: 2027-03-18 → 2027-03-18 — Not classified (nothing in the record to judge by)</title></rect>
 </g>
 <g class="conf-bar" data-conf="conf:2779154" data-name="32nd International Conference on Ultra-relativistic Nucleus-Nucleus Collisions" data-dates="21–27 March 2027" data-place="Seoguipo, South Korea" data-url="https://inspirehep.net/conferences/2779154" data-tier="adjacent" data-tier-label="Adjacent fields">
-<rect x="846.1" y="590" width="43.4" height="10" rx="5" style="fill:var(--dec-3);opacity:1"><title>Quark Matter 2027: 2027-03-21 → 2027-03-27 — Adjacent fields (series “Quark Matter”)</title></rect>
-<text x="897.5" y="598.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Seoguipo, South Korea</text>
+<rect x="853.1" y="590" width="43.8" height="10" rx="5" style="fill:var(--dec-3);opacity:1"><title>Quark Matter 2027: 2027-03-21 → 2027-03-27 — Adjacent fields (series “Quark Matter”)</title></rect>
+<text x="904.9" y="598.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Seoguipo, South Korea</text>
 </g>
 <g class="conf-bar" data-conf="conf:3222631" data-name="My Favourite Dark Matter Model II" data-dates="22–25 March 2027" data-place="Angra do Heroísmo, Terceira Island, Portugal" data-url="https://indico.cern.ch/event/1747734/overview" data-tier="related" data-tier-label="Astroparticle &amp; underground">
-<rect x="853.3" y="610" width="21.7" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>My Favourite Dark Matter Model II: 2027-03-22 → 2027-03-25 — Astroparticle &amp; underground (title names “dark matter”)</title></rect>
-<text x="883.0" y="618.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Angra do Heroísmo, Terceira…</text>
+<rect x="860.4" y="610" width="21.9" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>My Favourite Dark Matter Model II: 2027-03-22 → 2027-03-25 — Astroparticle &amp; underground (title names “dark matter”)</title></rect>
+<text x="890.3" y="618.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Angra do Heroísmo, Terceira…</text>
 </g>
 <g class="conf-bar" data-conf="indico:cern:1742771" data-name="Portorož 2027: Particle Physics from Early Universe to Future Colliders" data-dates="29 March – 2 April 2027" data-place="" data-url="https://indico.cern.ch/event/1742771/" data-tier="broad" data-tier-label="Particle physics at large">
-<rect x="903.9" y="630" width="28.9" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>Portorož 2027: Particle Physics from…: 2027-03-29 → 2027-04-02 — Particle physics at large (title names “particle physics”)</title></rect>
+<rect x="911.5" y="630" width="29.2" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>Portorož 2027: Particle Physics from…: 2027-03-29 → 2027-04-02 — Particle physics at large (title names “particle physics”)</title></rect>
 </g>
 <g class="conf-bar" data-conf="indico:cern:1717048" data-name="ALPS2027" data-dates="11–16 April 2027" data-place="UZ Obergurgl" data-url="https://indico.cern.ch/event/1717048/" data-tier="unknown" data-tier-label="Not classified">
-<rect x="997.9" y="650" width="36.2" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>ALPS2027: 2027-04-11 → 2027-04-16 — Not classified (nothing in the record to judge by)</title></rect>
-<text x="1042.1" y="658.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">UZ Obergurgl</text>
+<rect x="1006.2" y="650" width="36.5" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>ALPS2027: 2027-04-11 → 2027-04-16 — Not classified (nothing in the record to judge by)</title></rect>
+<text x="1050.7" y="658.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">UZ Obergurgl</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270419-cern-neutrino-platform-pheno-week-2027" data-name="The workshop will focus on recent developments." data-dates="19–23 April 2027" data-place="CERN, Geneva, Switzerland" data-url="https://indico.cern.ch/e/neutrino_pheno_2027" data-tier="core" data-tier-label="Neutrino physics">
-<rect x="1055.8" y="670" width="28.9" height="10" rx="5" style="fill:var(--dec-2);opacity:1"><title>CERN Neutrino Platform Pheno Week 2027: 2027-04-19 → 2027-04-23 — Neutrino physics (series “Neutrino”)</title></rect>
-<text x="1092.7" y="678.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">CERN, Geneva, Switzerland</text>
+<rect x="1064.6" y="670" width="29.2" height="10" rx="5" style="fill:var(--dec-2);opacity:1"><title>CERN Neutrino Platform Pheno Week 2027: 2027-04-19 → 2027-04-23 — Neutrino physics (series “Neutrino”)</title></rect>
+<text x="1101.8" y="678.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">CERN, Geneva, Switzerland</text>
 </g>
 <g class="conf-bar" data-conf="conf:3221536" data-name="CERN Neutrino Platform Pheno-Week" data-dates="19–23 April 2027" data-place="Geneva, Switzerland" data-url="https://inspirehep.net/conferences/3221536" data-tier="core" data-tier-label="Neutrino physics">
-<rect x="1055.8" y="690" width="28.9" height="10" rx="5" style="fill:var(--dec-2);opacity:1"><title>CERN Neutrino Platform Pheno-Week: 2027-04-19 → 2027-04-23 — Neutrino physics (title names “neutrino”)</title></rect>
-<text x="1092.7" y="698.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Geneva, Switzerland</text>
+<rect x="1064.6" y="690" width="29.2" height="10" rx="5" style="fill:var(--dec-2);opacity:1"><title>CERN Neutrino Platform Pheno-Week: 2027-04-19 → 2027-04-23 — Neutrino physics (title names “neutrino”)</title></rect>
+<text x="1101.8" y="698.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Geneva, Switzerland</text>
 </g>
 <g class="conf-bar" data-conf="conf:3244733" data-name="Advances in Space AstroParticle Physics: Frontier technologies for particle measurements in space (ASAPP2027)" data-dates="3–7 May 2027" data-place="Otranto, Italy" data-url="https://indico.cern.ch/e/asapp2027" data-tier="related" data-tier-label="Astroparticle &amp; underground">
-<rect x="1157.0" y="710" width="28.9" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>ASAPP2027: 2027-05-03 → 2027-05-07 — Astroparticle &amp; underground (title names “astroparticle”)</title></rect>
-<text x="1194.0" y="718.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Otranto, Italy</text>
+<rect x="1166.7" y="710" width="29.2" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>ASAPP2027: 2027-05-03 → 2027-05-07 — Astroparticle &amp; underground (title names “astroparticle”)</title></rect>
+<text x="1203.8" y="718.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Otranto, Italy</text>
 </g>
 <g class="conf-bar" data-conf="conf:3234056" data-name="CLAF/CTP-SAIFR Latin-American School On Neutrino Physics And Astrophysics" data-dates="3–14 May 2027" data-place="São Paulo, Brazil" data-url="https://www.ictp-saifr.org/2027-activities/" data-tier="core" data-tier-label="Neutrino physics">
-<rect x="1157.0" y="730" width="79.5" height="10" rx="5" style="fill:var(--dec-2);opacity:1"><title>CLAF/CTP-SAIFR Latin-American School On…: 2027-05-03 → 2027-05-14 — Neutrino physics (title names “neutrino”)</title></rect>
-<text x="1244.6" y="738.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">São Paulo, Brazil</text>
+<rect x="1166.7" y="730" width="80.2" height="10" rx="5" style="fill:var(--dec-2);opacity:1"><title>CLAF/CTP-SAIFR Latin-American School On…: 2027-05-03 → 2027-05-14 — Neutrino physics (title names “neutrino”)</title></rect>
+<text x="1254.9" y="738.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">São Paulo, Brazil</text>
 </g>
 <g class="conf-bar" data-conf="conf:3205011" data-name="34th International Workshop on Deep Inelastic Scattering and Related Subjects" data-dates="10–14 May 2027" data-place="Philadelphia, United States" data-url="https://indico.bnl.gov/event/30823" data-tier="adjacent" data-tier-label="Adjacent fields">
-<rect x="1207.6" y="750" width="28.9" height="10" rx="5" style="fill:var(--dec-3);opacity:1"><title>DIS2027: 2027-05-10 → 2027-05-14 — Adjacent fields (series “DIS”)</title></rect>
-<text x="1244.6" y="758.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Philadelphia, United States</text>
+<rect x="1217.7" y="750" width="29.2" height="10" rx="5" style="fill:var(--dec-3);opacity:1"><title>DIS2027: 2027-05-10 → 2027-05-14 — Adjacent fields (series “DIS”)</title></rect>
+<text x="1254.9" y="758.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Philadelphia, United States</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270531-dark-matter-2027" data-name="From the Smallest to the Largest Scales" data-dates="31 May – 4 June 2027" data-place="Santander, Spain" data-url="https://indico.ifca.es/event/3675/" data-tier="related" data-tier-label="Astroparticle &amp; underground">
-<rect x="1359.5" y="770" width="28.9" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>Dark Matter 2027: 2027-05-31 → 2027-06-04 — Astroparticle &amp; underground (name names “dark matter”)</title></rect>
-<text x="1396.4" y="778.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Santander, Spain</text>
+<rect x="1370.8" y="770" width="29.2" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>Dark Matter 2027: 2027-05-31 → 2027-06-04 — Astroparticle &amp; underground (name names “dark matter”)</title></rect>
+<text x="1408.0" y="778.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Santander, Spain</text>
 </g>
 <g class="conf-bar" data-conf="conf:3157559" data-name="34th International Conference on Supersymmetry and Unification of Fundamental Interactions (SUSY 2027)" data-dates="31 May – 4 June 2027" data-place="Daejeon, South Korea" data-url="https://indico.ibs.re.kr/event/1301" data-tier="broad" data-tier-label="Particle physics at large">
-<rect x="1359.5" y="790" width="28.9" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>SUSY 2027: 2027-05-31 → 2027-06-04 — Particle physics at large (series “SUSY”)</title></rect>
-<text x="1396.4" y="798.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Daejeon, South Korea</text>
+<rect x="1370.8" y="790" width="29.2" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>SUSY 2027: 2027-05-31 → 2027-06-04 — Particle physics at large (series “SUSY”)</title></rect>
+<text x="1408.0" y="798.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Daejeon, South Korea</text>
 </g>
 <g class="conf-bar" data-conf="conf:3162201" data-name="15th Large Hadron Collider Physics Conference (LHCP2027)" data-dates="31 May – 4 June 2027" data-place="Vancouver, Canada" data-url="https://indico.cern.ch/event/1689315/" data-tier="broad" data-tier-label="Particle physics at large">
-<rect x="1359.5" y="810" width="28.9" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>15th Large Hadron Collider Physics…: 2027-05-31 → 2027-06-04 — Particle physics at large (title names “large hadron collider physics”)</title></rect>
-<text x="1396.4" y="818.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Vancouver, Canada</text>
+<rect x="1370.8" y="810" width="29.2" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>15th Large Hadron Collider Physics…: 2027-05-31 → 2027-06-04 — Particle physics at large (title names “large hadron collider physics”)</title></rect>
+<text x="1408.0" y="818.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Vancouver, Canada</text>
 </g>
 <g class="conf-bar" data-conf="conf:3215810" data-name="SIDM Donostia 2027: Dark Matter Dynamics Across Cosmic Epochs" data-dates="7–18 June 2027" data-place="San Sebastián, Spain" data-url="https://sidm-donostia-2027.dipc.org/" data-tier="related" data-tier-label="Astroparticle &amp; underground">
-<rect x="1410.1" y="830" width="79.5" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>SIDM Donostia 2027: 2027-06-07 → 2027-06-18 — Astroparticle &amp; underground (title names “dark matter”)</title></rect>
-<text x="1497.7" y="838.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">San Sebastián, Spain</text>
+<rect x="1421.9" y="830" width="80.2" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>SIDM Donostia 2027: 2027-06-07 → 2027-06-18 — Astroparticle &amp; underground (title names “dark matter”)</title></rect>
+<text x="1510.1" y="838.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">San Sebastián, Spain</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270614-nuint-2027-during-the-week-of-14-jun-27-quy-nhon-vietnam" data-name="16th International Workshop on Neutrino-Nucleus Interactions" data-dates="14–18 June 2027" data-place="Quy Nhon, Vietnam" data-url="https://nustec.fnal.gov/nuint-conference-series/" data-tier="core" data-tier-label="Neutrino physics">
-<rect x="1460.7" y="850" width="28.9" height="10" rx="5" style="fill:var(--dec-2);opacity:1"><title>NuINT 2027 during the week of 14 Jun 27…: 2027-06-14 → 2027-06-18 — Neutrino physics (series “NuInt”)</title></rect>
-<text x="1497.7" y="858.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Quy Nhon, Vietnam</text>
+<rect x="1472.9" y="850" width="29.2" height="10" rx="5" style="fill:var(--dec-2);opacity:1"><title>NuINT 2027 during the week of 14 Jun 27…: 2027-06-14 → 2027-06-18 — Neutrino physics (series “NuInt”)</title></rect>
+<text x="1510.1" y="858.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Quy Nhon, Vietnam</text>
 </g>
 <g class="conf-bar" data-conf="conf:3240803" data-name="Axions and Light Dark Matter: From the Primordial Universe to the Lab" data-dates="28 June – 2 July 2027" data-place="Tsukuba, Japan" data-url="https://conference-indico.kek.jp/event/399/overview" data-tier="related" data-tier-label="Astroparticle &amp; underground">
-<rect x="1562.0" y="870" width="28.9" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>ALDM2027: 2027-06-28 → 2027-07-02 — Astroparticle &amp; underground (title names “dark matter”)</title></rect>
-<text x="1598.9" y="878.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Tsukuba, Japan</text>
+<rect x="1575.0" y="870" width="29.2" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>ALDM2027: 2027-06-28 → 2027-07-02 — Astroparticle &amp; underground (title names “dark matter”)</title></rect>
+<text x="1612.2" y="878.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Tsukuba, Japan</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270705-nucleus-2027" data-name="LXXVII International Conference: Nuclear and particle physics, nuclear technology" data-dates="5–10 July 2027" data-place="Moscow, Russia" data-url="https://events.sinp.msu.ru/event/16/" data-tier="broad" data-tier-label="Particle physics at large">
-<rect x="1612.6" y="890" width="36.2" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>Nucleus-2027: 2027-07-05 → 2027-07-10 — Particle physics at large (title names “particle physics”)</title></rect>
-<text x="1656.8" y="898.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Moscow, Russia</text>
+<rect x="1626.0" y="890" width="36.5" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>Nucleus-2027: 2027-07-05 → 2027-07-10 — Particle physics at large (title names “particle physics”)</title></rect>
+<text x="1670.5" y="898.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Moscow, Russia</text>
 </g>
 <g class="conf-bar" data-conf="conf:3095737" data-name="Dark Matter and Stars: Multi-Messenger Probes of Dark Matter and Modified Gravity" data-dates="12–14 July 2027" data-place="Cambridge, United States" data-url="https://indico.cern.ch/event/1606005" data-tier="related" data-tier-label="Astroparticle &amp; underground">
-<rect x="1663.2" y="910" width="14.5" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>ICDMS2027: 2027-07-12 → 2027-07-14 — Astroparticle &amp; underground (title names “multi-messenger”)</title></rect>
-<text x="1685.7" y="918.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Cambridge, United States</text>
+<rect x="1677.1" y="910" width="14.6" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>ICDMS2027: 2027-07-12 → 2027-07-14 — Astroparticle &amp; underground (title names “multi-messenger”)</title></rect>
+<text x="1699.7" y="918.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Cambridge, United States</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270712-dsu-2027" data-name="21st International Workshop on the Dark Side of the Universe" data-dates="12–16 July 2027" data-place="Villa de Leyva, Colombia" data-url="https://indico.global/event/19900/" data-tier="unknown" data-tier-label="Not classified">
-<rect x="1663.2" y="930" width="28.9" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>DSU 2027: 2027-07-12 → 2027-07-16 — Not classified (nothing in the record to judge by)</title></rect>
-<text x="1700.1" y="938.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Villa de Leyva, Colombia</text>
+<rect x="1677.1" y="930" width="29.2" height="10" rx="5" style="fill:var(--text-mute);opacity:1"><title>DSU 2027: 2027-07-12 → 2027-07-16 — Not classified (nothing in the record to judge by)</title></rect>
+<text x="1714.2" y="938.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Villa de Leyva, Colombia</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270712-medex-27" data-name="Matrix Elements for the Double-beta-decay EXperiments" data-dates="12–16 July 2027" data-place="Prague, Czech Republic" data-url="https://indico.utef.cvut.cz/event/57/" data-tier="core" data-tier-label="Neutrino physics">
-<rect x="1663.2" y="950" width="28.9" height="10" rx="5" style="fill:var(--dec-2);opacity:1"><title>MEDEX&#x27;27: 2027-07-12 → 2027-07-16 — Neutrino physics (title names “double beta”)</title></rect>
-<text x="1700.1" y="958.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Prague, Czech Republic</text>
+<rect x="1677.1" y="950" width="29.2" height="10" rx="5" style="fill:var(--dec-2);opacity:1"><title>MEDEX&#x27;27: 2027-07-12 → 2027-07-16 — Neutrino physics (title names “double beta”)</title></rect>
+<text x="1714.2" y="958.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Prague, Czech Republic</text>
 </g>
 <g class="conf-bar" data-conf="conf:3201330" data-name="TeV Particle Astrophysics 2027 (TeVPA 2027)" data-dates="12–16 July 2027" data-place="Madison, United States" data-url="https://inspirehep.net/conferences/3201330" data-tier="related" data-tier-label="Astroparticle &amp; underground">
-<rect x="1663.2" y="970" width="28.9" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>TeV Particle Astrophysics 2027 (TeVPA…: 2027-07-12 → 2027-07-16 — Astroparticle &amp; underground (title names “particle astrophysics”)</title></rect>
-<text x="1700.1" y="978.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Madison, United States</text>
+<rect x="1677.1" y="970" width="29.2" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>TeV Particle Astrophysics 2027 (TeVPA…: 2027-07-12 → 2027-07-16 — Astroparticle &amp; underground (title names “particle astrophysics”)</title></rect>
+<text x="1714.2" y="978.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Madison, United States</text>
 </g>
 <g class="conf-bar" data-conf="conf:3216024" data-name="MITP Scientific program: &quot;Non-equilibrium Systems in Cosmology and Astroparticle Physics: Methods and Applications&quot;" data-dates="19 July – 6 August 2027" data-place="Mainz, Germany" data-url="https://indico.mitp.uni-mainz.de/event/489/" data-tier="related" data-tier-label="Astroparticle &amp; underground">
-<rect x="1713.8" y="990" width="130.2" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>MITP Scientific program:…: 2027-07-19 → 2027-08-06 — Astroparticle &amp; underground (title names “astroparticle”)</title></rect>
-<text x="1852.0" y="998.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Mainz, Germany</text>
+<rect x="1728.1" y="990" width="131.2" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>MITP Scientific program:…: 2027-07-19 → 2027-08-06 — Astroparticle &amp; underground (title names “astroparticle”)</title></rect>
+<text x="1867.4" y="998.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Mainz, Germany</text>
 </g>
 <g class="conf-bar" data-conf="conf:3213816" data-name="2027 European Physical Society Conference on High Energy Physics (EPS-HEP2027)" data-dates="26–30 July 2027" data-place="Bucharest, Romania" data-url="https://www.eps-hep2027.eu/" data-tier="broad" data-tier-label="Particle physics at large">
-<rect x="1764.5" y="1010" width="28.9" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>EPS-HEP 2027: 2027-07-26 → 2027-07-30 — Particle physics at large (series “EPS-HEP”)</title></rect>
-<text x="1801.4" y="1018.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Bucharest, Romania</text>
+<rect x="1779.2" y="1010" width="29.2" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>EPS-HEP 2027: 2027-07-26 → 2027-07-30 — Particle physics at large (series “EPS-HEP”)</title></rect>
+<text x="1816.3" y="1018.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Bucharest, Romania</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270811-focus-meeting-6" data-name="Cosmology 100 Years After Lemaitre&#x27;s Expanding Universe: Open Questions and New Frontiers" data-dates="11–12 August 2027" data-place="Rome, Italy" data-url="https://www.vaticanobservatory.va/en/iau-2027-fm6" data-tier="adjacent" data-tier-label="Adjacent fields">
-<rect x="1880.2" y="1030" width="7.2" height="10" rx="5" style="fill:var(--dec-3);opacity:1"><title>Focus Meeting 6: 2027-08-11 → 2027-08-12 — Adjacent fields (title names “cosmology”)</title></rect>
-<text x="1895.4" y="1038.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Rome, Italy</text>
+<rect x="1895.8" y="1030" width="7.3" height="10" rx="5" style="fill:var(--dec-3);opacity:1"><title>Focus Meeting 6: 2027-08-11 → 2027-08-12 — Adjacent fields (title names “cosmology”)</title></rect>
+<text x="1911.1" y="1038.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Rome, Italy</text>
 </g>
 <g class="conf-bar" data-conf="conf:3240114" data-name="XXXIII International Symposium on Lepton Photon Interactions at High Energies" data-dates="29 August – 3 September 2027" data-place="Shanghai, China" data-url="https://indico.cern.ch/event/1756235" data-tier="broad" data-tier-label="Particle physics at large">
-<rect x="2010.3" y="1050" width="36.2" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>Lepton Photon 2027: 2027-08-29 → 2027-09-03 — Particle physics at large (series “Lepton Photon”)</title></rect>
-<text x="2054.5" y="1058.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Shanghai, China</text>
+<rect x="2027.1" y="1050" width="36.5" height="10" rx="5" style="fill:var(--dec-1);opacity:1"><title>Lepton Photon 2027: 2027-08-29 → 2027-09-03 — Particle physics at large (series “Lepton Photon”)</title></rect>
+<text x="2071.5" y="1058.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Shanghai, China</text>
 </g>
 <g class="conf-bar" data-conf="conf:3234745" data-name="20th International Conference on Topics in Astroparticle and Underground Physics" data-dates="30 August – 3 September 2027" data-place="Munich, Germany" data-url="https://taup2027.ph.tum.de" data-tier="related" data-tier-label="Astroparticle &amp; underground">
-<rect x="2017.6" y="1070" width="28.9" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>TAUP 2027: 2027-08-30 → 2027-09-03 — Astroparticle &amp; underground (series “TAUP”)</title></rect>
-<text x="2054.5" y="1078.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Munich, Germany</text>
+<rect x="2034.4" y="1070" width="29.2" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>TAUP 2027: 2027-08-30 → 2027-09-03 — Astroparticle &amp; underground (series “TAUP”)</title></rect>
+<text x="2071.5" y="1078.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Munich, Germany</text>
 </g>
 <g class="conf-bar" data-conf="nu:20270913-eunpc-2027" data-name="VIIth European Nuclear Physics Conference" data-dates="13–17 September 2027" data-place="Catania, Italy" data-url="https://agenda.infn.it/event/50407/" data-tier="adjacent" data-tier-label="Adjacent fields">
-<rect x="2118.8" y="1090" width="28.9" height="10" rx="5" style="fill:var(--dec-3);opacity:1"><title>EuNPC 2027: 2027-09-13 → 2027-09-17 — Adjacent fields (title names “nuclear physics”)</title></rect>
-<text x="2155.7" y="1098.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Catania, Italy</text>
+<rect x="2136.5" y="1090" width="29.2" height="10" rx="5" style="fill:var(--dec-3);opacity:1"><title>EuNPC 2027: 2027-09-13 → 2027-09-17 — Adjacent fields (title names “nuclear physics”)</title></rect>
+<text x="2173.6" y="1098.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Catania, Italy</text>
 </g>
 <g class="conf-bar" data-conf="conf:3216033" data-name="MITP Topical Workshop: &quot;Final-State Interactions in Neutrino–Nucleus Scattering: Theory-Experiment Synergies&quot;" data-dates="20–24 September 2027" data-place="Mainz, Germany" data-url="https://indico.mitp.uni-mainz.de/event/495/" data-tier="core" data-tier-label="Neutrino physics">
-<rect x="2169.4" y="1110" width="28.9" height="10" rx="5" style="fill:var(--dec-2);opacity:1"><title>MITP Topical Workshop: &quot;Final-State…: 2027-09-20 → 2027-09-24 — Neutrino physics (title names “neutrino”)</title></rect>
-<text x="2206.3" y="1118.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Mainz, Germany</text>
+<rect x="2187.5" y="1110" width="29.2" height="10" rx="5" style="fill:var(--dec-2);opacity:1"><title>MITP Topical Workshop: &quot;Final-State…: 2027-09-20 → 2027-09-24 — Neutrino physics (title names “neutrino”)</title></rect>
+<text x="2224.7" y="1118.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Mainz, Germany</text>
 </g>
 <g class="conf-bar" data-conf="conf:3209504" data-name="6th Astro-COLIBRI Multi-Messenger Astrophysics workshop" data-dates="4–8 October 2027" data-place="Paris-Saclay, France" data-url="https://inspirehep.net/conferences/3209504" data-tier="related" data-tier-label="Astroparticle &amp; underground">
-<rect x="2270.7" y="1130" width="28.9" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>6th Astro-COLIBRI Multi-Messenger…: 2027-10-04 → 2027-10-08 — Astroparticle &amp; underground (title names “multi-messenger”)</title></rect>
-<text x="2307.6" y="1138.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Paris-Saclay, France</text>
+<rect x="2289.6" y="1130" width="29.2" height="10" rx="5" style="fill:var(--dec-5);opacity:1"><title>6th Astro-COLIBRI Multi-Messenger…: 2027-10-04 → 2027-10-08 — Astroparticle &amp; underground (title names “multi-messenger”)</title></rect>
+<text x="2326.8" y="1138.5" text-anchor="start" style="fill:var(--text-mute);font-size:9.5px;opacity:1;font-family:var(--body,sans-serif)">Paris-Saclay, France</text>
 </g>
 </svg>
 </div>
 </div>
-<p class="cap">The 52 upcoming meetings and the 4 most recently concluded. Bar colour follows the key above; an outlined bar is under way, a faded one has concluded. One row per meeting, in date order — scroll the figure sideways for later dates. 52 upcoming and 51 recent meetings are tracked in full below.</p>
+<p class="cap">The 52 upcoming meetings and the 4 most recently concluded. Bar colour follows the key above; an outlined bar is under way, a faded one has concluded. One row per meeting, in date order — scroll the figure sideways for later dates. 52 upcoming and 48 recent meetings are tracked in full below.</p>
 </figure>
 
 
@@ -413,7 +413,7 @@ and may contain errors. No model is involved.</b>
 <p class="cap">36 of 52 upcoming meetings placed on the map from a venue the source published; the other 16 stay in the list below without a dot rather than a guess.</p>
 </figure>
 
-<div class="conf-scope" data-scope="neutrino"><div class="section-head"><h2>Neutrino conferences</h2><p>83 meetings</p></div>
+<div class="conf-scope" data-scope="neutrino"><div class="section-head"><h2>Neutrino conferences</h2><p>80 meetings</p></div>
 <div class="section-head section-head--sub"><h3>Upcoming</h3><p>43 meetings</p></div>
 <ul class="list list--news conf-list">
 <li data-conf="conf:3199757" data-name="Theory meeting experiments: particle astrophysics and cosmology" data-dates="4–10 January 2027" data-place="Quy Nhon, Vietnam" data-url="http://vietnam.in2p3.fr/2027/tmex/" data-tier="related" data-tier-label="Astroparticle &amp; underground" data-kind="workshop" data-continent="Asia" data-status="upcoming" data-scope="neutrino" data-start="2027-01-04" data-end="2027-01-10" data-place="Quy Nhon, Vietnam" data-url="http://vietnam.in2p3.fr/2027/tmex/" data-title="Theory meeting experiments: particle astrophysics and cosmology"><b>Theory meeting experiments: particle astrophysics and cosmology</b><span class="conf-aff conf-aff--related" title="title names “particle astrophysics”">Astroparticle &amp; underground</span><span>4–10 January 2027 · Quy Nhon, Vietnam</span><span class="cites"><a href="http://vietnam.in2p3.fr/2027/tmex/">Details</a></span></li>
@@ -460,7 +460,7 @@ and may contain errors. No model is involved.</b>
 <li data-conf="conf:3216033" data-name="MITP Topical Workshop: &quot;Final-State Interactions in Neutrino–Nucleus Scattering: Theory-Experiment Synergies&quot;" data-dates="20–24 September 2027" data-place="Mainz, Germany" data-url="https://indico.mitp.uni-mainz.de/event/495/" data-tier="core" data-tier-label="Neutrino physics" data-kind="workshop" data-continent="Europe" data-status="upcoming" data-scope="neutrino" data-start="2027-09-20" data-end="2027-09-24" data-place="Mainz, Germany" data-url="https://indico.mitp.uni-mainz.de/event/495/" data-title="MITP Topical Workshop: &quot;Final-State Interactions in Neutrino–Nucleus Scattering: Theory-Experiment Synergies&quot;"><b>MITP Topical Workshop: "Final-State Interactions in Neutrino–Nucleus Scattering: Theory-Experiment Synergies"</b><span class="conf-aff conf-aff--core" title="title names “neutrino”">Neutrino physics</span><span>20–24 September 2027 · Mainz, Germany</span><span class="cites"><a href="https://indico.mitp.uni-mainz.de/event/495/">Details</a></span></li>
 <li data-conf="conf:3209504" data-name="6th Astro-COLIBRI Multi-Messenger Astrophysics workshop" data-dates="4–8 October 2027" data-place="Paris-Saclay, France" data-url="https://inspirehep.net/conferences/3209504" data-tier="related" data-tier-label="Astroparticle &amp; underground" data-kind="workshop" data-continent="Europe" data-status="upcoming" data-scope="neutrino" data-start="2027-10-04" data-end="2027-10-08" data-place="Paris-Saclay, France" data-url="https://inspirehep.net/conferences/3209504" data-title="6th Astro-COLIBRI Multi-Messenger Astrophysics workshop"><b>6th Astro-COLIBRI Multi-Messenger Astrophysics workshop</b><span class="conf-aff conf-aff--related" title="title names “multi-messenger”">Astroparticle &amp; underground</span><span>4–8 October 2027 · Paris-Saclay, France</span><span class="cites"><a href="https://inspirehep.net/conferences/3209504">Details</a></span></li>
 </ul>
-<div class="section-head section-head--sub"><h3>Recent</h3><p>6 of 40</p></div>
+<div class="section-head section-head--sub"><h3>Recent</h3><p>6 of 37</p></div>
 <ul class="list list--news conf-list">
 <li data-conf="nu:20261214-nudm-2026" data-name="4th International Conference on Neutrinos and Dark Matter" data-dates="14–17 December 2026" data-place="Aswan, Egypt" data-url="https://indico.cern.ch/event/1609263/" data-tier="core" data-tier-label="Neutrino physics" data-kind="conference" data-continent="Africa" data-status="recent" data-scope="neutrino" data-start="2026-12-14" data-end="2026-12-17" data-place="Aswan, Egypt" data-url="https://indico.cern.ch/event/1609263/" data-title="4th International Conference on Neutrinos and Dark Matter"><b>4th International Conference on Neutrinos and Dark Matter</b><span class="conf-aff conf-aff--core" title="title names “neutrinos”">Neutrino physics</span><span>14–17 December 2026 · Aswan, Egypt</span><span class="cites"><a href="https://indico.cern.ch/event/1609263/">Details</a></span></li>
 <li data-conf="nu:20261129-xix-tonale-winter-school-on-cosmology-2026" data-name="Theory for Observers &amp; Observations for Theorists" data-dates="29 November – 5 December 2026" data-place="Passo del Tonale, Trento, Italy" data-url="https://indico.physi.uni-heidelberg.de/event/1349/" data-tier="adjacent" data-tier-label="Adjacent fields" data-kind="other" data-continent="Europe" data-status="recent" data-scope="neutrino" data-start="2026-11-29" data-end="2026-12-05" data-place="Passo del Tonale, Trento, Italy" data-url="https://indico.physi.uni-heidelberg.de/event/1349/" data-title="Theory for Observers &amp; Observations for Theorists"><b>Theory for Observers &amp; Observations for Theorists</b><span class="conf-aff conf-aff--adjacent" title="name names “cosmology”">Adjacent fields</span><span>29 November – 5 December 2026 · Passo del Tonale, Trento, Italy</span><span class="cites"><a href="https://indico.physi.uni-heidelberg.de/event/1349/">Details</a></span></li>
