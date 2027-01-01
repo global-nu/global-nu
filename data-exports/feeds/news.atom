@@ -5,104 +5,104 @@
 <subtitle>Summaries written automatically with AI from fetched sources; each links to its source.</subtitle>
 <link rel="alternate" type="text/html" href="https://global-nu.org/news.html"/>
 <link rel="self" type="application/atom+xml" href="https://global-nu.org/data/feeds/news.atom"/>
-<updated>2026-12-31T06:46:55+00:00</updated>
+<updated>2027-01-01T06:46:44+00:00</updated>
 <author><name>global-nu.org, Bari group</name></author>
 <entry>
-<id>https://global-nu.org/news/2e828dd43cd0ee9c</id>
+<id>https://global-nu.org/news/069d9ce388f4817a</id>
 <title>IceCube-Gen2 funding</title>
 <link rel="alternate" href="https://icecube.wisc.edu/news/awards/2026/12/the-u-s-national-science-foundation-award-propels-the-next-generation-of-icecube/"/>
-<updated>2026-12-31T06:46:55+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The US National Science Foundation has awarded the IceCube Neutrino Observatory $17.5 million through its Mid-scale Research Infrastructure-1 programme. The award will support the design and development of the proposed extension of the detector.</summary>
+<updated>2027-01-01T06:46:44+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The US National Science Foundation has awarded the IceCube Neutrino Observatory a $17.5 million Mid-scale Research Infrastructure-1 grant, announced in December 2026. It supports the design and development of IceCube-Gen2, the proposed extension of the detector.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/9b3abda36efae73d</id>
+<id>https://global-nu.org/news/e7c0d0e47186a973</id>
 <title>DeepCore scalar interactions</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.48576"/>
-<updated>2026-12-31T06:46:55+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. A preprint presents what its authors describe as the first IceCube DeepCore constraints on scalar non-standard interactions, using eight years of public atmospheric neutrino data. The search covered 21,914 events, mostly from muon-neutrino charged-current interactions, and found no significant evidence for such interactions.</summary>
+<updated>2027-01-01T06:46:44+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. An analysis of eight years of public atmospheric neutrino data, comprising 21,914 events, searched for distortions in energy and zenith angle caused by scalar non-standard interactions. The authors found no significant evidence for such interactions and present what they describe as the first DeepCore constraints on them.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/15e69424c5b2a80a</id>
-<title>IceCube tau neutrinos</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.41336"/>
-<updated>2026-12-31T06:46:55+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Preliminary results on the flavour composition of the diffuse astrophysical flux use 13 years of double-cascade data, combined with through-going tracks and single cascades. The analysis aims to tag tau-neutrino charged-current interactions through the double-cascade topology produced by tau creation and decay.</summary>
-</entry>
-<entry>
-<id>https://global-nu.org/news/9b42ef0ebcba5ad4</id>
-<title>Nobel Week</title>
+<id>https://global-nu.org/news/bf129893bca4bce3</id>
+<title>Nobel Week honours</title>
 <link rel="alternate" href="https://icecube.wisc.edu/news/awards/2026/12/francis-halzen-honored-during-nobel-week-2026/"/>
-<updated>2026-12-31T06:46:55+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Francis Halzen, IceCube principal investigator, was among the 2026 laureates honoured in Stockholm. The Nobel Prize in Physics was awarded for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin.</summary>
+<updated>2027-01-01T06:46:44+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Francis Halzen, principal investigator of IceCube, was among the 2026 Nobel laureates honoured in Stockholm in December. The physics prize recognised decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/e8991a3e9dab9018</id>
+<id>https://global-nu.org/news/19d4b7438dd7074e</id>
 <title>KM3NeT muon simulation</title>
 <link rel="alternate" href="https://www.km3net.org/exploiting-daemonflux-in-km3net/"/>
-<updated>2026-12-31T06:46:55+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. A new collaboration paper integrates Daemonflux, a data-driven model of the atmospheric lepton flux, into the atmospheric muon simulation and compares the simulation with data. The integration was done by tuning the parameterised description used in the simulation.</summary>
+<updated>2027-01-01T06:46:44+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. A new paper from the collaboration describes the integration of Daemonflux, a data-driven model of atmospheric lepton fluxes, into its atmospheric muon simulation. The resulting simulation is compared with data.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/b6f948bd9be0baac</id>
+<id>https://global-nu.org/news/20797908e3d99a47</id>
 <title>DUNE construction</title>
 <link rel="alternate" href="https://www.colorado.edu/physics/2026/12/14/cu-physicists-help-build-next-big-particle-physics-experiment-construction-begins-dune"/>
-<updated>2026-12-31T06:46:55+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Construction is under way at the far site. A research team from CU is working on a prototype of the near detector, which will be housed at Fermilab.</summary>
+<updated>2027-01-01T06:46:44+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Construction is under way at the far detector site. A research team from CU is working on a prototype of the near detector, which will be housed at Fermilab.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/ba9d4ce054b9838b</id>
-<title>Yemilab in Korea</title>
-<link rel="alternate" href="https://physicsworld.com/a/going-underground-koreas-yemilab-bets-on-long-range-strategy-in-astroparticle-physics/"/>
-<updated>2026-12-31T06:46:55+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Physics World reports on the long-range strategy of Yemilab in astroparticle physics. According to the report, Korea's Center for Underground Physics is opening new lines of work in neutrino physics and the search for dark matter.</summary>
+<id>https://global-nu.org/news/5d3c1ab28ee88380</id>
+<title>JUNO water purity</title>
+<link rel="alternate" href="https://inspirehep.net/literature/3230793"/>
+<updated>2027-01-01T06:46:44+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. A published paper describes the ultrapure water work for the 20 kton liquid-scintillator detector, where direct contact between water and scintillator during filling requires a radium-226 concentration below 50 µBq per cubic metre. The authors developed a measurement system sensitive down to 3.9 µBq per cubic metre and optimised the 100 t/h water production process.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/737117b7625b06d3</id>
+<id>https://global-nu.org/news/0dc50c2082a5fa74</id>
 <title>Jinping light concentrators</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.48020"/>
-<updated>2026-12-31T06:46:55+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The Jinping Neutrino Experiment proposes to deploy 3,000 8-inch photomultiplier tubes. A preprint describes an improved light concentrator for these tubes that is suited to mass production, with a lighter design, low-background materials and a new reflective coating process.</summary>
+<updated>2027-01-01T06:46:44+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. An improved light concentrator, suitable for mass production, has been developed for the 8-inch photomultiplier tubes of the Jinping Neutrino Experiment. Changes include a lighter design, low-background materials and a new reflective coating process.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/cbcf11a77518637e</id>
-<title>The authors reinterpret the published DarkSide-50 ionisation-only spectrum to constrain neutrino magnetic mome</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3236938"/>
-<updated>2026-12-31T06:46:55+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The authors reinterpret the published DarkSide-50 ionisation-only spectrum to constrain neutrino magnetic moments, and give projections for tonne-scale argon detectors. Magnetic scattering is enhanced at low recoil energy, so the low thresholds of such analyses are useful for this search.</summary>
+<id>https://global-nu.org/news/6e695e701371308d</id>
+<title>Yemilab underground laboratory</title>
+<link rel="alternate" href="https://physicsworld.com/a/going-underground-koreas-yemilab-bets-on-long-range-strategy-in-astroparticle-physics/"/>
+<updated>2027-01-01T06:46:44+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. A Physics World feature reports on the long-range strategy of Korea's Yemilab in astroparticle physics. It describes work by the country's Center for Underground Physics in neutrino physics and dark matter searches.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/5b118fa6b8432037</id>
-<title>This work studies how a new flavour-dependent long-range force, sourced by ordinary matter, would alter the os</title>
+<id>https://global-nu.org/news/9c2c41e5872111c4</id>
+<title>This study considers a flavour-dependent long-range force, mediated by an ultralight boson, that would alter t</title>
 <link rel="alternate" href="https://inspirehep.net/literature/3227678"/>
-<updated>2026-12-31T06:46:55+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. This work studies how a new flavour-dependent long-range force, sourced by ordinary matter, would alter the oscillations of atmospheric neutrinos crossing the Earth. Where earlier limits approximated the potential, the authors compute it exactly at every point of each neutrino path.</summary>
+<updated>2027-01-01T06:46:44+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. This study considers a flavour-dependent long-range force, mediated by an ultralight boson, that would alter the oscillations of atmospheric neutrinos crossing the Earth. It computes the potential exactly at every point of each path, whereas earlier limits relied on approximations, which matters when the range of the force is about one Earth radius or less.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/eb4bac951b7b91da</id>
-<title>Charged-current cross sections for neutrinos and antineutrinos on xenon-129 and xenon-131 are calculated with </title>
-<link rel="alternate" href="https://inspirehep.net/literature/3234898"/>
-<updated>2026-12-31T06:46:55+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Charged-current cross sections for neutrinos and antineutrinos on xenon-129 and xenon-131 are calculated with a microscopic nuclear model, including meson-exchange contributions. Calculations are needed because no directly measured cross sections exist for these targets, which are relevant to liquid xenon detectors.</summary>
+<id>https://global-nu.org/news/ad10ead6d5270ad0</id>
+<title>The paper proves that two-flavour open-system oscillations whose evolution is covariant under rotations of the</title>
+<link rel="alternate" href="https://inspirehep.net/literature/3217753"/>
+<updated>2027-01-01T06:46:44+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The paper proves that two-flavour open-system oscillations whose evolution is covariant under rotations of the mass-coherence plane carry no information on the Majorana phase. The result delimits the kinds of decoherence through which that phase could be observed.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/f0b7ef180dfa3471</id>
-<title>The paper revisits a high-precision measurement of the lithium-7 recoil peak following electron capture in ber</title>
-<link rel="alternate" href="https://inspirehep.net/literature/3232939"/>
-<updated>2026-12-31T06:46:55+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. The paper revisits a high-precision measurement of the lithium-7 recoil peak following electron capture in beryllium-7. It uses the measured width to address the spatial extent of the neutrino wave packet, a quantity set by the production mechanism and subsequent decoherence.</summary>
+<id>https://global-nu.org/news/187e7d21e927f131</id>
+<title>The authors reinterpret the published ionisation-only spectrum of the DarkSide-50 liquid-argon detector to con</title>
+<link rel="alternate" href="https://inspirehep.net/literature/3236938"/>
+<updated>2027-01-01T06:46:44+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. The authors reinterpret the published ionisation-only spectrum of the DarkSide-50 liquid-argon detector to constrain neutrino magnetic moments, and make projections for tonne-scale argon detectors. Magnetic scattering is enhanced at low recoil energy, so very low detection thresholds are an advantage in such searches.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/282226d99ed019f7</id>
-<title>Some cosmological bounds on the sum of neutrino masses have reached or fallen below the minimum implied by nor</title>
+<id>https://global-nu.org/news/2d21504fe46f870b</id>
+<title>This work links the superscaling variable used for charged-current quasielastic neutrino-nucleus scattering to</title>
+<link rel="alternate" href="https://inspirehep.net/literature/3203268"/>
+<updated>2027-01-01T06:46:44+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. This work links the superscaling variable used for charged-current quasielastic neutrino-nucleus scattering to the bias in neutrino-energy reconstruction. It derives new observables that depend only on the outgoing muon kinematics, of interest for studying how well neutrino energies are reconstructed.</summary>
+</entry>
+<entry>
+<id>https://global-nu.org/news/8ba2bf483e6cd149</id>
+<title>Some cosmological analyses place the sum of neutrino masses below the minimum allowed by oscillation data for </title>
 <link rel="alternate" href="https://inspirehep.net/literature/3212605"/>
-<updated>2026-12-31T06:46:55+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Some cosmological bounds on the sum of neutrino masses have reached or fallen below the minimum implied by normal ordering. The authors ask whether a model with mass-varying neutrinos, coupled to the field that drives late-time cosmic acceleration, can ease this possible tension with oscillation data.</summary>
+<updated>2027-01-01T06:46:44+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Some cosmological analyses place the sum of neutrino masses below the minimum allowed by oscillation data for normal ordering. The paper examines whether a model in which a field driving cosmic acceleration also controls the neutrino masses can ease this possible tension, using cosmic microwave background, baryon acoustic oscillation and supernova data.</summary>
 </entry>
 <entry>
-<id>https://global-nu.org/news/310bbc5215117b55</id>
-<title>Motivated by updated IceCube data on the galaxy NGC 1068, the authors infer the conditions needed for neutrino</title>
+<id>https://global-nu.org/news/2815da394bce64e8</id>
+<title>Motivated by updated IceCube data on the galaxy NGC 1068, the authors model neutrino production from hadronic </title>
 <link rel="alternate" href="https://inspirehep.net/literature/3215537"/>
-<updated>2026-12-31T06:46:55+00:00</updated>
-<summary type="text">AI-generated summary of the linked source; may contain errors. Motivated by updated IceCube data on the galaxy NGC 1068, the authors infer the conditions needed for neutrino production near its supermassive black hole. They model hadronic production and the accompanying cascade gamma rays, and explore the parameter space under multimessenger constraints.</summary>
+<updated>2027-01-01T06:46:44+00:00</updated>
+<summary type="text">AI-generated summary of the linked source; may contain errors. Motivated by updated IceCube data on the galaxy NGC 1068, the authors model neutrino production from hadronic processes, together with the accompanying gamma-ray cascades, close to its supermassive black hole. They use multimessenger observations to constrain the physical conditions in the emission region.</summary>
 </entry>
 </feed>
