@@ -804,29 +804,6 @@
 <summary type="text">In the Fermi-LAT FL16Y source list, 36.26% of cataloged blazars and blazar candidates lack secure optical subclassifications before the analysis cuts. We use machine learning to classify high-Galactic-latitude blazar candidates of uncertain type (BCUs) and examine the BL Lac--FSRQ population ordering. A Tabular Prior-Data Fitted Network (TabPFN-3) classifier using eight features selected from 30 gamma-ray observables achieves a post-selection five-fold balanced accuracy of $0.9125 \pm 0.0157$ (mean $\pm$ standard deviation). Applying the classifier to 1236 BCUs yields 702 FSRQ-like and 534 BL Lac-like candidates. In the unsupervised analysis, principal component analysis (PCA), uniform manifold approximation and projection (UMAP), and t-distributed stochastic neighbor embedding (t-SNE) give different views of the 30-feature space. The representations show regions with different subclass compositions and a consistent local ordering. We quantify local composition using the mean FSRQ-neighbor fraction, $\overline{f}_{\rm F}$. The 15 spectroscopically confirmed changing-look blazars (CLBs) span a broad range of FSRQ scores, with a median of 0.795 indicating an FSRQ-like tendency in …</summary>
 </entry>
 <entry>
-<id>https://arxiv.org/abs/2612.42528</id>
-<title>Memory burden and diffuse gamma-ray limits on primordial black hole abundance: the effects of Kerr spin, two-peak and continuous mass functions</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.42528"/>
-<updated>2026-12-26T00:00:00Z</updated>
-<author><name>Kai-Wen Xiang</name></author>
-<author><name>Si-Yu Chen</name></author>
-<author><name>Hong-Hao Zhang et al.</name></author>
-<category term="astro-ph.CO"/>
-<category term="astro-ph.HE"/>
-<summary type="text">Memory burden (MB) can allow primordial black holes (PBHs) lighter than $10^{15}$ g to survive to today, with PBHs of different masses existing at different evaporation stages. We study the consequences for diffuse gamma-ray limits using BlackHawk spectra and INTEGRAL/SPI, COMPTEL, EGRET, Fermi-LAT and LHAASO data. For Kerr PBHs, we find that faster early mass loss moves the MB onset to a larger initial mass ($7.8 \times 10^{14} \to 9.7 \times 10^{14}$ g for $a_{*,i}=0 \to 0.9$, $q=0.5$). For a sharp onset, the Galactic limit can therefore be weaker for rotating PBHs than for nonrotating ones of the same initial mass. Smoothing the onset can reverse this ordering near the transition. For a two-peak mass function in the Frozen prescription we derive the MB index above which adding light PBHs weakens the limit on the total present abundance. Moreover, we show that the allowed abundance can grow by at most a factor of two relative to the weaker single-component limit. For continuous mass functions at fixed present abundance, the low-mass tail tightens the Galactic limit when it supplies a larger share of the photons in the common limiting bin than of the surviving mass, and relaxes …</summary>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2612.42470</id>
-<title>MAGIC observations of GRB 190829A and GRB 201015A: Two long GRBs with low isotropic-equivalent prompt gamma-ray energies</title>
-<link rel="alternate" href="https://arxiv.org/abs/2612.42470"/>
-<updated>2026-12-26T00:00:00Z</updated>
-<author><name>K. Abe</name></author>
-<author><name>J. Abhir</name></author>
-<author><name>A. Abhishek et al.</name></author>
-<category term="astro-ph.HE"/>
-<summary type="text">The discovery of very-high-energy (VHE, $E&gt;100$ GeV) gamma-ray emission from the bright long gamma-ray burst (GRB) GRB 190114C by the MAGIC telescopes opened a new era in GRB physics. While most of VHE GRBs detected so far have high isotropic-equivalent prompt gamma-ray energies ($E_{\rm γ,iso}&gt;10^{53}$ erg), H.E.S.S. detected VHE photons from a long GRB 190829A ($z=0.0785 \pm 0.0005$), which has a lower $E_{\rm γ,iso}$ of $\sim2\times10^{50}$ erg. Some models suggest that GRB 190829A has a narrow jet. To deepen our understanding of the VHE emission mechanism in GRBs with low $E_{\rm γ,iso}$, a larger sample of VHE GRBs is required. With this motivation, we report MAGIC observations of two such GRBs, GRB 190829A and GRB 201015A. The first one is GRB 190829A, which was observed on the second night after the trigger. A detailed analysis of the MAGIC data revealed a gamma-ray excess above $\sim200$ GeV with a significance of about $3σ$. The derived upper limit on the energy flux of GRB 190829A is consistent with the light curve measured by H.E.S.S. The second GRB is GRB 201015A, which has an $E_{\rm γ,iso}$ smaller by a factor of two than that of GRB 190829A ($\sim1\times10^{50}$ …</summary>
-</entry>
-<entry>
 <id>https://arxiv.org/abs/2612.49394</id>
 <title>Collider Searches for Physics Beyond the Standard Model</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.49394"/>
